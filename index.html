@@ -1,0 +1,2337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brocamp Campus — Student Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Night Sky Stars, Clouds & CSS Snowfall (Zero JS) -->
+  <div class="css-sky" aria-hidden="true">
+    <span class="sky-star st-1"></span>
+    <span class="sky-star st-2"></span>
+    <span class="sky-star st-3"></span>
+    <span class="sky-star st-4"></span>
+    <span class="sky-star st-5"></span>
+    <span class="sky-star st-6"></span>
+    <span class="sky-star st-7"></span>
+    <span class="sky-star st-8"></span>
+    <span class="sky-star st-9"></span>
+    <span class="sky-star st-10"></span>
+    <span class="sky-star st-11"></span>
+    <span class="sky-star st-12"></span>
+    <span class="sky-star st-13"></span>
+    <span class="sky-star st-14"></span>
+    <span class="sky-star st-15"></span>
+    <span class="sky-star st-16"></span>
+    <span class="sky-star st-17"></span>
+    <span class="sky-star st-18"></span>
+    <span class="sky-star st-19"></span>
+    <span class="sky-star st-20"></span>
+    <span class="sky-star st-21"></span>
+    <span class="sky-star st-22"></span>
+    <span class="sky-star st-23"></span>
+    <span class="sky-star st-24"></span>
+    <div class="sky-cloud cloud-1"></div>
+    <div class="sky-cloud cloud-2"></div>
+    <div class="sky-cloud cloud-3"></div>
+  </div>
+
+  <div class="css-snowfall" aria-hidden="true">
+    <span class="css-flake fk-1"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-2"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-3"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-4"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-5 is-crystal"><svg viewBox="0 0 24 24" width="100%" height="100%" fill="none"><g stroke="rgba(244,249,255,0.88)" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="2" x2="12" y2="22"/><line x1="3.34" y1="7" x2="20.66" y2="17"/><line x1="3.34" y1="17" x2="20.66" y2="7"/><path d="M9.5 4.5 L12 7 L14.5 4.5 M9.5 19.5 L12 17 L14.5 19.5 M4.8 9.2 L7.8 9.6 L6.8 6.8 M19.2 14.8 L16.2 14.4 L17.2 17.2 M6.8 17.2 L7.8 14.4 L4.8 14.8 M17.2 6.8 L16.2 9.6 L19.2 9.2"/></g></svg></span>
+    <span class="css-flake fk-6"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-7"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-8"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-9"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-10 is-crystal"><svg viewBox="0 0 24 24" width="100%" height="100%" fill="none"><g stroke="rgba(244,249,255,0.88)" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="2" x2="12" y2="22"/><line x1="3.34" y1="7" x2="20.66" y2="17"/><line x1="3.34" y1="17" x2="20.66" y2="7"/><path d="M9.5 4.5 L12 7 L14.5 4.5 M9.5 19.5 L12 17 L14.5 19.5 M4.8 9.2 L7.8 9.6 L6.8 6.8 M19.2 14.8 L16.2 14.4 L17.2 17.2 M6.8 17.2 L7.8 14.4 L4.8 14.8 M17.2 6.8 L16.2 9.6 L19.2 9.2"/></g></svg></span>
+    <span class="css-flake fk-11"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-12"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-13"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-14"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-15 is-crystal"><svg viewBox="0 0 24 24" width="100%" height="100%" fill="none"><g stroke="rgba(244,249,255,0.88)" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="2" x2="12" y2="22"/><line x1="3.34" y1="7" x2="20.66" y2="17"/><line x1="3.34" y1="17" x2="20.66" y2="7"/><path d="M9.5 4.5 L12 7 L14.5 4.5 M9.5 19.5 L12 17 L14.5 19.5 M4.8 9.2 L7.8 9.6 L6.8 6.8 M19.2 14.8 L16.2 14.4 L17.2 17.2 M6.8 17.2 L7.8 14.4 L4.8 14.8 M17.2 6.8 L16.2 9.6 L19.2 9.2"/></g></svg></span>
+    <span class="css-flake fk-16"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-17"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-18"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-19"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-20 is-crystal"><svg viewBox="0 0 24 24" width="100%" height="100%" fill="none"><g stroke="rgba(244,249,255,0.88)" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="2" x2="12" y2="22"/><line x1="3.34" y1="7" x2="20.66" y2="17"/><line x1="3.34" y1="17" x2="20.66" y2="7"/><path d="M9.5 4.5 L12 7 L14.5 4.5 M9.5 19.5 L12 17 L14.5 19.5 M4.8 9.2 L7.8 9.6 L6.8 6.8 M19.2 14.8 L16.2 14.4 L17.2 17.2 M6.8 17.2 L7.8 14.4 L4.8 14.8 M17.2 6.8 L16.2 9.6 L19.2 9.2"/></g></svg></span>
+    <span class="css-flake fk-21"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-22"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-23"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-24"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-25 is-crystal"><svg viewBox="0 0 24 24" width="100%" height="100%" fill="none"><g stroke="rgba(244,249,255,0.88)" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="2" x2="12" y2="22"/><line x1="3.34" y1="7" x2="20.66" y2="17"/><line x1="3.34" y1="17" x2="20.66" y2="7"/><path d="M9.5 4.5 L12 7 L14.5 4.5 M9.5 19.5 L12 17 L14.5 19.5 M4.8 9.2 L7.8 9.6 L6.8 6.8 M19.2 14.8 L16.2 14.4 L17.2 17.2 M6.8 17.2 L7.8 14.4 L4.8 14.8 M17.2 6.8 L16.2 9.6 L19.2 9.2"/></g></svg></span>
+    <span class="css-flake fk-26"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-27"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-28"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-29"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-30 is-crystal"><svg viewBox="0 0 24 24" width="100%" height="100%" fill="none"><g stroke="rgba(244,249,255,0.88)" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="2" x2="12" y2="22"/><line x1="3.34" y1="7" x2="20.66" y2="17"/><line x1="3.34" y1="17" x2="20.66" y2="7"/><path d="M9.5 4.5 L12 7 L14.5 4.5 M9.5 19.5 L12 17 L14.5 19.5 M4.8 9.2 L7.8 9.6 L6.8 6.8 M19.2 14.8 L16.2 14.4 L17.2 17.2 M6.8 17.2 L7.8 14.4 L4.8 14.8 M17.2 6.8 L16.2 9.6 L19.2 9.2"/></g></svg></span>
+    <span class="css-flake fk-31"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-32"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-33"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-34"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-35 is-bokeh"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-36 is-far"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-37"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-38 is-bokeh"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-39 is-far"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-40"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-41 is-far"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-42 is-bokeh"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-43"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-44 is-far"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-45 is-bokeh"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-46"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-47 is-far"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-48"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-49 is-bokeh"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-50 is-far"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-51"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-52 is-far"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-53 is-bokeh"><span class="flake-dot"></span></span>
+    <span class="css-flake fk-54 is-far"><span class="flake-dot"></span></span>
+  </div>
+
+  <!-- Top Festive String Lights (2 Minimal Strings: Off initially; 1 = valid phone, 2 = valid password) -->
+  <header class="festive-lights" aria-hidden="true">
+    <svg id="lightsSvg" viewBox="0 0 1440 34" preserveAspectRatio="none">
+      <defs>
+        <filter id="bulbGlowFilter" x="-150%" y="-150%" width="400%" height="400%">
+          <feGaussianBlur stdDeviation="2.2" result="coloredBlur" />
+          <feMerge>
+            <feMergeNode in="coloredBlur" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
+        </filter>
+      </defs>
+      <g class="lights-string lights-string--phone">
+        <path class="wire" d="M 0 2 Q 60 14, 120 2 Q 180 14, 240 2 Q 300 14, 360 2 Q 420 14, 480 2 Q 540 14, 600 2 Q 660 14, 720 2 Q 780 14, 840 2 Q 900 14, 960 2 Q 1020 14, 1080 2 Q 1140 14, 1200 2 Q 1260 14, 1320 2 Q 1380 14, 1440 2" fill="none" stroke="rgba(234, 244, 255, 0.2)" stroke-width="0.95" />
+        <circle cx="30.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#e63956;--twinkle-dur:2.05s;--twinkle-delay:-0.55s" />
+        <circle cx="30.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#e63956;--twinkle-dur:2.05s;--twinkle-delay:-0.55s" />
+        <circle cx="90.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-1.10s" />
+        <circle cx="90.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-1.10s" />
+        <circle cx="150.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-1.65s" />
+        <circle cx="150.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-1.65s" />
+        <circle cx="210.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-2.20s" />
+        <circle cx="210.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-2.20s" />
+        <circle cx="270.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#9b1b4b;--twinkle-dur:2.05s;--twinkle-delay:-2.75s" />
+        <circle cx="270.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#9b1b4b;--twinkle-dur:2.05s;--twinkle-delay:-2.75s" />
+        <circle cx="330.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-3.30s" />
+        <circle cx="330.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-3.30s" />
+        <circle cx="390.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-3.85s" />
+        <circle cx="390.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-3.85s" />
+        <circle cx="450.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-4.40s" />
+        <circle cx="450.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-4.40s" />
+        <circle cx="510.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#e63956;--twinkle-dur:2.05s;--twinkle-delay:-4.95s" />
+        <circle cx="510.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#e63956;--twinkle-dur:2.05s;--twinkle-delay:-4.95s" />
+        <circle cx="570.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-5.50s" />
+        <circle cx="570.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-5.50s" />
+        <circle cx="630.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-6.05s" />
+        <circle cx="630.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-6.05s" />
+        <circle cx="690.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-6.60s" />
+        <circle cx="690.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-6.60s" />
+        <circle cx="750.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#9b1b4b;--twinkle-dur:2.05s;--twinkle-delay:-7.15s" />
+        <circle cx="750.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#9b1b4b;--twinkle-dur:2.05s;--twinkle-delay:-7.15s" />
+        <circle cx="810.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-7.70s" />
+        <circle cx="810.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-7.70s" />
+        <circle cx="870.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-8.25s" />
+        <circle cx="870.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-8.25s" />
+        <circle cx="930.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-8.80s" />
+        <circle cx="930.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-8.80s" />
+        <circle cx="990.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#e63956;--twinkle-dur:2.05s;--twinkle-delay:-9.35s" />
+        <circle cx="990.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#e63956;--twinkle-dur:2.05s;--twinkle-delay:-9.35s" />
+        <circle cx="1050.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-9.90s" />
+        <circle cx="1050.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-9.90s" />
+        <circle cx="1110.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-10.45s" />
+        <circle cx="1110.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-10.45s" />
+        <circle cx="1170.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-11.00s" />
+        <circle cx="1170.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-11.00s" />
+        <circle cx="1230.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#9b1b4b;--twinkle-dur:2.05s;--twinkle-delay:-11.55s" />
+        <circle cx="1230.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#9b1b4b;--twinkle-dur:2.05s;--twinkle-delay:-11.55s" />
+        <circle cx="1290.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-12.10s" />
+        <circle cx="1290.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.40s;--twinkle-delay:-12.10s" />
+        <circle cx="1350.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-12.65s" />
+        <circle cx="1350.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.75s;--twinkle-delay:-12.65s" />
+        <circle cx="1410.0" cy="9.7" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-13.20s" />
+        <circle cx="1410.0" cy="9.7" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:1.70s;--twinkle-delay:-13.20s" />
+      </g>
+      <g class="lights-string lights-string--password">
+        <path class="wire" d="M -30 11 Q 30 24, 90 11 Q 150 24, 210 11 Q 270 24, 330 11 Q 390 24, 450 11 Q 510 24, 570 11 Q 630 24, 690 11 Q 750 24, 810 11 Q 870 24, 930 11 Q 990 24, 1050 11 Q 1110 24, 1170 11 Q 1230 24, 1290 11 Q 1350 24, 1410 11 Q 1470 24, 1530 11" fill="none" stroke="rgba(234, 244, 255, 0.2)" stroke-width="0.95" />
+        <circle cx="60.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-0.55s" />
+        <circle cx="60.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-0.55s" />
+        <circle cx="120.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-1.10s" />
+        <circle cx="120.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-1.10s" />
+        <circle cx="180.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#9b1b4b;--twinkle-dur:2.75s;--twinkle-delay:-1.65s" />
+        <circle cx="180.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#9b1b4b;--twinkle-dur:2.75s;--twinkle-delay:-1.65s" />
+        <circle cx="240.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:1.70s;--twinkle-delay:-2.20s" />
+        <circle cx="240.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:1.70s;--twinkle-delay:-2.20s" />
+        <circle cx="300.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-2.75s" />
+        <circle cx="300.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-2.75s" />
+        <circle cx="360.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-3.30s" />
+        <circle cx="360.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-3.30s" />
+        <circle cx="420.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#e63956;--twinkle-dur:2.75s;--twinkle-delay:-3.85s" />
+        <circle cx="420.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#e63956;--twinkle-dur:2.75s;--twinkle-delay:-3.85s" />
+        <circle cx="480.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:1.70s;--twinkle-delay:-4.40s" />
+        <circle cx="480.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:1.70s;--twinkle-delay:-4.40s" />
+        <circle cx="540.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-4.95s" />
+        <circle cx="540.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-4.95s" />
+        <circle cx="600.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-5.50s" />
+        <circle cx="600.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-5.50s" />
+        <circle cx="660.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#9b1b4b;--twinkle-dur:2.75s;--twinkle-delay:-6.05s" />
+        <circle cx="660.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#9b1b4b;--twinkle-dur:2.75s;--twinkle-delay:-6.05s" />
+        <circle cx="720.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:1.70s;--twinkle-delay:-6.60s" />
+        <circle cx="720.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:1.70s;--twinkle-delay:-6.60s" />
+        <circle cx="780.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-7.15s" />
+        <circle cx="780.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-7.15s" />
+        <circle cx="840.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-7.70s" />
+        <circle cx="840.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-7.70s" />
+        <circle cx="900.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#e63956;--twinkle-dur:2.75s;--twinkle-delay:-8.25s" />
+        <circle cx="900.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#e63956;--twinkle-dur:2.75s;--twinkle-delay:-8.25s" />
+        <circle cx="960.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:1.70s;--twinkle-delay:-8.80s" />
+        <circle cx="960.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:1.70s;--twinkle-delay:-8.80s" />
+        <circle cx="1020.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-9.35s" />
+        <circle cx="1020.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-9.35s" />
+        <circle cx="1080.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-9.90s" />
+        <circle cx="1080.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-9.90s" />
+        <circle cx="1140.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#9b1b4b;--twinkle-dur:2.75s;--twinkle-delay:-10.45s" />
+        <circle cx="1140.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#9b1b4b;--twinkle-dur:2.75s;--twinkle-delay:-10.45s" />
+        <circle cx="1200.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:1.70s;--twinkle-delay:-11.00s" />
+        <circle cx="1200.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:1.70s;--twinkle-delay:-11.00s" />
+        <circle cx="1260.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-11.55s" />
+        <circle cx="1260.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#fff1c9;--twinkle-dur:2.05s;--twinkle-delay:-11.55s" />
+        <circle cx="1320.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-12.10s" />
+        <circle cx="1320.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#e0a526;--twinkle-dur:2.40s;--twinkle-delay:-12.10s" />
+        <circle cx="1380.0" cy="19.1" r="6.4" class="bulb-halo" style="--bulb-color:#e63956;--twinkle-dur:2.75s;--twinkle-delay:-12.65s" />
+        <circle cx="1380.0" cy="19.1" r="2.0" class="bulb-glow" style="--bulb-color:#e63956;--twinkle-dur:2.75s;--twinkle-delay:-12.65s" />
+      </g>
+    </svg>
+  </header>
+
+  <main class="page-shell">
+    <!-- Left Column / Mobile Header: Midnight #0B1D3A Christmas Street & Tree -->
+    <aside class="festive-street-panel" aria-label="Midnight Christmas Street">
+      <div class="street-scene-shell">
+        <div class="street-hero-copy">
+          <p class="street-hero-kicker">Career-Focused</p>
+          <h2 class="street-hero-title">Learning Benefits</h2>
+        </div>
+
+        <svg class="street-svg" viewBox="0 0 640 620" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+          <defs>
+            <!-- Midnight #0B1D3A Sky & Atmospheric Haze -->
+            <linearGradient id="midnightSky" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#050f20" />
+              <stop offset="42%" stop-color="#0b1d3a" />
+              <stop offset="82%" stop-color="#122b52" />
+              <stop offset="100%" stop-color="#1a3b6e" />
+            </linearGradient>
+
+            <radialGradient id="moonAura" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(255, 246, 206, 0.48)" />
+              <stop offset="42%" stop-color="rgba(255, 232, 175, 0.16)" />
+              <stop offset="100%" stop-color="rgba(11, 29, 58, 0)" />
+            </radialGradient>
+
+            <radialGradient id="fullMoonDisc" cx="44%" cy="38%" r="62%">
+              <stop offset="0%" stop-color="#fffdf0" />
+              <stop offset="60%" stop-color="#f7ecd0" />
+              <stop offset="100%" stop-color="#e8d8b0" />
+            </radialGradient>
+
+            <radialGradient id="horizonAmber" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(224, 165, 38, 0.58)" />
+              <stop offset="45%" stop-color="rgba(224, 165, 38, 0.22)" />
+              <stop offset="100%" stop-color="rgba(11, 29, 58, 0)" />
+            </radialGradient>
+
+            <!-- Standard #EAF4FF Snow Surfaces & Twilight Shadows -->
+            <linearGradient id="snowRoadGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#eaf4ff" />
+              <stop offset="28%" stop-color="#c9def6" />
+              <stop offset="68%" stop-color="#9cbce0" />
+              <stop offset="100%" stop-color="#769cc9" />
+            </linearGradient>
+
+            <linearGradient id="snowBankGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="38%" stop-color="#eaf4ff" />
+              <stop offset="78%" stop-color="#bfd6f0" />
+              <stop offset="100%" stop-color="#87a9d1" />
+            </linearGradient>
+
+            <linearGradient id="snowBankGradR" x1="100%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="38%" stop-color="#eaf4ff" />
+              <stop offset="78%" stop-color="#bfd6f0" />
+              <stop offset="100%" stop-color="#87a9d1" />
+            </linearGradient>
+
+            <linearGradient id="roofSnowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="48%" stop-color="#eaf4ff" />
+              <stop offset="100%" stop-color="#9fbce0" />
+            </linearGradient>
+
+            <!-- Architectural Wall Shading -->
+            <linearGradient id="houseFrontDark" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#183563" />
+              <stop offset="60%" stop-color="#102547" />
+              <stop offset="100%" stop-color="#09172e" />
+            </linearGradient>
+
+            <linearGradient id="houseSideDark" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0d1e3b" />
+              <stop offset="100%" stop-color="#071226" />
+            </linearGradient>
+
+            <linearGradient id="houseFrontMid" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#204378" />
+              <stop offset="100%" stop-color="#102445" />
+            </linearGradient>
+
+            <linearGradient id="euroPlasterWarm" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#25487d" />
+              <stop offset="55%" stop-color="#183561" />
+              <stop offset="100%" stop-color="#0f2344" />
+            </linearGradient>
+
+            <linearGradient id="euroStonePlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#13294d" />
+              <stop offset="100%" stop-color="#09152b" />
+            </linearGradient>
+
+            <linearGradient id="euroTimber" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2c1d17" />
+              <stop offset="100%" stop-color="#170e0b" />
+            </linearGradient>
+
+            <linearGradient id="backPineDark" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#154d38" />
+              <stop offset="60%" stop-color="#0b2e21" />
+              <stop offset="100%" stop-color="#051811" />
+            </linearGradient>
+
+            <linearGradient id="backPineMid" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1e6449" />
+              <stop offset="55%" stop-color="#103d2c" />
+              <stop offset="100%" stop-color="#071e15" />
+            </linearGradient>
+
+            <radialGradient id="backTreeGoldGlow" cx="50%" cy="52%" r="50%">
+              <stop offset="0%" stop-color="rgba(255, 212, 82, 0.34)" />
+              <stop offset="48%" stop-color="rgba(224, 165, 38, 0.14)" />
+              <stop offset="100%" stop-color="rgba(11, 29, 58, 0)" />
+            </radialGradient>
+
+            <!-- #E0A526 Warm Golden Windows & Ambient Light Blooms -->
+            <linearGradient id="warmWindow" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#fff3c4" />
+              <stop offset="42%" stop-color="#e0a526" />
+              <stop offset="100%" stop-color="#b57b10" />
+            </linearGradient>
+
+            <radialGradient id="windowBloom" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(224, 165, 38, 0.52)" />
+              <stop offset="55%" stop-color="rgba(224, 165, 38, 0.16)" />
+              <stop offset="100%" stop-color="rgba(224, 165, 38, 0)" />
+            </radialGradient>
+
+            <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(255, 245, 200, 0.95)" />
+              <stop offset="32%" stop-color="rgba(224, 165, 38, 0.55)" />
+              <stop offset="70%" stop-color="rgba(224, 165, 38, 0.16)" />
+              <stop offset="100%" stop-color="rgba(224, 165, 38, 0)" />
+            </radialGradient>
+
+            <radialGradient id="lampSnowPool" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(224, 165, 38, 0.44)" />
+              <stop offset="60%" stop-color="rgba(224, 165, 38, 0.16)" />
+              <stop offset="100%" stop-color="rgba(224, 165, 38, 0)" />
+            </radialGradient>
+
+            <!-- Pine & Tree Shading -->
+            <linearGradient id="pineDeep" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1e6f50" />
+              <stop offset="48%" stop-color="#104533" />
+              <stop offset="100%" stop-color="#072219" />
+            </linearGradient>
+            <linearGradient id="pineDark" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#144e39" />
+              <stop offset="55%" stop-color="#0b3124" />
+              <stop offset="100%" stop-color="#051912" />
+            </linearGradient>
+            <linearGradient id="pineMid" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#257f5c" />
+              <stop offset="55%" stop-color="#124a36" />
+              <stop offset="100%" stop-color="#08241a" />
+            </linearGradient>
+            <linearGradient id="pineBright" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#31966d" />
+              <stop offset="50%" stop-color="#185b42" />
+              <stop offset="100%" stop-color="#0a2b20" />
+            </linearGradient>
+            <radialGradient id="treeAmbientGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(255, 224, 128, 0.34)" />
+              <stop offset="48%" stop-color="rgba(224, 165, 38, 0.14)" />
+              <stop offset="100%" stop-color="rgba(11, 29, 58, 0)" />
+            </radialGradient>
+            <radialGradient id="treeHaloGold" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(255, 248, 200, 0.98)" />
+              <stop offset="32%" stop-color="rgba(255, 208, 70, 0.68)" />
+              <stop offset="100%" stop-color="rgba(224, 165, 38, 0)" />
+            </radialGradient>
+            <radialGradient id="treeHaloWhite" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(255, 255, 255, 0.98)" />
+              <stop offset="32%" stop-color="rgba(224, 242, 255, 0.68)" />
+              <stop offset="100%" stop-color="rgba(234, 244, 255, 0)" />
+            </radialGradient>
+            <radialGradient id="treeHaloRed" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(255, 225, 232, 0.96)" />
+              <stop offset="32%" stop-color="rgba(255, 77, 109, 0.65)" />
+              <stop offset="100%" stop-color="rgba(220, 38, 38, 0)" />
+            </radialGradient>
+            <radialGradient id="treeHaloBerry" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(255, 222, 236, 0.96)" />
+              <stop offset="34%" stop-color="rgba(155, 27, 75, 0.78)" />
+              <stop offset="100%" stop-color="rgba(155, 27, 75, 0)" />
+            </radialGradient>
+            <radialGradient id="treeHaloBlue" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(235, 248, 255, 0.96)" />
+              <stop offset="32%" stop-color="rgba(96, 165, 250, 0.65)" />
+              <stop offset="100%" stop-color="rgba(59, 130, 246, 0)" />
+            </radialGradient>
+
+            <radialGradient id="baubleRed" cx="35%" cy="30%" r="65%">
+              <stop offset="0%" stop-color="#fca5a5" />
+              <stop offset="45%" stop-color="#dc2626" />
+              <stop offset="100%" stop-color="#7f1d1d" />
+            </radialGradient>
+
+            <radialGradient id="baubleGold" cx="35%" cy="30%" r="65%">
+              <stop offset="0%" stop-color="#fef3c7" />
+              <stop offset="50%" stop-color="#e0a526" />
+              <stop offset="100%" stop-color="#92610a" />
+            </radialGradient>
+
+            <radialGradient id="baubleBlue" cx="35%" cy="30%" r="65%">
+              <stop offset="0%" stop-color="#dbeafe" />
+              <stop offset="50%" stop-color="#3b82f6" />
+              <stop offset="100%" stop-color="#1e3a8a" />
+            </radialGradient>
+
+            <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(255, 250, 210, 0.96)" />
+              <stop offset="38%" stop-color="rgba(224, 165, 38, 0.56)" />
+              <stop offset="100%" stop-color="rgba(224, 165, 38, 0)" />
+            </radialGradient>
+
+            <!-- 3D Snowman Shading (Moonlit + Warm Lamp Rim) -->
+            <radialGradient id="snowmanSphere" cx="62%" cy="32%" r="68%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="48%" stop-color="#eaf4ff" />
+              <stop offset="82%" stop-color="#b8d0eb" />
+              <stop offset="100%" stop-color="#7c9cc4" />
+            </radialGradient>
+
+            <linearGradient id="snowmanHat" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#273549" />
+              <stop offset="55%" stop-color="#111a2b" />
+              <stop offset="100%" stop-color="#060d1a" />
+            </linearGradient>
+
+            <linearGradient id="snowmanCarrot" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fdba74" />
+              <stop offset="45%" stop-color="#f97316" />
+              <stop offset="100%" stop-color="#c2410c" />
+            </linearGradient>
+
+            <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+
+            <filter id="contactShadow" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="5" />
+            </filter>
+          </defs>
+
+          <!-- 1. Midnight #0B1D3A Sky & Warm Cratered Full Moon -->
+          <rect width="640" height="620" fill="url(#midnightSky)" />
+          <g class="sky-full-moon">
+            <circle cx="415" cy="122" r="82" fill="url(#moonAura)" />
+            <circle cx="415" cy="122" r="32" fill="url(#fullMoonDisc)" filter="url(#softGlow)" />
+            <!-- Soft Moon Craters -->
+            <circle cx="406" cy="118" r="6.2" fill="rgba(196, 184, 154, 0.42)" />
+            <circle cx="425" cy="113" r="4.6" fill="rgba(196, 184, 154, 0.38)" />
+            <circle cx="400" cy="131" r="3.8" fill="rgba(196, 184, 154, 0.36)" />
+            <circle cx="421" cy="132" r="7.6" fill="rgba(196, 184, 154, 0.44)" />
+          </g>
+
+          <!-- Subtle Sky Stars -->
+          <g fill="#eaf4ff">
+            <circle cx="64" cy="72" r="1.3" opacity="0.7" />
+            <circle cx="136" cy="88" r="1.1" opacity="0.55" />
+            <circle cx="288" cy="64" r="1.5" opacity="0.75" />
+            <circle cx="364" cy="102" r="1.2" opacity="0.6" />
+            <circle cx="446" cy="74" r="1.4" opacity="0.8" />
+            <circle cx="536" cy="96" r="1.3" opacity="0.65" />
+            <circle cx="588" cy="142" r="1.1" opacity="0.55" />
+            <circle cx="318" cy="156" r="1.2" opacity="0.65" />
+            <circle cx="476" cy="168" r="1.3" opacity="0.7" />
+          </g>
+
+          <!-- 2. Realistic Snow-Dusted Pine Trees Behind Houses with Warm Golden Lighting -->
+          <g class="back-pine-forest">
+            <ellipse cx="320" cy="404" rx="310" ry="68" fill="url(#horizonAmber)" />
+            <g class="back-pine-sway bp-1">
+              <ellipse cx="56" cy="294.0" rx="48.6" ry="82.6" fill="url(#backTreeGoldGlow)" class="back-tree-glow" />
+              <path d="M56 208 C46.3 268.2, 24.7 331.8, 10.1 380.0 L101.9 380.0 C87.3 331.8, 65.7 268.2, 56 208 Z" fill="#061e16" />
+              <path d="M 54.0 224.3 L 46.3 228.5 L 49.2 231.7 L 44.8 236.2 L 45.5 236.9 L 39.3 237.6 L 41.9 240.5 L 38.1 242.1 L 38.4 242.4 L 35.4 243.7 L 40.2 244.4 L 43.7 248.1 L 44.2 243.0 L 45.6 244.6 L 48.2 239.9 L 52.4 244.4 L 52.0 234.7 L 53.8 236.7 L 54.0 230.4 Z" fill="url(#backPineDark)" />
+              <path d="M 58.0 224.3 L 65.7 228.5 L 62.8 231.7 L 67.2 236.2 L 66.5 236.9 L 72.7 237.6 L 70.1 240.5 L 73.9 242.1 L 73.6 242.4 L 76.6 243.7 L 71.8 244.4 L 68.3 248.1 L 67.8 243.0 L 66.4 244.6 L 63.8 239.9 L 59.6 244.4 L 60.0 234.7 L 58.2 236.7 L 58.0 230.4 Z" fill="url(#backPineDark)" />
+              <path d="M 56.0 226.7 L 61.2 233.6 L 57.3 233.6 L 57.9 238.1 L 57.3 238.1 L 60.7 241.9 L 57.1 241.9 L 57.0 245.0 L 56.9 245.0 L 56.0 247.7 L 54.7 245.0 L 50.0 245.0 L 54.3 241.9 L 52.8 241.9 L 54.0 238.1 L 48.4 238.1 L 53.9 233.6 L 51.9 233.6 L 56.0 231.7 Z" fill="url(#backPineDark)" />
+              <path d="M 48.7 231.1 Q 41.9 235.6 37.6 242.7 Q 44.1 237.9 48.7 231.1 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 63.3 231.1 Q 70.1 235.6 74.4 242.7 Q 67.9 237.9 63.3 231.1 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 54.0 254.8 L 44.3 260.7 L 47.2 264.3 L 40.8 270.2 L 41.7 271.3 L 33.6 272.7 L 36.3 276.0 L 30.6 278.0 L 31.0 278.5 L 26.2 280.2 L 33.0 281.0 L 36.5 285.3 L 38.9 279.2 L 40.6 281.2 L 44.7 274.9 L 49.0 280.2 L 50.3 268.2 L 52.4 270.7 L 54.0 262.1 Z" fill="url(#backPineMid)" />
+              <path d="M 58.0 254.8 L 67.7 260.7 L 64.8 264.3 L 71.2 270.2 L 70.3 271.3 L 78.4 272.7 L 75.7 276.0 L 81.4 278.0 L 81.0 278.5 L 85.8 280.2 L 79.0 281.0 L 75.5 285.3 L 73.1 279.2 L 71.4 281.2 L 67.3 274.9 L 63.0 280.2 L 61.7 268.2 L 59.6 270.7 L 58.0 262.1 Z" fill="url(#backPineMid)" />
+              <path d="M 56.0 257.3 L 61.8 265.7 L 57.6 265.7 L 58.5 271.3 L 57.5 271.3 L 61.2 276.3 L 57.3 276.3 L 57.4 280.5 L 57.0 280.5 L 56.0 284.2 L 54.4 280.5 L 49.3 280.5 L 54.0 276.3 L 52.0 276.3 L 53.6 271.3 L 47.5 271.3 L 53.5 265.7 L 51.0 265.7 L 56.0 263.3 Z" fill="url(#backPineDark)" />
+              <path d="M 46.7 263.7 Q 37.0 269.9 29.7 278.9 Q 39.1 272.4 46.7 263.7 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 65.3 263.7 Q 75.0 269.9 82.3 278.9 Q 72.9 272.4 65.3 263.7 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 54.0 285.4 L 42.2 293.0 L 45.2 297.0 L 36.8 304.2 L 37.9 305.6 L 27.9 307.8 L 30.7 311.5 L 23.0 313.9 L 23.5 314.6 L 17.0 316.8 L 25.8 317.6 L 29.4 322.3 L 33.6 315.3 L 35.5 317.8 L 41.2 310.0 L 45.8 316.0 L 48.7 301.6 L 51.1 304.7 L 54.0 293.8 Z" fill="url(#backPineDark)" />
+              <path d="M 58.0 285.4 L 69.8 293.0 L 66.8 297.0 L 75.2 304.2 L 74.1 305.6 L 84.1 307.8 L 81.3 311.5 L 89.0 313.9 L 88.5 314.6 L 95.0 316.8 L 86.2 317.6 L 82.6 322.3 L 78.4 315.3 L 76.5 317.8 L 70.8 310.0 L 66.2 316.0 L 63.3 301.6 L 60.9 304.7 L 58.0 293.8 Z" fill="url(#backPineDark)" />
+              <path d="M 56.0 287.9 L 62.4 297.7 L 57.8 297.7 L 59.0 304.5 L 57.8 304.5 L 61.7 310.6 L 57.5 310.6 L 57.7 315.9 L 57.2 315.9 L 56.0 320.8 L 54.1 315.9 L 48.7 315.9 L 53.6 310.6 L 51.2 310.6 L 53.3 304.5 L 46.6 304.5 L 53.1 297.7 L 50.0 297.7 L 56.0 294.8 Z" fill="url(#backPineDark)" />
+              <path d="M 44.6 296.2 Q 32.1 304.2 21.8 315.1 Q 34.1 306.8 44.6 296.2 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 67.4 296.2 Q 79.9 304.2 90.2 315.1 Q 77.9 306.8 67.4 296.2 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 54.0 315.9 L 40.0 325.3 L 43.2 329.7 L 32.8 338.2 L 34.1 340.0 L 22.1 343.0 L 25.0 347.0 L 15.4 349.8 L 16.1 350.7 L 7.8 353.3 L 18.6 354.2 L 22.4 359.4 L 28.3 351.4 L 30.5 354.4 L 37.8 345.0 L 42.6 351.6 L 47.1 335.0 L 49.9 338.7 L 54.0 325.5 Z" fill="url(#backPineMid)" />
+              <path d="M 58.0 315.9 L 72.0 325.3 L 68.8 329.7 L 79.2 338.2 L 77.9 340.0 L 89.9 343.0 L 87.0 347.0 L 96.6 349.8 L 95.9 350.7 L 104.2 353.3 L 93.4 354.2 L 89.6 359.4 L 83.7 351.4 L 81.5 354.4 L 74.2 345.0 L 69.4 351.6 L 64.9 335.0 L 62.1 338.7 L 58.0 325.5 Z" fill="url(#backPineMid)" />
+              <path d="M 56.0 318.5 L 63.0 329.8 L 58.1 329.8 L 59.6 337.7 L 58.0 337.7 L 62.2 344.9 L 57.8 344.9 L 58.1 351.3 L 57.4 351.3 L 56.0 357.3 L 53.9 351.3 L 48.1 351.3 L 53.3 344.9 L 50.4 344.9 L 52.9 337.7 L 45.7 337.7 L 52.8 329.8 L 49.1 329.8 L 56.0 326.4 Z" fill="url(#backPineDark)" />
+              <path d="M 42.6 328.8 Q 27.2 338.6 13.9 351.4 Q 29.1 341.2 42.6 328.8 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 69.4 328.8 Q 84.8 338.6 98.1 351.4 Q 82.9 341.2 69.4 328.8 Z" fill="#eaf4ff" opacity="0.45" />
+              <g class="back-tree-lights">
+                <g class="back-gold-light bgl-1">
+                  <circle cx="44.9" cy="236.0" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="44.9" cy="236.0" r="2.1" fill="#ffd86b" />
+                  <circle cx="44.9" cy="236.0" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-2">
+                  <circle cx="70.9" cy="269.3" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="70.9" cy="269.3" r="2.1" fill="#ffd86b" />
+                  <circle cx="70.9" cy="269.3" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-3">
+                  <circle cx="59.0" cy="271.6" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="59.0" cy="271.6" r="2.1" fill="#ffd86b" />
+                  <circle cx="59.0" cy="271.6" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-1">
+                  <circle cx="34.9" cy="304.1" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="34.9" cy="304.1" r="2.1" fill="#ffd86b" />
+                  <circle cx="34.9" cy="304.1" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-2">
+                  <circle cx="52.0" cy="306.0" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="52.0" cy="306.0" r="2.1" fill="#ffd86b" />
+                  <circle cx="52.0" cy="306.0" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-3">
+                  <circle cx="80.1" cy="337.1" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="80.1" cy="337.1" r="2.1" fill="#ffd86b" />
+                  <circle cx="80.1" cy="337.1" r="1.0" fill="#fffbe6" />
+                </g>
+              </g>
+            </g>
+            <g class="back-pine-sway bp-2">
+              <ellipse cx="252" cy="318.0" rx="41.4" ry="67.2" fill="url(#backTreeGoldGlow)" class="back-tree-glow" />
+              <path d="M252 248 C243.7 297.0, 225.3 348.8, 212.9 388.0 L291.1 388.0 C278.7 348.8, 260.3 297.0, 252 248 Z" fill="#061e16" />
+              <path d="M 250.0 260.9 L 243.0 264.4 L 245.8 267.6 L 242.1 271.5 L 242.7 272.2 L 237.1 272.2 L 239.8 275.1 L 236.6 276.1 L 236.8 276.4 L 234.4 277.1 L 238.6 278.4 L 242.0 282.2 L 242.1 277.7 L 243.4 279.2 L 245.4 275.1 L 249.5 279.8 L 248.6 270.7 L 250.3 272.6 L 250.0 266.9 Z" fill="url(#backPineDark)" />
+              <path d="M 254.0 260.9 L 261.0 264.4 L 258.2 267.6 L 261.9 271.5 L 261.3 272.2 L 266.9 272.2 L 264.2 275.1 L 267.4 276.1 L 267.2 276.4 L 269.6 277.1 L 265.4 278.4 L 262.0 282.2 L 261.9 277.7 L 260.6 279.2 L 258.6 275.1 L 254.5 279.8 L 255.4 270.7 L 253.7 272.6 L 254.0 266.9 Z" fill="url(#backPineDark)" />
+              <path d="M 252.0 263.3 L 257.2 269.5 L 253.3 269.5 L 253.9 273.4 L 253.3 273.4 L 256.7 276.6 L 253.1 276.6 L 253.0 279.0 L 252.9 279.0 L 252.0 281.1 L 250.7 279.0 L 246.0 279.0 L 250.3 276.6 L 248.8 276.6 L 250.0 273.4 L 244.4 273.4 L 249.9 269.5 L 247.9 269.5 L 252.0 268.2 Z" fill="url(#backPineDark)" />
+              <path d="M 245.3 267.0 Q 239.5 270.4 236.2 276.5 Q 241.7 272.8 245.3 267.0 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 258.7 267.0 Q 264.5 270.4 267.8 276.5 Q 262.3 272.8 258.7 267.0 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 250.0 285.6 L 241.2 290.6 L 244.1 294.3 L 238.6 299.3 L 239.5 300.3 L 232.3 300.9 L 235.0 304.2 L 230.1 305.4 L 230.5 305.9 L 226.6 306.8 L 232.5 308.4 L 235.9 312.8 L 237.5 307.5 L 239.1 309.5 L 242.4 304.1 L 246.7 309.4 L 247.2 298.1 L 249.2 300.7 L 250.0 292.9 Z" fill="url(#backPineMid)" />
+              <path d="M 254.0 285.6 L 262.8 290.6 L 259.9 294.3 L 265.4 299.3 L 264.5 300.3 L 271.7 300.9 L 269.0 304.2 L 273.9 305.4 L 273.5 305.9 L 277.4 306.8 L 271.5 308.4 L 268.1 312.8 L 266.5 307.5 L 264.9 309.5 L 261.6 304.1 L 257.3 309.4 L 256.8 298.1 L 254.8 300.7 L 254.0 292.9 Z" fill="url(#backPineMid)" />
+              <path d="M 252.0 288.1 L 257.8 295.6 L 253.6 295.6 L 254.5 300.4 L 253.5 300.4 L 257.2 304.5 L 253.3 304.5 L 253.4 307.9 L 253.0 307.9 L 252.0 310.8 L 250.4 307.9 L 245.3 307.9 L 250.0 304.5 L 248.0 304.5 L 249.6 300.4 L 243.5 300.4 L 249.5 295.6 L 247.0 295.6 L 252.0 294.0 Z" fill="url(#backPineDark)" />
+              <path d="M 243.6 293.6 Q 235.4 298.4 229.4 306.1 Q 237.4 300.9 243.6 293.6 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 260.4 293.6 Q 268.6 298.4 274.6 306.1 Q 266.6 300.9 260.4 293.6 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 250.0 310.4 L 239.4 316.9 L 242.4 321.0 L 235.2 327.1 L 236.2 328.5 L 227.4 329.6 L 230.2 333.3 L 223.6 334.7 L 224.2 335.4 L 218.8 336.6 L 226.4 338.4 L 229.9 343.2 L 233.0 337.2 L 234.9 339.8 L 239.5 332.9 L 244.0 339.0 L 245.8 325.6 L 248.2 328.8 L 250.0 318.8 Z" fill="url(#backPineDark)" />
+              <path d="M 254.0 310.4 L 264.6 316.9 L 261.6 321.0 L 268.8 327.1 L 267.8 328.5 L 276.6 329.6 L 273.8 333.3 L 280.4 334.7 L 279.8 335.4 L 285.2 336.6 L 277.6 338.4 L 274.1 343.2 L 271.0 337.2 L 269.1 339.8 L 264.5 332.9 L 260.0 339.0 L 258.2 325.6 L 255.8 328.8 L 254.0 318.8 Z" fill="url(#backPineDark)" />
+              <path d="M 252.0 312.9 L 258.4 321.7 L 253.8 321.7 L 255.0 327.4 L 253.8 327.4 L 257.7 332.4 L 253.5 332.4 L 253.7 336.7 L 253.2 336.7 L 252.0 340.6 L 250.1 336.7 L 244.7 336.7 L 249.6 332.4 L 247.2 332.4 L 249.3 327.4 L 242.6 327.4 L 249.1 321.7 L 246.0 321.7 L 252.0 319.8 Z" fill="url(#backPineDark)" />
+              <path d="M 241.8 320.1 Q 231.2 326.5 222.7 335.7 Q 233.1 329.0 241.8 320.1 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 262.2 320.1 Q 272.8 326.5 281.3 335.7 Q 270.9 329.0 262.2 320.1 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 250.0 335.1 L 237.6 343.2 L 240.7 347.7 L 231.7 354.9 L 233.0 356.7 L 222.5 358.4 L 225.3 362.5 L 217.2 364.0 L 217.8 364.9 L 211.0 366.3 L 220.3 368.4 L 224.0 373.7 L 228.5 366.9 L 230.7 370.0 L 236.6 361.8 L 241.3 368.5 L 244.5 353.0 L 247.2 356.8 L 250.0 344.7 Z" fill="url(#backPineMid)" />
+              <path d="M 254.0 335.1 L 266.4 343.2 L 263.3 347.7 L 272.3 354.9 L 271.0 356.7 L 281.5 358.4 L 278.7 362.5 L 286.8 364.0 L 286.2 364.9 L 293.0 366.3 L 283.7 368.4 L 280.0 373.7 L 275.5 366.9 L 273.3 370.0 L 267.4 361.8 L 262.7 368.5 L 259.5 353.0 L 256.8 356.8 L 254.0 344.7 Z" fill="url(#backPineMid)" />
+              <path d="M 252.0 337.8 L 259.0 347.8 L 254.1 347.8 L 255.6 354.5 L 254.0 354.5 L 258.2 360.4 L 253.8 360.4 L 254.1 365.6 L 253.4 365.6 L 252.0 370.3 L 249.9 365.6 L 244.1 365.6 L 249.3 360.4 L 246.4 360.4 L 248.9 354.5 L 241.7 354.5 L 248.8 347.8 L 245.1 347.8 L 252.0 345.6 Z" fill="url(#backPineDark)" />
+              <path d="M 240.0 346.7 Q 227.0 354.5 216.0 365.3 Q 228.8 357.1 240.0 346.7 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 264.0 346.7 Q 277.0 354.5 288.0 365.3 Q 275.2 357.1 264.0 346.7 Z" fill="#eaf4ff" opacity="0.45" />
+              <g class="back-tree-lights">
+                <g class="back-gold-light bgl-1">
+                  <circle cx="242.5" cy="270.8" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="242.5" cy="270.8" r="2.1" fill="#ffd86b" />
+                  <circle cx="242.5" cy="270.8" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-2">
+                  <circle cx="264.7" cy="297.9" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="264.7" cy="297.9" r="2.1" fill="#ffd86b" />
+                  <circle cx="264.7" cy="297.9" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-3">
+                  <circle cx="255.0" cy="299.8" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="255.0" cy="299.8" r="2.1" fill="#ffd86b" />
+                  <circle cx="255.0" cy="299.8" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-1">
+                  <circle cx="234.1" cy="326.2" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="234.1" cy="326.2" r="2.1" fill="#ffd86b" />
+                  <circle cx="234.1" cy="326.2" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-2">
+                  <circle cx="248.0" cy="327.8" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="248.0" cy="327.8" r="2.1" fill="#ffd86b" />
+                  <circle cx="248.0" cy="327.8" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-3">
+                  <circle cx="272.5" cy="353.1" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="272.5" cy="353.1" r="2.1" fill="#ffd86b" />
+                  <circle cx="272.5" cy="353.1" r="1.0" fill="#fffbe6" />
+                </g>
+              </g>
+            </g>
+            <g class="back-pine-sway bp-3">
+              <ellipse cx="438" cy="317.0" rx="41.4" ry="68.2" fill="url(#backTreeGoldGlow)" class="back-tree-glow" />
+              <path d="M438 246 C429.7 295.7, 411.3 348.2, 398.9 388.0 L477.1 388.0 C464.7 348.2, 446.3 295.7, 438 246 Z" fill="#061e16" />
+              <path d="M 436.0 259.1 L 428.9 262.7 L 431.8 265.8 L 428.1 269.8 L 428.7 270.5 L 423.1 270.6 L 425.7 273.5 L 422.6 274.5 L 422.8 274.7 L 420.4 275.5 L 424.6 276.7 L 428.1 280.5 L 428.1 276.0 L 429.4 277.5 L 431.4 273.4 L 435.6 278.0 L 434.6 268.9 L 436.3 270.9 L 436.0 265.1 Z" fill="url(#backPineDark)" />
+              <path d="M 440.0 259.1 L 447.1 262.7 L 444.2 265.8 L 447.9 269.8 L 447.3 270.5 L 452.9 270.6 L 450.3 273.5 L 453.4 274.5 L 453.2 274.7 L 455.6 275.5 L 451.4 276.7 L 447.9 280.5 L 447.9 276.0 L 446.6 277.5 L 444.6 273.4 L 440.4 278.0 L 441.4 268.9 L 439.7 270.9 L 440.0 265.1 Z" fill="url(#backPineDark)" />
+              <path d="M 438.0 261.5 L 443.2 267.7 L 439.3 267.7 L 439.9 271.7 L 439.3 271.7 L 442.7 274.9 L 439.1 274.9 L 439.0 277.4 L 438.9 277.4 L 438.0 279.5 L 436.7 277.4 L 432.0 277.4 L 436.3 274.9 L 434.8 274.9 L 436.0 271.7 L 430.4 271.7 L 435.9 267.7 L 433.9 267.7 L 438.0 266.5 Z" fill="url(#backPineDark)" />
+              <path d="M 431.3 265.3 Q 425.5 268.8 422.2 274.9 Q 427.7 271.1 431.3 265.3 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 444.7 265.3 Q 450.5 268.8 453.8 274.9 Q 448.3 271.1 444.7 265.3 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 436.0 284.2 L 427.2 289.3 L 430.1 292.9 L 424.6 298.0 L 425.5 299.0 L 418.3 299.6 L 421.0 303.0 L 416.1 304.2 L 416.5 304.7 L 412.6 305.6 L 418.5 307.2 L 422.0 311.5 L 423.5 306.2 L 425.2 308.2 L 428.4 302.7 L 432.7 308.1 L 433.2 296.7 L 435.3 299.3 L 436.0 291.4 Z" fill="url(#backPineMid)" />
+              <path d="M 440.0 284.2 L 448.8 289.3 L 445.9 292.9 L 451.4 298.0 L 450.5 299.0 L 457.7 299.6 L 455.0 303.0 L 459.9 304.2 L 459.5 304.7 L 463.4 305.6 L 457.5 307.2 L 454.0 311.5 L 452.5 306.2 L 450.8 308.2 L 447.6 302.7 L 443.3 308.1 L 442.8 296.7 L 440.7 299.3 L 440.0 291.4 Z" fill="url(#backPineMid)" />
+              <path d="M 438.0 286.7 L 443.8 294.2 L 439.6 294.2 L 440.5 299.1 L 439.5 299.1 L 443.2 303.2 L 439.3 303.2 L 439.4 306.7 L 439.0 306.7 L 438.0 309.6 L 436.4 306.7 L 431.3 306.7 L 436.0 303.2 L 434.0 303.2 L 435.6 299.1 L 429.5 299.1 L 435.5 294.2 L 433.0 294.2 L 438.0 292.6 Z" fill="url(#backPineDark)" />
+              <path d="M 429.6 292.2 Q 421.4 297.1 415.4 304.9 Q 423.4 299.6 429.6 292.2 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 446.4 292.2 Q 454.6 297.1 460.6 304.9 Q 452.6 299.6 446.4 292.2 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 436.0 309.3 L 425.4 315.9 L 428.4 320.0 L 421.2 326.2 L 422.2 327.6 L 413.4 328.8 L 416.1 332.5 L 409.6 333.9 L 410.2 334.6 L 404.8 335.8 L 412.4 337.6 L 416.0 342.4 L 419.0 336.3 L 420.9 338.9 L 425.5 332.0 L 430.0 338.0 L 431.8 324.6 L 434.2 327.8 L 436.0 317.7 Z" fill="url(#backPineDark)" />
+              <path d="M 440.0 309.3 L 450.6 315.9 L 447.6 320.0 L 454.8 326.2 L 453.8 327.6 L 462.6 328.8 L 459.9 332.5 L 466.4 333.9 L 465.8 334.6 L 471.2 335.8 L 463.6 337.6 L 460.0 342.4 L 457.0 336.3 L 455.1 338.9 L 450.5 332.0 L 446.0 338.0 L 444.2 324.6 L 441.8 327.8 L 440.0 317.7 Z" fill="url(#backPineDark)" />
+              <path d="M 438.0 311.9 L 444.4 320.7 L 439.8 320.7 L 441.0 326.5 L 439.8 326.5 L 443.7 331.6 L 439.5 331.6 L 439.7 335.9 L 439.2 335.9 L 438.0 339.8 L 436.1 335.9 L 430.7 335.9 L 435.6 331.6 L 433.2 331.6 L 435.3 326.5 L 428.6 326.5 L 435.1 320.7 L 432.0 320.7 L 438.0 318.8 Z" fill="url(#backPineDark)" />
+              <path d="M 427.8 319.2 Q 417.2 325.6 408.7 334.9 Q 419.1 328.1 427.8 319.2 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 448.2 319.2 Q 458.8 325.6 467.3 334.9 Q 456.9 328.1 448.2 319.2 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 436.0 334.4 L 423.5 342.6 L 426.7 347.1 L 417.7 354.4 L 419.0 356.1 L 408.5 358.0 L 411.3 362.0 L 403.1 363.6 L 403.8 364.6 L 397.0 366.0 L 406.3 368.0 L 410.0 373.3 L 414.5 366.4 L 416.7 369.5 L 422.6 361.2 L 427.4 367.9 L 430.5 352.4 L 433.2 356.2 L 436.0 344.0 Z" fill="url(#backPineMid)" />
+              <path d="M 440.0 334.4 L 452.5 342.6 L 449.3 347.1 L 458.3 354.4 L 457.0 356.1 L 467.5 358.0 L 464.7 362.0 L 472.9 363.6 L 472.2 364.6 L 479.0 366.0 L 469.7 368.0 L 466.0 373.3 L 461.5 366.4 L 459.3 369.5 L 453.4 361.2 L 448.6 367.9 L 445.5 352.4 L 442.8 356.2 L 440.0 344.0 Z" fill="url(#backPineMid)" />
+              <path d="M 438.0 337.1 L 445.0 347.2 L 440.1 347.2 L 441.6 353.9 L 440.0 353.9 L 444.2 359.9 L 439.8 359.9 L 440.1 365.2 L 439.4 365.2 L 438.0 370.0 L 435.9 365.2 L 430.1 365.2 L 435.3 359.9 L 432.4 359.9 L 434.9 353.9 L 427.7 353.9 L 434.8 347.2 L 431.1 347.2 L 438.0 344.9 Z" fill="url(#backPineDark)" />
+              <path d="M 426.0 346.1 Q 413.0 354.0 402.0 364.9 Q 414.8 356.6 426.0 346.1 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 450.0 346.1 Q 463.0 354.0 474.0 364.9 Q 461.2 356.6 450.0 346.1 Z" fill="#eaf4ff" opacity="0.45" />
+              <g class="back-tree-lights">
+                <g class="back-gold-light bgl-1">
+                  <circle cx="428.5" cy="269.1" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="428.5" cy="269.1" r="2.1" fill="#ffd86b" />
+                  <circle cx="428.5" cy="269.1" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-2">
+                  <circle cx="450.7" cy="296.6" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="450.7" cy="296.6" r="2.1" fill="#ffd86b" />
+                  <circle cx="450.7" cy="296.6" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-3">
+                  <circle cx="441.0" cy="298.5" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="441.0" cy="298.5" r="2.1" fill="#ffd86b" />
+                  <circle cx="441.0" cy="298.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-1">
+                  <circle cx="420.1" cy="325.3" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="420.1" cy="325.3" r="2.1" fill="#ffd86b" />
+                  <circle cx="420.1" cy="325.3" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-2">
+                  <circle cx="434.0" cy="326.9" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="434.0" cy="326.9" r="2.1" fill="#ffd86b" />
+                  <circle cx="434.0" cy="326.9" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-3">
+                  <circle cx="458.5" cy="352.6" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="458.5" cy="352.6" r="2.1" fill="#ffd86b" />
+                  <circle cx="458.5" cy="352.6" r="1.0" fill="#fffbe6" />
+                </g>
+              </g>
+            </g>
+            <g class="back-pine-sway bp-1">
+              <ellipse cx="598" cy="289.0" rx="50.4" ry="85.4" fill="url(#backTreeGoldGlow)" class="back-tree-glow" />
+              <path d="M598 200 C587.9 262.3, 565.5 328.2, 550.4 378.0 L645.6 378.0 C630.5 328.2, 608.1 262.3, 598 200 Z" fill="#061e16" />
+              <path d="M 596.0 217.0 L 588.2 221.3 L 591.0 224.4 L 586.5 229.1 L 587.2 229.8 L 580.8 230.6 L 583.5 233.5 L 579.5 235.2 L 579.8 235.5 L 576.6 236.9 L 581.6 237.5 L 585.0 241.3 L 585.8 236.1 L 587.2 237.6 L 589.9 232.7 L 594.1 237.3 L 593.8 227.5 L 595.6 229.4 L 596.0 223.0 Z" fill="url(#backPineDark)" />
+              <path d="M 600.0 217.0 L 607.8 221.3 L 605.0 224.4 L 609.5 229.1 L 608.8 229.8 L 615.2 230.6 L 612.5 233.5 L 616.5 235.2 L 616.2 235.5 L 619.4 236.9 L 614.4 237.5 L 611.0 241.3 L 610.2 236.1 L 608.8 237.6 L 606.1 232.7 L 601.9 237.3 L 602.2 227.5 L 600.4 229.4 L 600.0 223.0 Z" fill="url(#backPineDark)" />
+              <path d="M 598.0 219.4 L 603.2 226.3 L 599.3 226.3 L 599.9 231.0 L 599.3 231.0 L 602.7 235.0 L 599.1 235.0 L 599.0 238.2 L 598.9 238.2 L 598.0 240.9 L 596.7 238.2 L 592.0 238.2 L 596.3 235.0 L 594.8 235.0 L 596.0 231.0 L 590.4 231.0 L 595.9 226.3 L 593.9 226.3 L 598.0 224.3 Z" fill="url(#backPineDark)" />
+              <path d="M 590.5 223.9 Q 583.5 228.5 578.9 235.8 Q 585.7 230.9 590.5 223.9 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 605.5 223.9 Q 612.5 228.5 617.1 235.8 Q 610.3 230.9 605.5 223.9 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 596.0 248.6 L 586.1 254.6 L 589.0 258.2 L 582.4 264.2 L 583.3 265.3 L 574.9 266.9 L 577.6 270.2 L 571.7 272.4 L 572.1 272.8 L 567.1 274.8 L 574.1 275.3 L 577.6 279.6 L 580.2 273.4 L 581.9 275.4 L 586.2 269.0 L 590.6 274.3 L 592.1 262.0 L 594.2 264.6 L 596.0 255.8 Z" fill="url(#backPineMid)" />
+              <path d="M 600.0 248.6 L 609.9 254.6 L 607.0 258.2 L 613.6 264.2 L 612.7 265.3 L 621.1 266.9 L 618.4 270.2 L 624.3 272.4 L 623.9 272.8 L 628.9 274.8 L 621.9 275.3 L 618.4 279.6 L 615.8 273.4 L 614.1 275.4 L 609.8 269.0 L 605.4 274.3 L 603.9 262.0 L 601.8 264.6 L 600.0 255.8 Z" fill="url(#backPineMid)" />
+              <path d="M 598.0 251.1 L 603.8 259.5 L 599.6 259.5 L 600.5 265.4 L 599.5 265.4 L 603.2 270.5 L 599.3 270.5 L 599.4 274.8 L 599.0 274.8 L 598.0 278.8 L 596.4 274.8 L 591.3 274.8 L 596.0 270.5 L 594.0 270.5 L 595.6 265.4 L 589.5 265.4 L 595.5 259.5 L 593.0 259.5 L 598.0 257.0 Z" fill="url(#backPineDark)" />
+              <path d="M 588.4 257.5 Q 578.5 264.0 570.7 273.3 Q 580.5 266.5 588.4 257.5 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 607.6 257.5 Q 617.5 264.0 625.3 273.3 Q 615.5 266.5 607.6 257.5 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 596.0 280.2 L 583.9 288.0 L 587.0 292.0 L 578.3 299.4 L 579.3 300.8 L 569.0 303.2 L 571.8 306.9 L 563.8 309.5 L 564.4 310.2 L 557.6 312.6 L 566.6 313.2 L 570.3 317.9 L 574.7 310.7 L 576.6 313.2 L 582.7 305.2 L 587.2 311.2 L 590.4 296.6 L 592.8 299.8 L 596.0 288.6 Z" fill="url(#backPineDark)" />
+              <path d="M 600.0 280.2 L 612.1 288.0 L 609.0 292.0 L 617.7 299.4 L 616.7 300.8 L 627.0 303.2 L 624.2 306.9 L 632.2 309.5 L 631.6 310.2 L 638.4 312.6 L 629.4 313.2 L 625.7 317.9 L 621.3 310.7 L 619.4 313.2 L 613.3 305.2 L 608.8 311.2 L 605.6 296.6 L 603.2 299.8 L 600.0 288.6 Z" fill="url(#backPineDark)" />
+              <path d="M 598.0 282.7 L 604.4 292.7 L 599.8 292.7 L 601.0 299.7 L 599.8 299.7 L 603.7 306.0 L 599.5 306.0 L 599.7 311.5 L 599.2 311.5 L 598.0 316.6 L 596.1 311.5 L 590.7 311.5 L 595.6 306.0 L 593.2 306.0 L 595.3 299.7 L 588.6 299.7 L 595.1 292.7 L 592.0 292.7 L 598.0 289.6 Z" fill="url(#backPineDark)" />
+              <path d="M 586.3 291.2 Q 573.4 299.6 562.6 310.8 Q 575.3 302.1 586.3 291.2 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 609.7 291.2 Q 622.6 299.6 633.4 310.8 Q 620.7 302.1 609.7 291.2 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 596.0 311.8 L 581.7 321.4 L 584.9 325.8 L 574.1 334.6 L 575.4 336.3 L 563.1 339.6 L 566.0 343.6 L 556.0 346.7 L 556.7 347.6 L 548.0 350.4 L 559.2 351.0 L 563.0 356.2 L 569.2 348.0 L 571.4 351.0 L 579.1 341.4 L 583.9 348.0 L 588.7 331.1 L 591.5 334.9 L 596.0 321.4 Z" fill="url(#backPineMid)" />
+              <path d="M 600.0 311.8 L 614.3 321.4 L 611.1 325.8 L 621.9 334.6 L 620.6 336.3 L 632.9 339.6 L 630.0 343.6 L 640.0 346.7 L 639.3 347.6 L 648.0 350.4 L 636.8 351.0 L 633.0 356.2 L 626.8 348.0 L 624.6 351.0 L 616.9 341.4 L 612.1 348.0 L 607.3 331.1 L 604.5 334.9 L 600.0 321.4 Z" fill="url(#backPineMid)" />
+              <path d="M 598.0 314.4 L 605.0 325.9 L 600.1 325.9 L 601.6 334.1 L 600.0 334.1 L 604.2 341.5 L 599.8 341.5 L 600.1 348.2 L 599.4 348.2 L 598.0 354.4 L 595.9 348.2 L 590.1 348.2 L 595.3 341.5 L 592.4 341.5 L 594.9 334.1 L 587.7 334.1 L 594.8 325.9 L 591.1 325.9 L 598.0 322.3 Z" fill="url(#backPineDark)" />
+              <path d="M 584.2 324.9 Q 568.2 335.1 554.4 348.3 Q 570.1 337.7 584.2 324.9 Z" fill="#eaf4ff" opacity="0.45" />
+              <path d="M 611.8 324.9 Q 627.8 335.1 641.6 348.3 Q 625.9 337.7 611.8 324.9 Z" fill="#eaf4ff" opacity="0.45" />
+              <g class="back-tree-lights">
+                <g class="back-gold-light bgl-1">
+                  <circle cx="586.4" cy="229.0" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="586.4" cy="229.0" r="2.1" fill="#ffd86b" />
+                  <circle cx="586.4" cy="229.0" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-2">
+                  <circle cx="613.5" cy="263.5" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="613.5" cy="263.5" r="2.1" fill="#ffd86b" />
+                  <circle cx="613.5" cy="263.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-3">
+                  <circle cx="601.0" cy="265.8" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="601.0" cy="265.8" r="2.1" fill="#ffd86b" />
+                  <circle cx="601.0" cy="265.8" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-1">
+                  <circle cx="576.2" cy="299.4" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="576.2" cy="299.4" r="2.1" fill="#ffd86b" />
+                  <circle cx="576.2" cy="299.4" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-2">
+                  <circle cx="594.0" cy="301.5" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="594.0" cy="301.5" r="2.1" fill="#ffd86b" />
+                  <circle cx="594.0" cy="301.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="back-gold-light bgl-3">
+                  <circle cx="623.0" cy="333.6" r="7" fill="url(#treeHaloGold)" opacity="0.72" />
+                  <circle cx="623.0" cy="333.6" r="2.1" fill="#ffd86b" />
+                  <circle cx="623.0" cy="333.6" r="1.0" fill="#fffbe6" />
+                </g>
+              </g>
+            </g>
+          </g>
+
+          <!-- 4. Realistic Snowy Perspective Street & Snowbanks (#EAF4FF) -->
+          <path d="M324 410 L360 410 L534 620 L146 620 Z" fill="url(#snowRoadGrad)" />
+
+          <!-- Subtle snow-covered tire ruts along road -->
+          <path d="M335 412 C320 468, 268 540, 212 620" stroke="rgba(45, 78, 128, 0.32)" stroke-width="9" fill="none" />
+          <path d="M337 412 C323 468, 274 540, 222 620" stroke="#eaf4ff" stroke-width="2" opacity="0.65" fill="none" />
+          <path d="M350 412 C366 470, 418 542, 474 620" stroke="rgba(45, 78, 128, 0.3)" stroke-width="9" fill="none" />
+          <path d="M348 412 C363 470, 412 542, 464 620" stroke="#eaf4ff" stroke-width="2" opacity="0.65" fill="none" />
+
+          <!-- Snow-Covered Sidewalks & Sculpted Curb Snowdrifts (#EAF4FF) -->
+          <path d="M0 434 Q158 424 324 410 L214 620 L0 620 Z" fill="url(#snowBankGradL)" />
+          <path d="M360 410 Q502 422 640 434 L640 620 L462 620 Z" fill="url(#snowBankGradR)" />
+
+          <!-- Sculpted snow curb berms with crisp highlight + blue shadow -->
+          <path d="M324 410 Q278 508 210 620" stroke="#85a7d1" stroke-width="6" fill="none" />
+          <path d="M322 410 Q274 508 204 620" stroke="#eaf4ff" stroke-width="4" fill="none" />
+          <path d="M360 410 Q406 508 468 620" stroke="#85a7d1" stroke-width="6" fill="none" />
+          <path d="M362 410 Q410 508 474 620" stroke="#eaf4ff" stroke-width="4" fill="none" />
+
+          <!-- Warm #E0A526 Lamp Light Pools on #EAF4FF Snow -->
+          <ellipse cx="222" cy="494" rx="52" ry="15" fill="url(#lampSnowPool)" />
+          <ellipse cx="282" cy="448" rx="34" ry="10" fill="url(#lampSnowPool)" />
+          <ellipse cx="426" cy="456" rx="36" ry="11" fill="url(#lampSnowPool)" />
+          <ellipse cx="526" cy="520" rx="58" ry="17" fill="url(#lampSnowPool)" />
+
+          <!-- 5. Distant Horizon European Gabled Cottages & Warm Golden Glow -->
+          <g class="euro-horizon-cottages">
+            <!-- Left Horizon Bavarian Cottage -->
+            <rect x="298" y="374" width="28" height="38" fill="#11284d" />
+            <polygon points="294,376 312,356 330,376" fill="#0d1e3b" />
+            <path d="M292 377 L312 354 L332 377 Q320 374 312 361 Q304 374 292 377 Z" fill="#eaf4ff" />
+            <path d="M302 375 L312 363 L322 375 M312 363 V375" stroke="#1b120e" stroke-width="1.2" fill="none" />
+            <rect x="304" y="384" width="6" height="9" rx="1" fill="url(#warmWindow)" class="lamp-glow" />
+            <rect x="314" y="384" width="6" height="9" rx="1" fill="url(#warmWindow)" class="lamp-glow" />
+            <circle cx="301" cy="376" r="1.4" fill="#ffd86b" />
+            <circle cx="312" cy="364" r="1.4" fill="#ffd86b" />
+            <circle cx="323" cy="376" r="1.4" fill="#ffd86b" />
+
+            <!-- Right Horizon Stepped-Gable Cottage -->
+            <rect x="362" y="372" width="30" height="40" fill="#11284d" />
+            <polygon points="358,374 377,354 396,374" fill="#0d1e3b" />
+            <path d="M356 375 L377 352 L398 375 Q386 372 377 359 Q368 372 356 375 Z" fill="#eaf4ff" />
+            <path d="M366 373 L377 360 L388 373 M377 360 V373" stroke="#1b120e" stroke-width="1.2" fill="none" />
+            <rect x="368" y="382" width="7" height="9" rx="1" fill="url(#warmWindow)" class="lamp-glow" />
+            <rect x="379" y="382" width="7" height="9" rx="1" fill="url(#warmWindow)" class="lamp-glow" />
+            <circle cx="366" cy="374" r="1.4" fill="#ffd86b" />
+            <circle cx="377" cy="362" r="1.4" fill="#ffd86b" />
+            <circle cx="388" cy="374" r="1.4" fill="#ffd86b" />
+          </g>
+
+          <!-- 6. Left Side European Alpine & Half-Timbered Christmas Houses -->
+          <!-- Left Midground Bavarian Chalet -->
+          <g class="euro-house-left-mid">
+            <!-- Plaster & Stone Base Facade -->
+            <polygon points="184,344 268,366 268,452 184,468" fill="url(#euroPlasterWarm)" />
+            <polygon points="184,432 268,422 268,452 184,468" fill="url(#euroStonePlinth)" />
+            <polygon points="268,366 292,374 292,442 268,452" fill="url(#houseSideDark)" />
+
+            <!-- Half-Timbered Oak Framing (Fachwerk) -->
+            <g stroke="url(#euroTimber)" stroke-width="2.4" fill="none">
+              <line x1="186" y1="346" x2="186" y2="432" />
+              <line x1="226" y1="355" x2="226" y2="426" />
+              <line x1="266" y1="366" x2="266" y2="422" />
+              <line x1="184" y1="398" x2="268" y2="408" />
+              <line x1="184" y1="346" x2="268" y2="366" />
+              <line x1="186" y1="398" x2="205" y2="352" stroke-width="1.8" />
+              <line x1="266" y1="408" x2="246" y2="360" stroke-width="1.8" />
+            </g>
+
+            <!-- Brick Chimney + Snow Cap + Smoke -->
+            <polygon points="242,294 256,294 256,342 242,334" fill="#182742" />
+            <path d="M240 294 Q249 288 258 294 L256 298 L242 298 Z" fill="#eaf4ff" />
+
+            <!-- Steep Alpine Roof + Gable Timber -->
+            <polygon points="178,346 228,296 276,368" fill="#163059" />
+            <g stroke="url(#euroTimber)" stroke-width="2.2" fill="none">
+              <line x1="228" y1="302" x2="228" y2="354" />
+              <line x1="202" y1="326" x2="252" y2="338" />
+              <line x1="196" y1="348" x2="228" y2="318" stroke-width="1.6" />
+              <line x1="258" y1="360" x2="228" y2="318" stroke-width="1.6" />
+            </g>
+            <path d="M170 348 L228 292 L294 368 L272 368 Q248 334 228 308 Q200 356 170 348 Z" fill="url(#roofSnowGrad)" />
+
+            <!-- Attic Gable Window -->
+            <circle cx="228" cy="332" r="14" fill="url(#windowBloom)" />
+            <path d="M222 338 V328 A6 6 0 0 1 234 328 V338 Z" fill="url(#warmWindow)" stroke="#1a120d" stroke-width="1.5" class="lamp-glow" />
+
+            <!-- #E0A526 Window Ambient Blooms -->
+            <circle cx="212" cy="378" r="24" fill="url(#windowBloom)" />
+            <circle cx="246" cy="383" r="22" fill="url(#windowBloom)" />
+            <circle cx="215" cy="422" r="26" fill="url(#windowBloom)" />
+
+            <!-- European Windows with Wooden Shutters & Snow Sills -->
+            <g>
+              <rect x="197" y="364" width="5" height="26" rx="1" fill="#2b1b16" />
+              <rect x="223" y="366" width="5" height="26" rx="1" fill="#2b1b16" />
+              <rect x="202" y="364" width="21" height="26" rx="2" fill="#081429" />
+              <rect x="204" y="366" width="17" height="22" rx="1.5" fill="url(#warmWindow)" class="lamp-glow" />
+              <path d="M212.5 366 V388 M204 377 H221" stroke="#1e1508" stroke-width="1.5" />
+              <rect x="200" y="389" width="25" height="3.5" rx="1.5" fill="#eaf4ff" />
+
+              <rect x="231" y="369" width="5" height="24" rx="1" fill="#2b1b16" />
+              <rect x="255" y="371" width="5" height="24" rx="1" fill="#2b1b16" />
+              <rect x="236" y="369" width="19" height="24" rx="2" fill="#081429" />
+              <rect x="238" y="371" width="15" height="20" rx="1.5" fill="url(#warmWindow)" class="lamp-glow" />
+              <path d="M245.5 371 V391 M238 381 H253" stroke="#1e1508" stroke-width="1.4" />
+              <rect x="234" y="392" width="23" height="3" rx="1.5" fill="#eaf4ff" />
+
+              <!-- Ground-floor arched window + timber door -->
+              <rect x="202" y="408" width="26" height="32" rx="2" fill="#081429" />
+              <rect x="204" y="410" width="22" height="28" rx="1.5" fill="url(#warmWindow)" class="lamp-glow" />
+              <path d="M215 410 V438 M204 424 H226" stroke="#1e1508" stroke-width="1.6" />
+              <rect x="200" y="438" width="30" height="3.5" rx="1.5" fill="#eaf4ff" />
+            </g>
+
+            <!-- Timber Balcony Rail & Pine Garland -->
+            <path d="M192 399 L258 407" stroke="#281a14" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M194 402 Q209 408 224 404 Q240 410 256 407" stroke="#155238" stroke-width="3.2" fill="none" />
+
+            <!-- Golden Serial Lights on Roof & Balcony -->
+              <g class="house-serial-garland">
+                <path d="M 178.0 344.0 Q 185.0 340.7 192.0 331.0 Q 199.0 327.7 206.0 318.0 Q 213.0 314.7 220.0 305.0 Q 224.0 304.7 228.0 298.0 Q 235.0 308.7 242.0 313.0 Q 249.0 324.2 256.0 329.0 Q 263.0 340.2 270.0 345.0 Q 277.0 356.2 284.0 361.0" stroke="rgba(10, 20, 38, 0.72)" stroke-width="1.1" fill="none" />
+                <g class="house-serial-light hsl-1">
+                  <circle cx="178.0" cy="345.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="178.0" cy="345.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="178.0" cy="345.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-3">
+                  <circle cx="206.0" cy="319.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="206.0" cy="319.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="206.0" cy="319.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-2">
+                  <circle cx="228.0" cy="299.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="228.0" cy="299.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="228.0" cy="299.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-1">
+                  <circle cx="256.0" cy="330.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="256.0" cy="330.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="256.0" cy="330.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-3">
+                  <circle cx="284.0" cy="362.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="284.0" cy="362.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="284.0" cy="362.5" r="1.0" fill="#fffbe6" />
+                </g>
+              </g>
+              <g class="house-serial-garland">
+                <path d="M 194.0 400.0 Q 201.5 404.2 209.0 402.0 Q 216.5 406.2 224.0 404.0 Q 231.5 408.2 239.0 406.0 Q 246.5 410.2 254.0 408.0" stroke="rgba(10, 20, 38, 0.72)" stroke-width="1.1" fill="none" />
+                <g class="house-serial-light hsl-1">
+                  <circle cx="194.0" cy="401.5" r="5.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="194.0" cy="401.5" r="1.7" fill="#ffd24c" />
+                  <circle cx="194.0" cy="401.5" r="0.9" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-3">
+                  <circle cx="224.0" cy="405.5" r="5.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="224.0" cy="405.5" r="1.7" fill="#ffd24c" />
+                  <circle cx="224.0" cy="405.5" r="0.9" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-2">
+                  <circle cx="254.0" cy="409.5" r="5.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="254.0" cy="409.5" r="1.7" fill="#ffd24c" />
+                  <circle cx="254.0" cy="409.5" r="0.9" fill="#fffbe6" />
+                </g>
+              </g>
+          </g>
+
+          <!-- Left Foreground Grand European Townhouse -->
+          <g class="euro-house-left-fg">
+            <!-- Stone Ground Plinth & Warm Plaster Upper Facade -->
+            <polygon points="34,306 194,340 194,484 34,514" fill="url(#euroPlasterWarm)" />
+            <polygon points="34,424 194,434 194,484 34,514" fill="url(#euroStonePlinth)" />
+            <polygon points="0,314 34,306 34,514 0,506" fill="url(#houseSideDark)" />
+
+            <!-- Subtle European Stonework & Half-Timber Beams -->
+            <g stroke="rgba(255, 255, 255, 0.06)" stroke-width="1">
+              <line x1="34" y1="454" x2="194" y2="458" />
+              <line x1="34" y1="478" x2="194" y2="472" />
+              <line x1="68" y1="430" x2="68" y2="506" />
+              <line x1="124" y1="432" x2="124" y2="496" />
+            </g>
+            <g stroke="url(#euroTimber)" stroke-width="3.2" fill="none">
+              <line x1="36" y1="308" x2="36" y2="424" />
+              <line x1="94" y1="320" x2="94" y2="428" />
+              <line x1="136" y1="329" x2="136" y2="430" />
+              <line x1="192" y1="340" x2="192" y2="434" />
+              <line x1="34" y1="336" x2="194" y2="364" stroke-width="2.6" />
+              <line x1="34" y1="406" x2="194" y2="418" stroke-width="2.8" />
+              <line x1="36" y1="336" x2="58" y2="313" stroke-width="2.2" />
+              <line x1="192" y1="364" x2="170" y2="336" stroke-width="2.2" />
+            </g>
+
+            <!-- Brick Chimney + Snow Cap + Smoke Wisp -->
+            <polygon points="136,242 155,242 155,296 136,282" fill="#182640" />
+            <path d="M133 242 Q145 235 158 242 L155 247 L136 247 Z" fill="#eaf4ff" />
+            <path d="M145 234 C142 218, 152 206, 147 188 C143 174, 152 162, 148 148" stroke="rgba(234, 244, 255, 0.16)" stroke-width="6" stroke-linecap="round" fill="none" />
+
+            <!-- Steep European Gable + Timber Crossbeams + Roof Dormer -->
+            <polygon points="34,306 116,240 198,340" fill="#17325c" />
+            <g stroke="url(#euroTimber)" stroke-width="2.8" fill="none">
+              <line x1="116" y1="246" x2="116" y2="324" />
+              <line x1="74" y1="278" x2="156" y2="294" />
+              <line x1="58" y1="311" x2="116" y2="262" stroke-width="2.1" />
+              <line x1="174" y1="334" x2="116" y2="262" stroke-width="2.1" />
+            </g>
+            <!-- Glowing Gable Roundel Window -->
+            <circle cx="116" cy="284" r="14" fill="url(#windowBloom)" />
+            <circle cx="116" cy="284" r="8.5" fill="#071328" />
+            <circle cx="116" cy="284" r="6.8" fill="url(#warmWindow)" class="lamp-glow" />
+            <path d="M116 277.2 V290.8 M109.2 284 H122.8" stroke="#1e1508" stroke-width="1.3" />
+            <!-- Thick Sculpted #EAF4FF Roof Snow -->
+            <path d="M20 308 L116 234 L206 340 Q176 346 116 254 Q66 312 20 308 Z" fill="url(#roofSnowGrad)" />
+
+            <!-- Timber Porch Awning & Carved Brackets -->
+            <polygon points="38,412 198,424 206,444 32,434" fill="#12284d" />
+            <path d="M32 409 L204 422 Q196 436 150 432 Q90 429 32 424 Z" fill="url(#roofSnowGrad)" />
+
+            <!-- #E0A526 Window Glow Blooms -->
+            <circle cx="72" cy="364" r="28" fill="url(#windowBloom)" />
+            <circle cx="115" cy="369" r="28" fill="url(#windowBloom)" />
+            <circle cx="158" cy="374" r="26" fill="url(#windowBloom)" />
+            <circle cx="84" cy="464" r="40" fill="url(#windowBloom)" />
+            <circle cx="148" cy="464" r="34" fill="url(#windowBloom)" />
+
+            <!-- Upper European Windows with Wooden Shutters, Snow Sills & Window Boxes -->
+            <g>
+              <rect x="53" y="344" width="6" height="38" rx="1" fill="#2c1b15" />
+              <rect x="85" y="346" width="6" height="38" rx="1" fill="#2c1b15" />
+              <rect x="59" y="344" width="26" height="38" rx="2" fill="#071328" />
+              <rect x="61" y="346" width="22" height="34" rx="1.5" fill="url(#warmWindow)" class="lamp-glow" />
+              <path d="M72 346 V380 M61 363 H83" stroke="#1e1508" stroke-width="1.7" />
+              <rect x="56" y="381" width="32" height="6" rx="1.5" fill="#2d1c15" />
+              <path d="M56 381 Q72 377 88 381 Z" fill="#eaf4ff" />
+
+              <rect x="96" y="349" width="6" height="37" rx="1" fill="#2c1b15" />
+              <rect x="128" y="351" width="6" height="37" rx="1" fill="#2c1b15" />
+              <rect x="102" y="349" width="26" height="37" rx="2" fill="#071328" />
+              <rect x="104" y="351" width="22" height="33" rx="1.5" fill="url(#warmWindow)" class="lamp-glow" />
+              <path d="M115 351 V384 M104 367 H126" stroke="#1e1508" stroke-width="1.7" />
+              <rect x="99" y="385" width="32" height="6" rx="1.5" fill="#2d1c15" />
+              <path d="M99 385 Q115 381 131 385 Z" fill="#eaf4ff" />
+
+              <rect x="139" y="354" width="6" height="35" rx="1" fill="#2c1b15" />
+              <rect x="170" y="356" width="6" height="35" rx="1" fill="#2c1b15" />
+              <rect x="145" y="354" width="25" height="35" rx="2" fill="#071328" />
+              <rect x="147" y="356" width="21" height="31" rx="1.5" fill="url(#warmWindow)" class="lamp-glow" />
+              <path d="M157.5 356 V387 M147 371 H168" stroke="#1e1508" stroke-width="1.7" />
+              <rect x="142" y="388" width="31" height="5.5" rx="1.5" fill="#2d1c15" />
+              <path d="M142 388 Q157.5 384 173 388 Z" fill="#eaf4ff" />
+            </g>
+
+            <!-- Ground-Floor European Bay Window & Arched Wooden Front Door -->
+            <rect x="60" y="440" width="48" height="48" rx="3" fill="#071328" />
+            <rect x="62" y="442" width="44" height="44" rx="2" fill="url(#warmWindow)" class="lamp-glow" />
+            <path d="M76 442 V486 M91 442 V486 M62 464 H106" stroke="#1e1508" stroke-width="1.8" />
+            <rect x="58" y="486" width="52" height="4.5" rx="2" fill="#eaf4ff" />
+
+            <!-- Arched European Timber Door with Warm Glass Panes & Wreath -->
+            <path d="M132 492 V454 A16 16 0 0 1 164 454 V490 Z" fill="#2d1b14" stroke="#071328" stroke-width="2" />
+            <path d="M137 464 V454 A11 11 0 0 1 159 454 V464 Z" fill="url(#warmWindow)" class="lamp-glow" />
+            <circle cx="148" cy="475" r="6" fill="none" stroke="#155238" stroke-width="3.6" />
+            <circle cx="148" cy="480" r="1.8" fill="#ef4444" />
+
+            <!-- Timber Porch Pillars -->
+            <rect x="46" y="428" width="7" height="76" fill="#1c1412" />
+            <rect x="116" y="432" width="7" height="62" fill="#1c1412" />
+            <rect x="180" y="436" width="7" height="52" fill="#1c1412" />
+
+            <!-- Evergreen Wreaths with Red Bows -->
+            <g>
+              <circle cx="72" cy="399" r="7.5" fill="none" stroke="#155238" stroke-width="4" />
+              <circle cx="72" cy="404.5" r="2.1" fill="#ef4444" />
+              <circle cx="115" cy="403" r="7.5" fill="none" stroke="#155238" stroke-width="4" />
+              <circle cx="115" cy="408.5" r="2.1" fill="#ef4444" />
+              <circle cx="157" cy="406" r="7" fill="none" stroke="#155238" stroke-width="3.8" />
+              <circle cx="157" cy="411" r="2" fill="#ef4444" />
+            </g>
+
+            <!-- Golden Serial Lights on Steep Gable & Porch Awning -->
+              <g class="house-serial-garland">
+                <path d="M 28.0 304.0 Q 37.0 300.7 46.0 291.0 Q 55.0 287.7 64.0 278.0 Q 73.0 274.7 82.0 265.0 Q 91.0 261.7 100.0 252.0 Q 108.0 249.2 116.0 240.0 Q 124.0 252.7 132.0 259.0 Q 140.0 271.7 148.0 278.0 Q 156.0 290.7 164.0 297.0 Q 172.0 309.7 180.0 316.0 Q 188.0 328.7 196.0 335.0" stroke="rgba(10, 20, 38, 0.72)" stroke-width="1.1" fill="none" />
+                <g class="house-serial-light hsl-1">
+                  <circle cx="28.0" cy="305.5" r="7.2" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="28.0" cy="305.5" r="2.2" fill="#ffd24c" />
+                  <circle cx="28.0" cy="305.5" r="1.1" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-3">
+                  <circle cx="64.0" cy="279.5" r="7.2" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="64.0" cy="279.5" r="2.2" fill="#ffd24c" />
+                  <circle cx="64.0" cy="279.5" r="1.1" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-2">
+                  <circle cx="100.0" cy="253.5" r="7.2" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="100.0" cy="253.5" r="2.2" fill="#ffd24c" />
+                  <circle cx="100.0" cy="253.5" r="1.1" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-1">
+                  <circle cx="132.0" cy="260.5" r="7.2" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="132.0" cy="260.5" r="2.2" fill="#ffd24c" />
+                  <circle cx="132.0" cy="260.5" r="1.1" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-3">
+                  <circle cx="164.0" cy="298.5" r="7.2" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="164.0" cy="298.5" r="2.2" fill="#ffd24c" />
+                  <circle cx="164.0" cy="298.5" r="1.1" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-2">
+                  <circle cx="196.0" cy="336.5" r="7.2" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="196.0" cy="336.5" r="2.2" fill="#ffd24c" />
+                  <circle cx="196.0" cy="336.5" r="1.1" fill="#fffbe6" />
+                </g>
+              </g>
+              <g class="house-serial-garland">
+                <path d="M 42.0 418.0 Q 50.0 422.2 58.0 420.0 Q 66.0 423.7 74.0 421.0 Q 82.0 424.7 90.0 422.0 Q 98.0 426.2 106.0 424.0 Q 114.0 427.7 122.0 425.0 Q 130.0 428.7 138.0 426.0 Q 146.0 430.2 154.0 428.0 Q 162.0 431.7 170.0 429.0 Q 178.0 432.7 186.0 430.0" stroke="rgba(10, 20, 38, 0.72)" stroke-width="1.1" fill="none" />
+                <g class="house-serial-light hsl-1">
+                  <circle cx="42.0" cy="419.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="42.0" cy="419.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="42.0" cy="419.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-3">
+                  <circle cx="74.0" cy="422.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="74.0" cy="422.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="74.0" cy="422.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-2">
+                  <circle cx="106.0" cy="425.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="106.0" cy="425.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="106.0" cy="425.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-1">
+                  <circle cx="138.0" cy="427.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="138.0" cy="427.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="138.0" cy="427.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-3">
+                  <circle cx="170.0" cy="430.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="170.0" cy="430.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="170.0" cy="430.5" r="1.0" fill="#fffbe6" />
+                </g>
+              </g>
+          </g>
+
+          <!-- 7. Right Side European Christmas Buildings -->
+          <!-- Right Midground Half-Timbered House -->
+          <g class="euro-house-right-mid">
+            <polygon points="410,362 496,340 496,458 410,442" fill="url(#euroPlasterWarm)" />
+            <polygon points="410,418 496,426 496,458 410,442" fill="url(#euroStonePlinth)" />
+            <polygon points="388,370 410,362 410,442 388,434" fill="url(#houseSideDark)" />
+
+            <!-- Half-Timbered Oak Beams -->
+            <g stroke="url(#euroTimber)" stroke-width="2.2" fill="none">
+              <line x1="412" y1="362" x2="412" y2="418" />
+              <line x1="452" y1="352" x2="452" y2="422" />
+              <line x1="492" y1="342" x2="492" y2="426" />
+              <line x1="410" y1="398" x2="496" y2="394" />
+              <line x1="412" y1="398" x2="428" y2="358" stroke-width="1.6" />
+              <line x1="492" y1="394" x2="474" y2="346" stroke-width="1.6" />
+            </g>
+
+            <polygon points="406,364 454,312 502,340" fill="#163059" />
+            <g stroke="url(#euroTimber)" stroke-width="2" fill="none">
+              <line x1="454" y1="316" x2="454" y2="350" />
+              <line x1="430" y1="340" x2="478" y2="334" />
+            </g>
+            <path d="M386 370 L454 306 L508 340 Q478 348 454 322 Q426 356 386 370 Z" fill="url(#roofSnowGrad)" />
+
+            <circle cx="432" cy="384" r="22" fill="url(#windowBloom)" />
+            <circle cx="468" cy="379" r="24" fill="url(#windowBloom)" />
+            <circle cx="434" cy="420" r="24" fill="url(#windowBloom)" />
+
+            <!-- European Windows with Shutters & Snow Sills -->
+            <rect x="417" y="370" width="5" height="26" rx="1" fill="#2b1b16" />
+            <rect x="441" y="369" width="5" height="26" rx="1" fill="#2b1b16" />
+            <rect x="422" y="370" width="19" height="26" rx="2" fill="#081429" />
+            <rect x="424" y="372" width="15" height="22" rx="1.5" fill="url(#warmWindow)" class="lamp-glow" />
+            <path d="M431.5 372 V394 M424 383 H439" stroke="#1e1508" stroke-width="1.4" />
+            <rect x="420" y="395" width="23" height="3" rx="1.5" fill="#eaf4ff" />
+
+            <rect x="453" y="365" width="5" height="27" rx="1" fill="#2b1b16" />
+            <rect x="479" y="363" width="5" height="27" rx="1" fill="#2b1b16" />
+            <rect x="458" y="365" width="21" height="27" rx="2" fill="#081429" />
+            <rect x="460" y="367" width="17" height="23" rx="1.5" fill="url(#warmWindow)" class="lamp-glow" />
+            <path d="M468.5 367 V390 M460 378 H477" stroke="#1e1508" stroke-width="1.4" />
+            <rect x="456" y="391" width="25" height="3.5" rx="1.5" fill="#eaf4ff" />
+
+            <rect x="422" y="405" width="24" height="30" rx="2" fill="#081429" />
+            <rect x="424" y="407" width="20" height="26" rx="1.5" fill="url(#warmWindow)" class="lamp-glow" />
+            <path d="M434 407 V433 M424 420 H444" stroke="#1e1508" stroke-width="1.5" />
+
+            <!-- Golden Serial Lights on Roofline -->
+              <g class="house-serial-garland">
+                <path d="M 394.0 362.0 Q 401.5 358.7 409.0 349.0 Q 416.5 345.7 424.0 336.0 Q 431.5 332.7 439.0 323.0 Q 446.5 320.7 454.0 312.0 Q 461.5 319.2 469.0 320.0 Q 476.5 327.7 484.0 329.0 Q 491.0 336.2 498.0 337.0" stroke="rgba(10, 20, 38, 0.72)" stroke-width="1.1" fill="none" />
+                <g class="house-serial-light hsl-1">
+                  <circle cx="394.0" cy="363.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="394.0" cy="363.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="394.0" cy="363.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-3">
+                  <circle cx="424.0" cy="337.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="424.0" cy="337.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="424.0" cy="337.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-2">
+                  <circle cx="454.0" cy="313.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="454.0" cy="313.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="454.0" cy="313.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-1">
+                  <circle cx="484.0" cy="330.5" r="6.5" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="484.0" cy="330.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="484.0" cy="330.5" r="1.0" fill="#fffbe6" />
+                </g>
+              </g>
+          </g>
+
+          <!-- Right Foreground Grand European Bakery / Townhouse -->
+          <g class="euro-house-right-fg">
+            <polygon points="494,328 640,292 640,496 494,468" fill="url(#euroPlasterWarm)" />
+            <polygon points="494,394 640,378 640,496 494,468" fill="url(#euroStonePlinth)" />
+            <polygon points="472,336 494,328 494,468 472,460" fill="url(#houseSideDark)" />
+
+            <!-- Half-Timbered European Facade Beams -->
+            <g stroke="url(#euroTimber)" stroke-width="3" fill="none">
+              <line x1="496" y1="328" x2="496" y2="394" />
+              <line x1="556" y1="312" x2="556" y2="386" />
+              <line x1="612" y1="298" x2="612" y2="380" />
+              <line x1="494" y1="394" x2="640" y2="374" />
+              <line x1="496" y1="394" x2="520" y2="322" stroke-width="2.2" />
+              <line x1="612" y1="378" x2="594" y2="302" stroke-width="2.2" />
+            </g>
+
+            <!-- Steep European Gable + Timber + Attic Window -->
+            <polygon points="488,330 572,256 640,292" fill="#17325c" />
+            <g stroke="url(#euroTimber)" stroke-width="2.6" fill="none">
+              <line x1="572" y1="262" x2="572" y2="308" />
+              <line x1="532" y1="296" x2="608" y2="282" />
+            </g>
+            <circle cx="572" cy="286" r="14" fill="url(#windowBloom)" />
+            <path d="M565 294 V284 A7 7 0 0 1 579 284 V294 Z" fill="url(#warmWindow)" stroke="#1a120d" stroke-width="1.5" class="lamp-glow" />
+            <path d="M470 338 L572 252 L640 288 L640 304 Q596 292 572 268 Q526 320 470 338 Z" fill="url(#roofSnowGrad)" />
+
+            <!-- Shopfront Awning + Snow Trim -->
+            <polygon points="492,394 640,372 640,388 492,408" fill="#12274a" />
+            <path d="M492 392 L640 370 L640 380 Q568 392 492 402 Z" fill="url(#roofSnowGrad)" />
+
+            <circle cx="534" cy="360" r="28" fill="url(#windowBloom)" />
+            <circle cx="584" cy="352" r="30" fill="url(#windowBloom)" />
+            <circle cx="586" cy="428" r="42" fill="url(#windowBloom)" />
+            <circle cx="530" cy="436" r="32" fill="url(#windowBloom)" />
+
+            <!-- Upper European Windows with Shutters & Snow Boxes -->
+            <rect x="513" y="341" width="6" height="36" rx="1" fill="#2c1b15" />
+            <rect x="545" y="337" width="6" height="36" rx="1" fill="#2c1b15" />
+            <rect x="519" y="341" width="26" height="36" rx="2" fill="#071328" />
+            <rect x="521" y="343" width="22" height="32" rx="1.5" fill="url(#warmWindow)" class="lamp-glow" />
+            <path d="M532 343 V375 M521 359 H543" stroke="#1e1508" stroke-width="1.7" />
+            <rect x="517" y="376" width="30" height="5" rx="1.5" fill="#2d1c15" />
+            <path d="M517 376 Q532 372 547 376 Z" fill="#eaf4ff" />
+
+            <rect x="562" y="333" width="6" height="38" rx="1" fill="#2c1b15" />
+            <rect x="596" y="329" width="6" height="38" rx="1" fill="#2c1b15" />
+            <rect x="568" y="333" width="28" height="38" rx="2" fill="#071328" />
+            <rect x="570" y="335" width="24" height="34" rx="1.5" fill="url(#warmWindow)" class="lamp-glow" />
+            <path d="M582 335 V369 M570 352 H594" stroke="#1e1508" stroke-width="1.7" />
+            <rect x="566" y="370" width="32" height="5" rx="1.5" fill="#2d1c15" />
+            <path d="M566 370 Q582 366 598 370 Z" fill="#eaf4ff" />
+
+            <!-- Cozy Ground-Floor European Shopfront Display Window & Arched Door -->
+            <rect x="560" y="400" width="52" height="50" rx="4" fill="#071328" />
+            <rect x="562" y="402" width="48" height="46" rx="3" fill="url(#warmWindow)" class="lamp-glow" />
+            <path d="M578 402 V448 M594 402 V448 M562 425 H610" stroke="#1e1508" stroke-width="1.8" />
+            <rect x="558" y="448" width="56" height="5" rx="2" fill="#eaf4ff" />
+
+            <path d="M516 468 V424 A13 13 0 0 1 542 424 V474 Z" fill="#2d1b14" stroke="#071328" stroke-width="2" />
+            <path d="M521 436 V424 A8 8 0 0 1 537 424 V436 Z" fill="url(#warmWindow)" class="lamp-glow" />
+            <circle cx="529" cy="448" r="5.5" fill="none" stroke="#155238" stroke-width="3.4" />
+            <circle cx="529" cy="452.5" r="1.6" fill="#ef4444" />
+
+            <!-- Golden Serial Lights on Steep Gable & Shopfront Awning -->
+              <g class="house-serial-garland">
+                <path d="M 476.0 332.0 Q 485.0 327.7 494.0 317.0 Q 503.0 312.7 512.0 302.0 Q 521.0 297.7 530.0 287.0 Q 539.0 282.7 548.0 272.0 Q 557.0 268.2 566.0 258.0 Q 574.0 265.2 582.0 266.0 Q 590.0 273.2 598.0 274.0 Q 606.0 281.2 614.0 282.0 Q 622.0 289.2 630.0 290.0" stroke="rgba(10, 20, 38, 0.72)" stroke-width="1.1" fill="none" />
+                <g class="house-serial-light hsl-1">
+                  <circle cx="476.0" cy="333.5" r="7.2" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="476.0" cy="333.5" r="2.2" fill="#ffd24c" />
+                  <circle cx="476.0" cy="333.5" r="1.1" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-3">
+                  <circle cx="512.0" cy="303.5" r="7.2" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="512.0" cy="303.5" r="2.2" fill="#ffd24c" />
+                  <circle cx="512.0" cy="303.5" r="1.1" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-2">
+                  <circle cx="548.0" cy="273.5" r="7.2" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="548.0" cy="273.5" r="2.2" fill="#ffd24c" />
+                  <circle cx="548.0" cy="273.5" r="1.1" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-1">
+                  <circle cx="582.0" cy="267.5" r="7.2" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="582.0" cy="267.5" r="2.2" fill="#ffd24c" />
+                  <circle cx="582.0" cy="267.5" r="1.1" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-3">
+                  <circle cx="614.0" cy="283.5" r="7.2" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="614.0" cy="283.5" r="2.2" fill="#ffd24c" />
+                  <circle cx="614.0" cy="283.5" r="1.1" fill="#fffbe6" />
+                </g>
+              </g>
+              <g class="house-serial-garland">
+                <path d="M 498.0 396.0 Q 508.0 397.7 518.0 393.0 Q 528.0 394.7 538.0 390.0 Q 548.0 391.7 558.0 387.0 Q 568.0 388.7 578.0 384.0 Q 588.0 385.7 598.0 381.0 Q 608.0 382.7 618.0 378.0 Q 627.0 379.7 636.0 375.0" stroke="rgba(10, 20, 38, 0.72)" stroke-width="1.1" fill="none" />
+                <g class="house-serial-light hsl-1">
+                  <circle cx="498.0" cy="397.5" r="6.8" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="498.0" cy="397.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="498.0" cy="397.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-3">
+                  <circle cx="538.0" cy="391.5" r="6.8" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="538.0" cy="391.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="538.0" cy="391.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-2">
+                  <circle cx="578.0" cy="385.5" r="6.8" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="578.0" cy="385.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="578.0" cy="385.5" r="1.0" fill="#fffbe6" />
+                </g>
+                <g class="house-serial-light hsl-1">
+                  <circle cx="618.0" cy="379.5" r="6.8" fill="url(#treeHaloGold)" opacity="0.78" />
+                  <circle cx="618.0" cy="379.5" r="2.0" fill="#ffd24c" />
+                  <circle cx="618.0" cy="379.5" r="1.0" fill="#fffbe6" />
+                </g>
+              </g>
+          </g>
+
+          <!-- 8. Overhead Draped Christmas Street String Lights -->
+          <g>
+            <path d="M168 320 Q332 374 494 318" stroke="rgba(10, 24, 48, 0.78)" stroke-width="1.5" fill="none" />
+            <path d="M214 352 Q342 394 468 348" stroke="rgba(10, 24, 48, 0.72)" stroke-width="1.2" fill="none" />
+            <path d="M262 376 Q344 404 424 374" stroke="rgba(10, 24, 48, 0.65)" stroke-width="1" fill="none" />
+
+            <g class="street-fairy" filter="url(#softGlow)">
+              <circle cx="196" cy="329" r="2.7" fill="#ffe89c" />
+              <circle cx="228" cy="338" r="2.5" fill="#e0a526" />
+              <circle cx="262" cy="344" r="2.7" fill="#fff3c4" />
+              <circle cx="298" cy="347" r="2.5" fill="#e0a526" />
+              <circle cx="334" cy="348" r="2.8" fill="#ffe89c" />
+              <circle cx="370" cy="347" r="2.5" fill="#fff3c4" />
+              <circle cx="406" cy="343" r="2.7" fill="#e0a526" />
+              <circle cx="442" cy="336" r="2.5" fill="#ffe89c" />
+              <circle cx="474" cy="326" r="2.7" fill="#fff3c4" />
+
+              <circle cx="240" cy="361" r="2.2" fill="#ffe89c" />
+              <circle cx="274" cy="368" r="2.2" fill="#e0a526" />
+              <circle cx="310" cy="372" r="2.3" fill="#fff3c4" />
+              <circle cx="344" cy="373" r="2.3" fill="#ffe89c" />
+              <circle cx="378" cy="371" r="2.2" fill="#e0a526" />
+              <circle cx="412" cy="366" r="2.2" fill="#fff3c4" />
+              <circle cx="444" cy="358" r="2.2" fill="#ffe89c" />
+
+              <circle cx="290" cy="384" r="1.8" fill="#ffe89c" />
+              <circle cx="324" cy="389" r="1.8" fill="#fff3c4" />
+              <circle cx="358" cy="389" r="1.8" fill="#e0a526" />
+              <circle cx="392" cy="384" r="1.8" fill="#ffe89c" />
+            </g>
+          </g>
+
+          <!-- 9. Ornate Vintage Cast-Iron Streetlamps -->
+          <!-- Distant Left Lamp -->
+          <g>
+            <line x1="282" y1="448" x2="282" y2="394" stroke="#061124" stroke-width="3" />
+            <circle cx="282" cy="390" r="18" fill="url(#lampGlow)" class="lamp-glow" />
+            <polygon points="277,394 287,394 285,385 279,385" fill="#fff4c4" />
+            <polygon points="275,385 289,385 282,378" fill="#061124" />
+          </g>
+          <!-- Midground Left Lamp -->
+          <g>
+            <rect x="217" y="484" width="10" height="10" rx="2" fill="#050e1f" />
+            <line x1="222" y1="490" x2="222" y2="404" stroke="#050e1f" stroke-width="4.4" />
+            <line x1="214" y1="412" x2="230" y2="412" stroke="#050e1f" stroke-width="2" stroke-linecap="round" />
+            <circle cx="222" cy="398" r="28" fill="url(#lampGlow)" class="lamp-glow" />
+            <polygon points="215,404 229,404 227,390 217,390" fill="#fff5cc" />
+            <path d="M214 390 L230 390 L222 381 Z" fill="#050e1f" />
+            <path d="M216 389 Q222 383 228 389" stroke="#eaf4ff" stroke-width="1.5" fill="none" />
+          </g>
+          <!-- Midground Right Lamp -->
+          <g>
+            <line x1="426" y1="456" x2="426" y2="396" stroke="#061124" stroke-width="3.2" />
+            <circle cx="426" cy="391" r="20" fill="url(#lampGlow)" class="lamp-glow" />
+            <polygon points="421,396 431,396 429,386 423,386" fill="#fff4c4" />
+            <polygon points="419,386 433,386 426,379" fill="#061124" />
+          </g>
+          <!-- Foreground Right Lamp -->
+          <g>
+            <rect x="520" y="510" width="12" height="11" rx="2" fill="#050e1f" />
+            <line x1="526" y1="518" x2="526" y2="412" stroke="#050e1f" stroke-width="5" />
+            <line x1="517" y1="420" x2="535" y2="420" stroke="#050e1f" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="526" cy="404" r="32" fill="url(#lampGlow)" class="lamp-glow" />
+            <polygon points="518,412 534,412 531,395 521,395" fill="#fff5cc" />
+            <path d="M516 395 L536 395 L526 384 Z" fill="#050e1f" />
+            <path d="M518 394 Q526 386 534 394" stroke="#eaf4ff" stroke-width="1.8" fill="none" />
+          </g>
+
+          <!-- 10. Realistic Graphic Christmas Tree & Gifts (Snowy Plaza) -->
+          <g class="christmas-tree-group">
+            <!-- Soft blurred contact shadow & bright warm #E0A526 ambient reflection on #EAF4FF snow -->
+            <ellipse cx="144" cy="576" rx="84" ry="14" fill="rgba(7, 19, 41, 0.48)" filter="url(#contactShadow)" />
+            <ellipse cx="144" cy="572" rx="74" ry="15" fill="rgba(224, 165, 38, 0.34)" />
+            <ellipse cx="144" cy="434" rx="108" ry="148" fill="url(#treeAmbientGlow)" class="tree-ambient-pulse" />
+
+            <!-- Textured Bark Trunk with Root Flare -->
+            <path d="M134 536 L131 574 Q144 578 157 574 L154 536 Z" fill="#3a2214" />
+            <path d="M140 538 L139 573 M148 540 L149 572" stroke="#5a3722" stroke-width="1.4" stroke-linecap="round" opacity="0.7" />
+
+            <!-- Wind-Swaying Realistic Spruce Foliage & Boughs -->
+            <g class="tree-canopy-sway">
+              <!-- Deep Inner Spruce Silhouette (eliminates hollow gaps) -->
+              <path d="M144 280 C134 328, 108 386, 68 538 Q144 558 220 538 C180 386, 154 328, 144 280 Z" fill="#062016" />
+
+              <!-- Layered Realistic Pine Boughs + Needle Sprays + Snow Cushions -->
+              <g class="tree-boughs">
+                <g class="tree-bough bough-wind-l bw-1">
+                  <path d="M 140.0 494.3 L 122.1 501.6 L 125.4 509.0 L 110.9 516.8 L 112.3 519.8 L 95.9 521.5 L 99.2 528.7 L 85.1 532.5 L 86.2 534.9 L 70.4 532.4 L 73.2 538.6 L 59.7 538.9 L 60.3 540.2 L 48.0 542.0 L 62.5 545.1 L 66.2 553.2 L 76.0 544.7 L 77.9 548.9 L 89.5 542.1 L 94.0 552.1 L 102.8 536.6 L 105.4 542.3 L 116.1 528.1 L 121.0 539.0 L 129.2 517.2 L 131.9 523.1 L 140.0 509.1 Z" fill="url(#pineBright)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 130.0 509.3 L 115.5 499.8 M 130.0 509.3 L 127.6 526.4 M 120.0 518.0 L 106.1 508.9 M 120.0 518.0 L 117.7 534.4 M 110.0 525.7 L 96.8 517.0 M 110.0 525.7 L 107.8 541.3 M 100.0 532.0 L 87.4 523.8 M 100.0 532.0 L 97.9 546.9 M 90.0 536.7 L 78.0 528.9 M 90.0 536.7 L 88.1 550.8 M 80.0 539.8 L 68.7 532.4 M 80.0 539.8 L 78.2 553.2 M 70.0 541.5 L 59.3 534.6 M 70.0 541.5 L 68.3 554.1 M 60.0 542.1 L 50.0 535.6 M 60.0 542.1 L 58.4 554.0" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 121.1 509.9 Q 89.5 522.8 59.9 540.0 Q 91.3 526.6 121.1 509.9 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-l bw-1">
+                  <path d="M 142.0 506.9 L 126.2 514.0 L 129.9 520.5 L 118.0 528.3 L 119.3 530.7 L 105.2 532.7 L 108.8 539.1 L 97.3 543.4 L 98.4 545.4 L 84.8 543.7 L 88.0 549.4 L 77.1 550.7 L 77.7 551.6 L 68.0 554.0 L 80.1 555.8 L 84.2 563.1 L 91.0 554.6 L 92.9 558.1 L 101.9 551.5 L 106.9 560.4 L 112.7 545.9 L 115.4 550.7 L 123.3 537.8 L 128.9 547.5 L 133.9 527.6 L 136.7 532.6 L 142.0 520.2 Z" fill="url(#pineBright)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 134.0 520.6 L 120.3 513.3 M 134.0 520.6 L 133.2 536.1 M 125.9 528.7 L 112.8 521.7 M 125.9 528.7 L 125.2 543.5 M 117.9 535.9 L 105.4 529.3 M 117.9 535.9 L 117.2 550.1 M 109.8 542.0 L 98.0 535.7 M 109.8 542.0 L 109.2 555.4 M 101.8 546.7 L 90.5 540.7 M 101.8 546.7 L 101.2 559.5 M 93.7 550.0 L 83.1 544.4 M 93.7 550.0 L 93.1 562.1 M 85.7 552.1 L 75.6 546.8 M 85.7 552.1 L 85.1 563.5 M 77.7 553.3 L 68.2 548.3 M 77.7 553.3 L 77.1 564.0" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 126.2 521.6 Q 100.6 534.4 77.4 551.5 Q 102.6 538.1 126.2 521.6 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-r bw-1">
+                  <path d="M 148.0 494.3 L 165.9 501.6 L 162.6 509.0 L 177.1 516.8 L 175.7 519.8 L 192.1 521.5 L 188.8 528.7 L 202.9 532.5 L 201.8 534.9 L 217.6 532.4 L 214.8 538.6 L 228.3 538.9 L 227.7 540.2 L 240.0 542.0 L 225.5 545.1 L 221.8 553.2 L 212.0 544.7 L 210.1 548.9 L 198.5 542.1 L 194.0 552.1 L 185.2 536.6 L 182.6 542.3 L 171.9 528.1 L 167.0 539.0 L 158.8 517.2 L 156.1 523.1 L 148.0 509.1 Z" fill="url(#pineBright)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 158.0 509.3 L 172.5 499.8 M 158.0 509.3 L 160.4 526.4 M 168.0 518.0 L 181.9 508.9 M 168.0 518.0 L 170.3 534.4 M 178.0 525.7 L 191.2 517.0 M 178.0 525.7 L 180.2 541.3 M 188.0 532.0 L 200.6 523.8 M 188.0 532.0 L 190.1 546.9 M 198.0 536.7 L 210.0 528.9 M 198.0 536.7 L 199.9 550.8 M 208.0 539.8 L 219.3 532.4 M 208.0 539.8 L 209.8 553.2 M 218.0 541.5 L 228.7 534.6 M 218.0 541.5 L 219.7 554.1 M 228.0 542.1 L 238.0 535.6 M 228.0 542.1 L 229.6 554.0" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 166.9 509.9 Q 198.5 522.8 228.1 540.0 Q 196.7 526.6 166.9 509.9 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-r bw-1">
+                  <path d="M 146.0 506.9 L 161.8 514.0 L 158.1 520.5 L 170.0 528.3 L 168.7 530.7 L 182.8 532.7 L 179.2 539.1 L 190.7 543.4 L 189.6 545.4 L 203.2 543.7 L 200.0 549.4 L 210.9 550.7 L 210.3 551.6 L 220.0 554.0 L 207.9 555.8 L 203.8 563.1 L 197.0 554.6 L 195.1 558.1 L 186.1 551.5 L 181.1 560.4 L 175.3 545.9 L 172.6 550.7 L 164.7 537.8 L 159.1 547.5 L 154.1 527.6 L 151.3 532.6 L 146.0 520.2 Z" fill="url(#pineBright)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 154.0 520.6 L 167.7 513.3 M 154.0 520.6 L 154.8 536.1 M 162.1 528.7 L 175.2 521.7 M 162.1 528.7 L 162.8 543.5 M 170.1 535.9 L 182.6 529.3 M 170.1 535.9 L 170.8 550.1 M 178.2 542.0 L 190.0 535.7 M 178.2 542.0 L 178.8 555.4 M 186.2 546.7 L 197.5 540.7 M 186.2 546.7 L 186.8 559.5 M 194.3 550.0 L 204.9 544.4 M 194.3 550.0 L 194.9 562.1 M 202.3 552.1 L 212.4 546.8 M 202.3 552.1 L 202.9 563.5 M 210.3 553.3 L 219.8 548.3 M 210.3 553.3 L 210.9 564.0" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 161.8 521.6 Q 187.4 534.4 210.6 551.5 Q 185.4 538.1 161.8 521.6 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-1">
+                  <path d="M 144.0 501.2 L 130.5 512.0 L 136.5 516.1 L 129.2 525.6 L 131.3 527.0 L 120.4 532.4 L 126.3 536.5 L 119.7 542.9 L 121.4 544.0 L 111.3 546.1 L 116.5 549.7 L 110.9 553.4 L 111.7 553.9 L 108.0 558.0 L 115.5 556.5 L 122.1 561.1 L 121.2 553.0 L 124.2 555.0 L 126.8 547.8 L 134.9 553.4 L 132.3 540.6 L 136.5 543.5 L 137.6 531.4 L 146.5 537.5 L 142.7 520.5 L 147.1 523.5 L 144.0 513.7 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 140.1 515.0 L 125.5 514.4 M 140.1 515.0 L 145.8 528.4 M 136.2 523.6 L 122.2 523.1 M 136.2 523.6 L 141.6 536.5 M 132.3 531.5 L 119.0 531.0 M 132.3 531.5 L 137.4 543.8 M 128.3 538.4 L 115.7 537.9 M 128.3 538.4 L 133.3 550.1 M 124.4 544.2 L 112.4 543.7 M 124.4 544.2 L 129.1 555.2 M 120.5 548.8 L 109.2 548.3 M 120.5 548.8 L 125.0 559.3 M 116.6 552.4 L 105.9 552.0 M 116.6 552.4 L 120.8 562.3 M 112.7 555.2 L 102.6 554.8 M 112.7 555.2 L 116.6 564.5" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-1">
+                  <path d="M 144.0 501.2 L 157.5 512.0 L 151.5 516.1 L 158.8 525.6 L 156.7 527.0 L 167.6 532.4 L 161.7 536.5 L 168.3 542.9 L 166.6 544.0 L 176.7 546.1 L 171.5 549.7 L 177.1 553.4 L 176.3 553.9 L 180.0 558.0 L 172.5 556.5 L 165.9 561.1 L 166.8 553.0 L 163.8 555.0 L 161.2 547.8 L 153.1 553.4 L 155.7 540.6 L 151.5 543.5 L 150.4 531.4 L 141.5 537.5 L 145.3 520.5 L 140.9 523.5 L 144.0 513.7 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 147.9 515.0 L 162.5 514.4 M 147.9 515.0 L 142.2 528.4 M 151.8 523.6 L 165.8 523.1 M 151.8 523.6 L 146.4 536.5 M 155.7 531.5 L 169.0 531.0 M 155.7 531.5 L 150.6 543.8 M 159.7 538.4 L 172.3 537.9 M 159.7 538.4 L 154.7 550.1 M 163.6 544.2 L 175.6 543.7 M 163.6 544.2 L 158.9 555.2 M 167.5 548.8 L 178.8 548.3 M 167.5 548.8 L 163.0 559.3 M 171.4 552.4 L 182.1 552.0 M 171.4 552.4 L 167.2 562.3 M 175.3 555.2 L 185.4 554.8 M 175.3 555.2 L 171.4 564.5" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-1">
+                  <path d="M 144.0 509.5 L 153.8 522.3 L 146.7 522.3 L 149.0 530.3 L 146.7 530.3 L 153.5 537.6 L 146.6 537.6 L 148.2 544.2 L 146.4 544.2 L 152.1 550.0 L 146.0 550.0 L 146.4 555.2 L 145.6 555.2 L 144.0 560.0 L 141.4 555.2 L 133.5 555.2 L 140.7 550.0 L 137.4 550.0 L 140.2 544.2 L 130.6 544.2 L 139.7 537.6 L 135.0 537.6 L 139.6 530.3 L 129.2 530.3 L 139.6 522.3 L 134.6 522.3 L 144.0 521.2 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 144.0 520.3 L 155.5 527.7 M 144.0 520.3 L 132.5 527.7 M 144.0 526.5 L 155.0 533.5 M 144.0 526.5 L 133.0 533.5 M 144.0 532.4 L 154.5 539.1 M 144.0 532.4 L 133.5 539.1 M 144.0 537.9 L 154.0 544.3 M 144.0 537.9 L 134.0 544.3 M 144.0 543.0 L 153.5 549.0 M 144.0 543.0 L 134.5 549.0 M 144.0 547.6 L 153.0 553.3 M 144.0 547.6 L 135.0 553.3 M 144.0 551.7 L 152.5 557.1 M 144.0 551.7 L 135.5 557.1 M 144.0 555.6 L 152.0 560.7 M 144.0 555.6 L 136.0 560.7" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                </g>
+                <g class="tree-bough bough-wind-l bw-2">
+                  <path d="M 141.0 450.9 L 124.5 457.3 L 127.8 464.2 L 114.7 471.5 L 115.9 474.0 L 100.9 475.5 L 104.1 482.2 L 91.4 486.1 L 92.4 488.2 L 77.9 486.0 L 80.7 491.9 L 68.6 492.9 L 69.1 493.8 L 58.0 496.0 L 71.2 498.2 L 74.8 505.7 L 83.3 497.3 L 85.1 500.9 L 95.5 494.5 L 99.9 503.7 L 107.5 489.2 L 109.9 494.1 L 119.5 481.4 L 124.3 491.4 L 131.3 471.4 L 133.8 476.6 L 141.0 464.2 Z" fill="url(#pineMid)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 132.0 464.4 L 118.8 456.2 M 132.0 464.4 L 130.2 479.8 M 123.0 472.3 L 110.4 464.4 M 123.0 472.3 L 121.2 487.0 M 113.9 479.3 L 101.9 471.8 M 113.9 479.3 L 112.3 493.3 M 104.9 485.1 L 93.5 478.0 M 104.9 485.1 L 103.4 498.5 M 95.9 489.6 L 85.1 482.9 M 95.9 489.6 L 94.4 502.3 M 86.9 492.7 L 76.6 486.4 M 86.9 492.7 L 85.5 504.7 M 77.8 494.6 L 68.2 488.6 M 77.8 494.6 L 76.5 506.0 M 68.8 495.6 L 59.7 489.9 M 68.8 495.6 L 67.6 506.2" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 123.8 465.0 Q 95.2 477.2 68.7 493.7 Q 97.1 481.0 123.8 465.0 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-l bw-2">
+                  <path d="M 142.0 461.2 L 127.6 468.0 L 131.8 474.0 L 121.7 481.3 L 123.2 483.4 L 110.6 485.6 L 114.7 491.5 L 105.1 496.0 L 106.3 497.7 L 94.3 496.9 L 97.9 502.1 L 89.0 504.1 L 89.6 504.9 L 82.0 508.0 L 92.2 508.7 L 96.8 515.3 L 101.2 506.7 L 103.3 509.7 L 110.1 503.1 L 115.7 511.2 L 118.9 497.5 L 121.8 501.6 L 127.6 489.7 L 133.8 498.5 L 136.1 480.2 L 139.2 484.6 L 142.0 473.7 Z" fill="url(#pineMid)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 135.5 473.9 L 122.0 468.3 M 135.5 473.9 L 136.1 488.5 M 129.0 481.4 L 116.1 476.1 M 129.0 481.4 L 129.6 495.4 M 122.4 488.2 L 110.2 483.1 M 122.4 488.2 L 123.0 501.5 M 115.9 494.1 L 104.2 489.2 M 115.9 494.1 L 116.5 506.7 M 109.4 498.7 L 98.3 494.1 M 109.4 498.7 L 109.9 510.7 M 102.9 502.3 L 92.4 497.9 M 102.9 502.3 L 103.4 513.6 M 96.3 504.8 L 86.4 500.7 M 96.3 504.8 L 96.8 515.5 M 89.8 506.5 L 80.5 502.6 M 89.8 506.5 L 90.3 516.6" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 128.4 475.0 Q 107.5 487.9 89.3 504.8 Q 109.9 491.4 128.4 475.0 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-r bw-2">
+                  <path d="M 147.0 450.9 L 163.5 457.3 L 160.2 464.2 L 173.3 471.5 L 172.1 474.0 L 187.1 475.5 L 183.9 482.2 L 196.6 486.1 L 195.6 488.2 L 210.1 486.0 L 207.3 491.9 L 219.4 492.9 L 218.9 493.8 L 230.0 496.0 L 216.8 498.2 L 213.2 505.7 L 204.7 497.3 L 202.9 500.9 L 192.5 494.5 L 188.1 503.7 L 180.5 489.2 L 178.1 494.1 L 168.5 481.4 L 163.7 491.4 L 156.7 471.4 L 154.2 476.6 L 147.0 464.2 Z" fill="url(#pineMid)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 156.0 464.4 L 169.2 456.2 M 156.0 464.4 L 157.8 479.8 M 165.0 472.3 L 177.6 464.4 M 165.0 472.3 L 166.8 487.0 M 174.1 479.3 L 186.1 471.8 M 174.1 479.3 L 175.7 493.3 M 183.1 485.1 L 194.5 478.0 M 183.1 485.1 L 184.6 498.5 M 192.1 489.6 L 202.9 482.9 M 192.1 489.6 L 193.6 502.3 M 201.1 492.7 L 211.4 486.4 M 201.1 492.7 L 202.5 504.7 M 210.2 494.6 L 219.8 488.6 M 210.2 494.6 L 211.5 506.0 M 219.2 495.6 L 228.3 489.9 M 219.2 495.6 L 220.4 506.2" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 164.2 465.0 Q 192.8 477.2 219.3 493.7 Q 190.9 481.0 164.2 465.0 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-r bw-2">
+                  <path d="M 146.0 461.2 L 160.4 468.0 L 156.2 474.0 L 166.3 481.3 L 164.8 483.4 L 177.4 485.6 L 173.3 491.5 L 182.9 496.0 L 181.7 497.7 L 193.7 496.9 L 190.1 502.1 L 199.0 504.1 L 198.4 504.9 L 206.0 508.0 L 195.8 508.7 L 191.2 515.3 L 186.8 506.7 L 184.7 509.7 L 177.9 503.1 L 172.3 511.2 L 169.1 497.5 L 166.2 501.6 L 160.4 489.7 L 154.2 498.5 L 151.9 480.2 L 148.8 484.6 L 146.0 473.7 Z" fill="url(#pineMid)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 152.5 473.9 L 166.0 468.3 M 152.5 473.9 L 151.9 488.5 M 159.0 481.4 L 171.9 476.1 M 159.0 481.4 L 158.4 495.4 M 165.6 488.2 L 177.8 483.1 M 165.6 488.2 L 165.0 501.5 M 172.1 494.1 L 183.8 489.2 M 172.1 494.1 L 171.5 506.7 M 178.6 498.7 L 189.7 494.1 M 178.6 498.7 L 178.1 510.7 M 185.1 502.3 L 195.6 497.9 M 185.1 502.3 L 184.6 513.6 M 191.7 504.8 L 201.6 500.7 M 191.7 504.8 L 191.2 515.5 M 198.2 506.5 L 207.5 502.6 M 198.2 506.5 L 197.7 516.6" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 159.6 475.0 Q 180.5 487.9 198.7 504.8 Q 178.1 491.4 159.6 475.0 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-2">
+                  <path d="M 144.0 457.5 L 131.7 467.7 L 137.9 471.0 L 132.2 479.6 L 134.2 480.7 L 124.5 485.8 L 130.6 489.1 L 125.5 495.2 L 127.1 496.1 L 118.3 498.7 L 123.7 501.6 L 119.6 505.5 L 120.3 505.8 L 118.0 510.0 L 124.0 507.9 L 131.0 511.6 L 128.3 504.1 L 131.3 505.7 L 132.5 499.1 L 140.9 503.6 L 136.6 492.4 L 140.7 494.6 L 140.5 484.1 L 149.6 489.0 L 144.2 474.4 L 148.5 476.8 L 144.0 469.2 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 141.2 469.9 L 127.5 470.8 M 141.2 469.9 L 147.8 481.8 M 138.3 477.5 L 125.3 478.4 M 138.3 477.5 L 144.7 488.9 M 135.5 484.5 L 123.1 485.3 M 135.5 484.5 L 141.6 495.4 M 132.7 490.7 L 120.9 491.5 M 132.7 490.7 L 138.5 501.1 M 129.9 496.0 L 118.6 496.8 M 129.9 496.0 L 135.4 505.8 M 127.0 500.4 L 116.4 501.1 M 127.0 500.4 L 132.2 509.7 M 124.2 504.0 L 114.2 504.7 M 124.2 504.0 L 129.1 512.8 M 121.4 506.9 L 112.0 507.6 M 121.4 506.9 L 126.0 515.2" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-2">
+                  <path d="M 144.0 457.5 L 156.3 467.7 L 150.1 471.0 L 155.8 479.6 L 153.8 480.7 L 163.5 485.8 L 157.4 489.1 L 162.5 495.2 L 160.9 496.1 L 169.7 498.7 L 164.3 501.6 L 168.4 505.5 L 167.7 505.8 L 170.0 510.0 L 164.0 507.9 L 157.0 511.6 L 159.7 504.1 L 156.7 505.7 L 155.5 499.1 L 147.1 503.6 L 151.4 492.4 L 147.3 494.6 L 147.5 484.1 L 138.4 489.0 L 143.8 474.4 L 139.5 476.8 L 144.0 469.2 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 146.8 469.9 L 160.5 470.8 M 146.8 469.9 L 140.2 481.8 M 149.7 477.5 L 162.7 478.4 M 149.7 477.5 L 143.3 488.9 M 152.5 484.5 L 164.9 485.3 M 152.5 484.5 L 146.4 495.4 M 155.3 490.7 L 167.1 491.5 M 155.3 490.7 L 149.5 501.1 M 158.1 496.0 L 169.4 496.8 M 158.1 496.0 L 152.6 505.8 M 161.0 500.4 L 171.6 501.1 M 161.0 500.4 L 155.8 509.7 M 163.8 504.0 L 173.8 504.7 M 163.8 504.0 L 158.9 512.8 M 166.6 506.9 L 176.0 507.6 M 166.6 506.9 L 162.0 515.2" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                </g>
+                <g class="tree-bough bough-wind-l bw-3">
+                  <path d="M 142.0 407.5 L 127.3 413.2 L 130.5 419.5 L 119.2 426.4 L 120.2 428.5 L 106.9 429.6 L 110.0 435.8 L 99.0 439.6 L 99.8 441.2 L 86.9 439.0 L 89.7 444.5 L 79.2 445.5 L 79.6 446.2 L 70.0 448.0 L 81.5 450.0 L 85.0 457.0 L 92.0 449.3 L 93.5 452.3 L 102.6 446.7 L 106.8 455.3 L 113.0 442.0 L 115.2 446.2 L 123.4 434.9 L 128.1 444.1 L 133.7 425.9 L 135.9 430.3 L 142.0 419.2 Z" fill="url(#pineBright)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 134.2 419.6 L 122.5 412.5 M 134.2 419.6 L 132.8 433.2 M 126.3 426.8 L 115.2 420.0 M 126.3 426.8 L 125.0 439.8 M 118.5 433.1 L 107.8 426.7 M 118.5 433.1 L 117.3 445.5 M 110.7 438.4 L 100.5 432.3 M 110.7 438.4 L 109.5 450.2 M 102.9 442.5 L 93.2 436.7 M 102.9 442.5 L 101.7 453.7 M 95.0 445.2 L 85.9 439.7 M 95.0 445.2 L 94.0 455.9 M 87.2 446.9 L 78.6 441.7 M 87.2 446.9 L 86.2 456.9 M 79.4 447.7 L 71.3 442.8 M 79.4 447.7 L 78.4 457.1" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 127.0 420.3 Q 102.1 431.0 79.3 446.0 Q 104.0 434.8 127.0 420.3 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-l bw-3">
+                  <path d="M 143.0 417.8 L 130.3 423.9 L 134.5 429.3 L 126.2 436.3 L 127.4 437.9 L 116.4 439.8 L 120.5 445.1 L 112.7 449.5 L 113.7 450.8 L 103.2 450.0 L 106.9 454.7 L 99.7 456.8 L 100.1 457.3 L 94.0 460.0 L 102.5 460.4 L 107.2 466.5 L 109.9 458.6 L 111.8 461.0 L 117.2 455.3 L 122.8 462.6 L 124.4 450.2 L 127.1 453.6 L 131.5 443.2 L 137.7 451.1 L 138.5 434.6 L 141.3 438.2 L 143.0 428.7 Z" fill="url(#pineBright)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 137.7 429.1 L 125.7 424.8 M 137.7 429.1 L 138.9 441.8 M 132.3 435.9 L 120.9 431.8 M 132.3 435.9 L 133.5 448.1 M 127.0 442.1 L 116.1 438.1 M 127.0 442.1 L 128.1 453.7 M 121.7 447.3 L 111.3 443.6 M 121.7 447.3 L 122.7 458.4 M 116.4 451.6 L 106.5 448.0 M 116.4 451.6 L 117.4 462.0 M 111.0 454.8 L 101.7 451.4 M 111.0 454.8 L 112.0 464.7 M 105.7 457.1 L 96.9 453.9 M 105.7 457.1 L 106.6 466.4 M 100.4 458.6 L 92.1 455.6 M 100.4 458.6 L 101.2 467.4" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 131.6 430.3 Q 114.2 441.9 99.8 457.2 Q 116.8 445.2 131.6 430.3 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-r bw-3">
+                  <path d="M 146.0 407.5 L 160.7 413.2 L 157.5 419.5 L 168.8 426.4 L 167.8 428.5 L 181.1 429.6 L 178.0 435.8 L 189.0 439.6 L 188.2 441.2 L 201.1 439.0 L 198.3 444.5 L 208.8 445.5 L 208.4 446.2 L 218.0 448.0 L 206.5 450.0 L 203.0 457.0 L 196.0 449.3 L 194.5 452.3 L 185.4 446.7 L 181.2 455.3 L 175.0 442.0 L 172.8 446.2 L 164.6 434.9 L 159.9 444.1 L 154.3 425.9 L 152.1 430.3 L 146.0 419.2 Z" fill="url(#pineBright)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 153.8 419.6 L 165.5 412.5 M 153.8 419.6 L 155.2 433.2 M 161.7 426.8 L 172.8 420.0 M 161.7 426.8 L 163.0 439.8 M 169.5 433.1 L 180.2 426.7 M 169.5 433.1 L 170.7 445.5 M 177.3 438.4 L 187.5 432.3 M 177.3 438.4 L 178.5 450.2 M 185.1 442.5 L 194.8 436.7 M 185.1 442.5 L 186.3 453.7 M 193.0 445.2 L 202.1 439.7 M 193.0 445.2 L 194.0 455.9 M 200.8 446.9 L 209.4 441.7 M 200.8 446.9 L 201.8 456.9 M 208.6 447.7 L 216.7 442.8 M 208.6 447.7 L 209.6 457.1" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 161.0 420.3 Q 185.9 431.0 208.7 446.0 Q 184.0 434.8 161.0 420.3 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-r bw-3">
+                  <path d="M 145.0 417.8 L 157.7 423.9 L 153.5 429.3 L 161.8 436.3 L 160.6 437.9 L 171.6 439.8 L 167.5 445.1 L 175.3 449.5 L 174.3 450.8 L 184.8 450.0 L 181.1 454.7 L 188.3 456.8 L 187.9 457.3 L 194.0 460.0 L 185.5 460.4 L 180.8 466.5 L 178.1 458.6 L 176.2 461.0 L 170.8 455.3 L 165.2 462.6 L 163.6 450.2 L 160.9 453.6 L 156.5 443.2 L 150.3 451.1 L 149.5 434.6 L 146.7 438.2 L 145.0 428.7 Z" fill="url(#pineBright)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 150.3 429.1 L 162.3 424.8 M 150.3 429.1 L 149.1 441.8 M 155.7 435.9 L 167.1 431.8 M 155.7 435.9 L 154.5 448.1 M 161.0 442.1 L 171.9 438.1 M 161.0 442.1 L 159.9 453.7 M 166.3 447.3 L 176.7 443.6 M 166.3 447.3 L 165.3 458.4 M 171.6 451.6 L 181.5 448.0 M 171.6 451.6 L 170.6 462.0 M 177.0 454.8 L 186.3 451.4 M 177.0 454.8 L 176.0 464.7 M 182.3 457.1 L 191.1 453.9 M 182.3 457.1 L 181.4 466.4 M 187.6 458.6 L 195.9 455.6 M 187.6 458.6 L 186.8 467.4" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 156.4 430.3 Q 173.8 441.9 188.2 457.2 Q 171.2 445.2 156.4 430.3 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-3">
+                  <path d="M 144.0 413.8 L 132.5 423.1 L 138.6 426.2 L 133.6 434.0 L 135.4 434.9 L 126.4 439.6 L 132.4 442.6 L 128.0 448.3 L 129.5 449.0 L 121.3 451.4 L 126.6 454.1 L 123.2 457.8 L 123.8 458.1 L 122.0 462.0 L 127.4 459.9 L 134.2 463.3 L 131.0 456.3 L 133.8 457.6 L 134.6 451.6 L 142.9 455.7 L 138.1 445.5 L 142.0 447.4 L 141.4 437.9 L 150.3 442.4 L 144.5 429.2 L 148.6 431.2 L 144.0 424.7 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 141.6 425.1 L 128.9 426.4 M 141.6 425.1 L 148.2 436.1 M 139.2 432.0 L 127.1 433.2 M 139.2 432.0 L 145.5 442.4 M 136.8 438.3 L 125.2 439.5 M 136.8 438.3 L 142.8 448.3 M 134.4 444.0 L 123.4 445.1 M 134.4 444.0 L 140.1 453.5 M 132.0 448.8 L 121.6 449.9 M 132.0 448.8 L 137.5 457.9 M 129.7 452.9 L 119.8 453.9 M 129.7 452.9 L 134.8 461.4 M 127.3 456.3 L 117.9 457.2 M 127.3 456.3 L 132.1 464.3 M 124.9 459.0 L 116.1 459.9 M 124.9 459.0 L 129.4 466.6" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-3">
+                  <path d="M 144.0 413.8 L 155.5 423.1 L 149.4 426.2 L 154.4 434.0 L 152.6 434.9 L 161.6 439.6 L 155.6 442.6 L 160.0 448.3 L 158.5 449.0 L 166.7 451.4 L 161.4 454.1 L 164.8 457.8 L 164.2 458.1 L 166.0 462.0 L 160.6 459.9 L 153.8 463.3 L 157.0 456.3 L 154.2 457.6 L 153.4 451.6 L 145.1 455.7 L 149.9 445.5 L 146.0 447.4 L 146.6 437.9 L 137.7 442.4 L 143.5 429.2 L 139.4 431.2 L 144.0 424.7 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 146.4 425.1 L 159.1 426.4 M 146.4 425.1 L 139.8 436.1 M 148.8 432.0 L 160.9 433.2 M 148.8 432.0 L 142.5 442.4 M 151.2 438.3 L 162.8 439.5 M 151.2 438.3 L 145.2 448.3 M 153.6 444.0 L 164.6 445.1 M 153.6 444.0 L 147.9 453.5 M 156.0 448.8 L 166.4 449.9 M 156.0 448.8 L 150.5 457.9 M 158.3 452.9 L 168.2 453.9 M 158.3 452.9 L 153.2 461.4 M 160.7 456.3 L 170.1 457.2 M 160.7 456.3 L 155.9 464.3 M 163.1 459.0 L 171.9 459.9 M 163.1 459.0 L 158.6 466.6" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                </g>
+                <g class="tree-bough bough-wind-l bw-4">
+                  <path d="M 142.0 365.8 L 128.8 370.6 L 132.2 376.6 L 122.6 382.8 L 123.6 384.5 L 111.8 385.4 L 115.1 391.2 L 105.8 394.9 L 106.6 396.3 L 95.3 394.5 L 98.2 399.7 L 89.5 401.2 L 89.8 401.7 L 82.0 404.0 L 91.8 405.2 L 95.6 411.8 L 100.7 404.0 L 102.2 406.6 L 109.5 401.3 L 114.0 409.3 L 118.2 396.8 L 120.4 400.6 L 126.9 390.4 L 131.8 399.0 L 135.5 382.4 L 137.7 386.3 L 142.0 376.7 Z" fill="url(#pineMid)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 135.5 376.7 L 124.2 370.7 M 135.5 376.7 L 134.8 389.5 M 129.0 383.1 L 118.2 377.3 M 129.0 383.1 L 128.4 395.3 M 122.4 388.8 L 112.2 383.3 M 122.4 388.8 L 121.9 400.4 M 115.9 393.6 L 106.1 388.4 M 115.9 393.6 L 115.4 404.7 M 109.4 397.4 L 100.1 392.4 M 109.4 397.4 L 108.9 407.9 M 102.9 400.2 L 94.1 395.5 M 102.9 400.2 L 102.4 410.1 M 96.3 402.0 L 88.1 397.6 M 96.3 402.0 L 95.9 411.4 M 89.8 403.2 L 82.0 399.0 M 89.8 403.2 L 89.4 412.0" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 129.1 377.3 Q 108.2 387.4 89.6 401.6 Q 110.2 391.0 129.1 377.3 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-r bw-4">
+                  <path d="M 146.0 365.8 L 159.2 370.6 L 155.8 376.6 L 165.4 382.8 L 164.4 384.5 L 176.2 385.4 L 172.9 391.2 L 182.2 394.9 L 181.4 396.3 L 192.7 394.5 L 189.8 399.7 L 198.5 401.2 L 198.2 401.7 L 206.0 404.0 L 196.2 405.2 L 192.4 411.8 L 187.3 404.0 L 185.8 406.6 L 178.5 401.3 L 174.0 409.3 L 169.8 396.8 L 167.6 400.6 L 161.1 390.4 L 156.2 399.0 L 152.5 382.4 L 150.3 386.3 L 146.0 376.7 Z" fill="url(#pineMid)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 152.5 376.7 L 163.8 370.7 M 152.5 376.7 L 153.2 389.5 M 159.0 383.1 L 169.8 377.3 M 159.0 383.1 L 159.6 395.3 M 165.6 388.8 L 175.8 383.3 M 165.6 388.8 L 166.1 400.4 M 172.1 393.6 L 181.9 388.4 M 172.1 393.6 L 172.6 404.7 M 178.6 397.4 L 187.9 392.4 M 178.6 397.4 L 179.1 407.9 M 185.1 400.2 L 193.9 395.5 M 185.1 400.2 L 185.6 410.1 M 191.7 402.0 L 199.9 397.6 M 191.7 402.0 L 192.1 411.4 M 198.2 403.2 L 206.0 399.0 M 198.2 403.2 L 198.6 412.0" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 158.9 377.3 Q 179.8 387.4 198.4 401.6 Q 177.8 391.0 158.9 377.3 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-4">
+                  <path d="M 144.0 372.1 L 132.7 378.9 L 137.9 383.0 L 132.2 389.7 L 133.6 390.9 L 124.3 393.7 L 129.4 397.7 L 124.2 402.4 L 125.3 403.3 L 116.7 404.0 L 121.2 407.5 L 116.8 410.4 L 117.2 410.7 L 114.0 414.0 L 120.1 413.0 L 125.9 417.6 L 124.8 410.4 L 127.0 412.1 L 129.5 406.6 L 136.4 412.1 L 134.0 401.4 L 137.1 403.8 L 138.5 394.7 L 146.0 400.6 L 142.7 386.8 L 146.0 389.4 L 144.0 382.2 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 140.7 382.5 L 129.0 381.3 M 140.7 382.5 L 144.7 393.7 M 137.5 388.7 L 126.2 387.5 M 137.5 388.7 L 141.2 399.4 M 134.2 394.4 L 123.5 393.3 M 134.2 394.4 L 137.8 404.6 M 131.0 399.4 L 120.7 398.3 M 131.0 399.4 L 134.4 409.1 M 127.7 403.6 L 118.0 402.6 M 127.7 403.6 L 130.9 412.8 M 124.4 407.0 L 115.2 406.0 M 124.4 407.0 L 127.5 415.7 M 121.2 409.7 L 112.5 408.8 M 121.2 409.7 L 124.1 417.9 M 117.9 411.8 L 109.8 411.0 M 117.9 411.8 L 120.6 419.6" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-4">
+                  <path d="M 144.0 372.1 L 155.3 378.9 L 150.1 383.0 L 155.8 389.7 L 154.4 390.9 L 163.7 393.7 L 158.6 397.7 L 163.8 402.4 L 162.7 403.3 L 171.3 404.0 L 166.8 407.5 L 171.2 410.4 L 170.8 410.7 L 174.0 414.0 L 167.9 413.0 L 162.1 417.6 L 163.2 410.4 L 161.0 412.1 L 158.5 406.6 L 151.6 412.1 L 154.0 401.4 L 150.9 403.8 L 149.5 394.7 L 142.0 400.6 L 145.3 386.8 L 142.0 389.4 L 144.0 382.2 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 147.3 382.5 L 159.0 381.3 M 147.3 382.5 L 143.3 393.7 M 150.5 388.7 L 161.8 387.5 M 150.5 388.7 L 146.8 399.4 M 153.8 394.4 L 164.5 393.3 M 153.8 394.4 L 150.2 404.6 M 157.0 399.4 L 167.3 398.3 M 157.0 399.4 L 153.6 409.1 M 160.3 403.6 L 170.0 402.6 M 160.3 403.6 L 157.1 412.8 M 163.6 407.0 L 172.8 406.0 M 163.6 407.0 L 160.5 415.7 M 166.8 409.7 L 175.5 408.8 M 166.8 409.7 L 163.9 417.9 M 170.1 411.8 L 178.2 411.0 M 170.1 411.8 L 167.4 419.6" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                </g>
+                <g class="tree-bough bough-wind-l bw-5">
+                  <path d="M 143.0 326.4 L 131.5 330.6 L 135.1 335.8 L 127.5 341.5 L 128.3 342.8 L 118.2 343.7 L 121.7 348.8 L 114.4 352.6 L 115.1 353.6 L 105.4 352.4 L 108.5 357.0 L 101.8 359.1 L 102.0 359.4 L 96.0 362.0 L 103.9 362.2 L 107.9 368.1 L 110.9 360.5 L 112.3 362.5 L 117.9 357.7 L 122.6 364.7 L 124.8 353.4 L 126.8 356.3 L 131.6 347.6 L 136.7 355.1 L 138.3 340.5 L 140.4 343.6 L 143.0 335.8 Z" fill="url(#pineBright)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 137.9 335.8 L 127.9 331.5 M 137.9 335.8 L 138.2 346.8 M 132.8 341.4 L 123.2 337.2 M 132.8 341.4 L 133.1 351.8 M 127.7 346.4 L 118.5 342.5 M 127.7 346.4 L 128.0 356.4 M 122.6 350.8 L 113.9 347.0 M 122.6 350.8 L 122.9 360.3 M 117.5 354.3 L 109.2 350.8 M 117.5 354.3 L 117.8 363.3 M 112.3 357.1 L 104.5 353.7 M 112.3 357.1 L 112.6 365.6 M 107.2 359.1 L 99.8 355.9 M 107.2 359.1 L 107.5 367.2 M 102.1 360.6 L 95.2 357.6 M 102.1 360.6 L 102.4 368.2" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 132.5 336.5 Q 115.8 345.9 101.8 359.3 Q 118.2 349.4 132.5 336.5 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-r bw-5">
+                  <path d="M 145.0 326.4 L 156.5 330.6 L 152.9 335.8 L 160.5 341.5 L 159.7 342.8 L 169.8 343.7 L 166.3 348.8 L 173.6 352.6 L 172.9 353.6 L 182.6 352.4 L 179.5 357.0 L 186.2 359.1 L 186.0 359.4 L 192.0 362.0 L 184.1 362.2 L 180.1 368.1 L 177.1 360.5 L 175.7 362.5 L 170.1 357.7 L 165.4 364.7 L 163.2 353.4 L 161.2 356.3 L 156.4 347.6 L 151.3 355.1 L 149.7 340.5 L 147.6 343.6 L 145.0 335.8 Z" fill="url(#pineBright)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 150.1 335.8 L 160.1 331.5 M 150.1 335.8 L 149.8 346.8 M 155.2 341.4 L 164.8 337.2 M 155.2 341.4 L 154.9 351.8 M 160.3 346.4 L 169.5 342.5 M 160.3 346.4 L 160.0 356.4 M 165.4 350.8 L 174.1 347.0 M 165.4 350.8 L 165.1 360.3 M 170.5 354.3 L 178.8 350.8 M 170.5 354.3 L 170.2 363.3 M 175.7 357.1 L 183.5 353.7 M 175.7 357.1 L 175.4 365.6 M 180.8 359.1 L 188.2 355.9 M 180.8 359.1 L 180.5 367.2 M 185.9 360.6 L 192.8 357.6 M 185.9 360.6 L 185.6 368.2" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 155.5 336.5 Q 172.2 345.9 186.2 359.3 Q 169.8 349.4 155.5 336.5 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-5">
+                  <path d="M 144.0 332.7 L 134.1 339.8 L 139.4 342.8 L 135.4 349.4 L 136.5 350.0 L 128.5 353.4 L 133.8 356.4 L 130.2 361.1 L 131.1 361.6 L 123.7 363.1 L 128.4 365.7 L 125.6 368.8 L 125.8 368.9 L 124.0 372.0 L 128.6 370.4 L 134.6 373.8 L 131.8 367.6 L 133.7 368.6 L 135.0 363.8 L 142.1 367.7 L 138.2 358.8 L 140.9 360.3 L 141.1 352.6 L 148.8 356.8 L 144.0 345.3 L 146.9 346.9 L 144.0 341.3 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 141.8 341.9 L 131.8 342.5 M 141.8 341.9 L 146.6 350.7 M 139.7 347.6 L 130.1 348.2 M 139.7 347.6 L 144.2 356.0 M 137.5 352.9 L 128.3 353.4 M 137.5 352.9 L 141.9 360.9 M 135.3 357.5 L 126.6 358.0 M 135.3 357.5 L 139.5 365.2 M 133.1 361.5 L 124.9 362.0 M 133.1 361.5 L 137.1 368.8 M 131.0 364.8 L 123.1 365.3 M 131.0 364.8 L 134.7 371.7 M 128.8 367.5 L 121.4 367.9 M 128.8 367.5 L 132.3 374.0 M 126.6 369.7 L 119.7 370.1 M 126.6 369.7 L 129.9 375.8" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 137.5 344.1 Q 129.5 355.3 125.6 368.9 Q 133.2 357.4 137.5 344.1 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-5">
+                  <path d="M 144.0 332.7 L 153.9 339.8 L 148.6 342.8 L 152.6 349.4 L 151.5 350.0 L 159.5 353.4 L 154.2 356.4 L 157.8 361.1 L 156.9 361.6 L 164.3 363.1 L 159.6 365.7 L 162.4 368.8 L 162.2 368.9 L 164.0 372.0 L 159.4 370.4 L 153.4 373.8 L 156.2 367.6 L 154.3 368.6 L 153.0 363.8 L 145.9 367.7 L 149.8 358.8 L 147.1 360.3 L 146.9 352.6 L 139.2 356.8 L 144.0 345.3 L 141.1 346.9 L 144.0 341.3 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 146.2 341.9 L 156.2 342.5 M 146.2 341.9 L 141.4 350.7 M 148.3 347.6 L 157.9 348.2 M 148.3 347.6 L 143.8 356.0 M 150.5 352.9 L 159.7 353.4 M 150.5 352.9 L 146.1 360.9 M 152.7 357.5 L 161.4 358.0 M 152.7 357.5 L 148.5 365.2 M 154.9 361.5 L 163.1 362.0 M 154.9 361.5 L 150.9 368.8 M 157.0 364.8 L 164.9 365.3 M 157.0 364.8 L 153.3 371.7 M 159.2 367.5 L 166.6 367.9 M 159.2 367.5 L 155.7 374.0 M 161.4 369.7 L 168.3 370.1 M 161.4 369.7 L 158.1 375.8" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 150.5 344.1 Q 158.5 355.3 162.4 368.9 Q 154.8 357.4 150.5 344.1 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-l bw-6">
+                  <path d="M 144.0 291.0 L 133.6 296.1 L 137.8 300.1 L 132.2 306.2 L 133.0 307.0 L 124.0 309.2 L 128.2 313.1 L 122.9 317.9 L 123.4 318.4 L 114.9 319.1 L 118.7 322.7 L 114.0 326.2 L 114.1 326.3 L 110.0 330.0 L 116.1 328.2 L 121.0 332.8 L 121.3 325.1 L 122.6 326.4 L 126.4 321.2 L 132.1 326.5 L 131.5 316.3 L 133.5 318.1 L 136.4 310.2 L 142.5 315.9 L 141.3 303.3 L 143.4 305.3 L 144.0 298.8 Z" fill="url(#pineMid)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 140.3 299.6 L 131.4 297.9 M 140.3 299.6 L 142.5 308.4 M 136.6 305.0 L 128.1 303.3 M 136.6 305.0 L 138.8 313.4 M 132.9 310.0 L 124.8 308.4 M 132.9 310.0 L 135.0 318.1 M 129.2 314.5 L 121.5 313.0 M 129.2 314.5 L 131.2 322.2 M 125.5 318.5 L 118.1 317.1 M 125.5 318.5 L 127.4 325.8 M 121.8 321.9 L 114.8 320.6 M 121.8 321.9 L 123.6 328.8 M 118.1 324.8 L 111.5 323.5 M 118.1 324.8 L 119.8 331.3 M 114.4 327.3 L 108.2 326.1 M 114.4 327.3 L 116.0 333.4" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 135.7 301.1 Q 123.0 312.0 113.9 326.3 Q 126.1 314.9 135.7 301.1 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-r bw-6">
+                  <path d="M 144.0 291.0 L 154.4 296.1 L 150.2 300.1 L 155.8 306.2 L 155.0 307.0 L 164.0 309.2 L 159.8 313.1 L 165.1 317.9 L 164.6 318.4 L 173.1 319.1 L 169.3 322.7 L 174.0 326.2 L 173.9 326.3 L 178.0 330.0 L 171.9 328.2 L 167.0 332.8 L 166.7 325.1 L 165.4 326.4 L 161.6 321.2 L 155.9 326.5 L 156.5 316.3 L 154.5 318.1 L 151.6 310.2 L 145.5 315.9 L 146.7 303.3 L 144.6 305.3 L 144.0 298.8 Z" fill="url(#pineMid)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 147.7 299.6 L 156.6 297.9 M 147.7 299.6 L 145.5 308.4 M 151.4 305.0 L 159.9 303.3 M 151.4 305.0 L 149.2 313.4 M 155.1 310.0 L 163.2 308.4 M 155.1 310.0 L 153.0 318.1 M 158.8 314.5 L 166.5 313.0 M 158.8 314.5 L 156.8 322.2 M 162.5 318.5 L 169.9 317.1 M 162.5 318.5 L 160.6 325.8 M 166.2 321.9 L 173.2 320.6 M 166.2 321.9 L 164.4 328.8 M 169.9 324.8 L 176.5 323.5 M 169.9 324.8 L 168.2 331.3 M 173.6 327.3 L 179.8 326.1 M 173.6 327.3 L 172.0 333.4" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 152.3 301.1 Q 165.0 312.0 174.1 326.3 Q 161.9 314.9 152.3 301.1 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+                <g class="tree-bough bough-wind-c bw-6">
+                  <path d="M 144.0 279.0 L 151.7 289.2 L 145.8 289.2 L 146.9 296.1 L 145.8 296.1 L 151.5 302.8 L 145.7 302.8 L 146.3 309.1 L 145.6 309.1 L 150.6 315.0 L 145.3 315.0 L 145.1 320.6 L 145.1 320.6 L 144.0 326.0 L 142.2 320.6 L 135.6 320.6 L 141.8 315.0 L 140.0 315.0 L 141.4 309.1 L 133.7 309.1 L 141.2 302.8 L 138.4 302.8 L 141.0 296.1 L 132.7 296.1 L 141.1 289.2 L 138.2 289.2 L 144.0 286.8 Z" fill="url(#pineDark)" stroke="#052116" stroke-width="0.65" />
+                  <path d="M 144.0 287.5 L 151.7 292.3 M 144.0 287.5 L 136.3 292.3 M 144.0 292.8 L 151.4 297.5 M 144.0 292.8 L 136.6 297.5 M 144.0 298.1 L 151.0 302.5 M 144.0 298.1 L 137.0 302.5 M 144.0 303.1 L 150.7 307.3 M 144.0 303.1 L 137.3 307.3 M 144.0 307.9 L 150.3 311.9 M 144.0 307.9 L 137.7 311.9 M 144.0 312.5 L 150.0 316.3 M 144.0 312.5 L 138.0 316.3 M 144.0 316.8 L 149.7 320.4 M 144.0 316.8 L 138.3 320.4 M 144.0 321.1 L 149.3 324.4 M 144.0 321.1 L 138.7 324.4" stroke="rgba(104, 224, 168, 0.34)" stroke-width="1.1" stroke-linecap="round" fill="none" />
+                  <path d="M 147.0 291.0 Q 148.5 305.8 145.2 320.7 Q 144.3 305.8 147.0 291.0 Z" fill="url(#roofSnowGrad)" opacity="0.88" />
+                </g>
+
+
+              </g>
+
+              <!-- Bright Warm Golden & Crystal Fairy Garlands -->
+              <g class="tree-garlands" fill="none">
+                <path d="M116 334 Q144 352 172 334" stroke="#ffd86b" stroke-width="2.2" stroke-dasharray="2.5 3.2" opacity="0.96" />
+                <path d="M96 382 Q144 406 192 382" stroke="#ffe58f" stroke-width="2.4" stroke-dasharray="2.8 3.6" opacity="0.96" />
+                <path d="M78 434 Q144 464 210 434" stroke="#ffd86b" stroke-width="2.6" stroke-dasharray="3 3.8" opacity="0.96" />
+                <path d="M64 486 Q144 520 224 486" stroke="#ffe58f" stroke-width="2.8" stroke-dasharray="3 4" opacity="0.96" />
+                <path d="M54 536 Q144 570 234 536" stroke="#ffd86b" stroke-width="3" stroke-dasharray="3.2 4" opacity="0.96" />
+              </g>
+
+              <!-- Bright Multi-Glow Fairy Lights & Star Sparkles -->
+              <g class="tree-lights-bright">
+
+                  <g class="tree-light-node tl-1">
+                    <circle cx="144" cy="302" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="144" cy="302" r="3.6" fill="#ffd24c" />
+                    <circle cx="144" cy="302" r="1.9" fill="#fffbeb" />
+                    <path d="M144 295.5 L145.2 300.8 L150.5 302 L145.2 303.2 L144 308.5 L142.8 303.2 L137.5 302 L142.8 300.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="132" cy="322" r="13.5" fill="url(#treeHaloWhite)" class="tree-bulb-halo" />
+                    <circle cx="132" cy="322" r="3.6" fill="#eaf4ff" />
+                    <circle cx="132" cy="322" r="1.9" fill="#ffffff" />
+                  </g>
+                  <g class="tree-light-node tl-3">
+                    <circle cx="156" cy="324" r="13.5" fill="url(#treeHaloRed)" class="tree-bulb-halo" />
+                    <circle cx="156" cy="324" r="3.6" fill="#ff4d6d" />
+                    <circle cx="156" cy="324" r="1.9" fill="#ffe4ea" />
+                    <path d="M156 317.5 L157.2 322.8 L162.5 324 L157.2 325.2 L156 330.5 L154.8 325.2 L149.5 324 L154.8 322.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="116" cy="348" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="116" cy="348" r="3.6" fill="#ffd24c" />
+                    <circle cx="116" cy="348" r="1.9" fill="#fffbeb" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="144" cy="342" r="13.5" fill="url(#treeHaloBlue)" class="tree-bulb-halo" />
+                    <circle cx="144" cy="342" r="3.6" fill="#60a5fa" />
+                    <circle cx="144" cy="342" r="1.9" fill="#f0f9ff" />
+                    <path d="M144 335.5 L145.2 340.8 L150.5 342 L145.2 343.2 L144 348.5 L142.8 343.2 L137.5 342 L142.8 340.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-3">
+                    <circle cx="170" cy="350" r="13.5" fill="url(#treeHaloWhite)" class="tree-bulb-halo" />
+                    <circle cx="170" cy="350" r="3.6" fill="#eaf4ff" />
+                    <circle cx="170" cy="350" r="1.9" fill="#ffffff" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="102" cy="360" r="13.5" fill="url(#treeHaloBerry)" class="tree-bulb-halo" />
+                    <circle cx="102" cy="360" r="3.6" fill="#9b1b4b" />
+                    <circle cx="102" cy="360" r="1.9" fill="#ffe4ea" />
+                    <path d="M102 353.5 L103.2 358.8 L108.5 360 L103.2 361.2 L102 366.5 L100.8 361.2 L95.5 360 L100.8 358.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="184" cy="360" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="184" cy="360" r="3.6" fill="#ffd24c" />
+                    <circle cx="184" cy="360" r="1.9" fill="#fffbeb" />
+                  </g>
+                  <g class="tree-light-node tl-3">
+                    <circle cx="92" cy="392" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="92" cy="392" r="3.6" fill="#ffd24c" />
+                    <circle cx="92" cy="392" r="1.9" fill="#fffbeb" />
+                    <path d="M92 385.5 L93.2 390.8 L98.5 392 L93.2 393.2 L92 398.5 L90.8 393.2 L85.5 392 L90.8 390.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="118" cy="386" r="13.5" fill="url(#treeHaloWhite)" class="tree-bulb-halo" />
+                    <circle cx="118" cy="386" r="3.6" fill="#eaf4ff" />
+                    <circle cx="118" cy="386" r="1.9" fill="#ffffff" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="146" cy="392" r="13.5" fill="url(#treeHaloRed)" class="tree-bulb-halo" />
+                    <circle cx="146" cy="392" r="3.6" fill="#ff4d6d" />
+                    <circle cx="146" cy="392" r="1.9" fill="#ffe4ea" />
+                    <path d="M146 385.5 L147.2 390.8 L152.5 392 L147.2 393.2 L146 398.5 L144.8 393.2 L139.5 392 L144.8 390.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="172" cy="388" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="172" cy="388" r="3.6" fill="#ffd24c" />
+                    <circle cx="172" cy="388" r="1.9" fill="#fffbeb" />
+                  </g>
+                  <g class="tree-light-node tl-3">
+                    <circle cx="196" cy="394" r="13.5" fill="url(#treeHaloBlue)" class="tree-bulb-halo" />
+                    <circle cx="196" cy="394" r="3.6" fill="#60a5fa" />
+                    <circle cx="196" cy="394" r="1.9" fill="#f0f9ff" />
+                    <path d="M196 387.5 L197.2 392.8 L202.5 394 L197.2 395.2 L196 400.5 L194.8 395.2 L189.5 394 L194.8 392.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="132" cy="404" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="132" cy="404" r="3.6" fill="#ffd24c" />
+                    <circle cx="132" cy="404" r="1.9" fill="#fffbeb" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="80" cy="438" r="13.5" fill="url(#treeHaloBerry)" class="tree-bulb-halo" />
+                    <circle cx="80" cy="438" r="3.6" fill="#9b1b4b" />
+                    <circle cx="80" cy="438" r="1.9" fill="#ffe4ea" />
+                    <path d="M80 431.5 L81.2 436.8 L86.5 438 L81.2 439.2 L80 444.5 L78.8 439.2 L73.5 438 L78.8 436.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="104" cy="444" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="104" cy="444" r="3.6" fill="#ffd24c" />
+                    <circle cx="104" cy="444" r="1.9" fill="#fffbeb" />
+                  </g>
+                  <g class="tree-light-node tl-3">
+                    <circle cx="130" cy="436" r="13.5" fill="url(#treeHaloWhite)" class="tree-bulb-halo" />
+                    <circle cx="130" cy="436" r="3.6" fill="#eaf4ff" />
+                    <circle cx="130" cy="436" r="1.9" fill="#ffffff" />
+                    <path d="M130 429.5 L131.2 434.8 L136.5 436 L131.2 437.2 L130 442.5 L128.8 437.2 L123.5 436 L128.8 434.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="158" cy="444" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="158" cy="444" r="3.6" fill="#ffd24c" />
+                    <circle cx="158" cy="444" r="1.9" fill="#fffbeb" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="182" cy="438" r="13.5" fill="url(#treeHaloRed)" class="tree-bulb-halo" />
+                    <circle cx="182" cy="438" r="3.6" fill="#ff4d6d" />
+                    <circle cx="182" cy="438" r="1.9" fill="#ffe4ea" />
+                    <path d="M182 431.5 L183.2 436.8 L188.5 438 L183.2 439.2 L182 444.5 L180.8 439.2 L175.5 438 L180.8 436.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-3">
+                    <circle cx="208" cy="444" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="208" cy="444" r="3.6" fill="#ffd24c" />
+                    <circle cx="208" cy="444" r="1.9" fill="#fffbeb" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="144" cy="452" r="13.5" fill="url(#treeHaloBlue)" class="tree-bulb-halo" />
+                    <circle cx="144" cy="452" r="3.6" fill="#60a5fa" />
+                    <circle cx="144" cy="452" r="1.9" fill="#f0f9ff" />
+                    <path d="M144 445.5 L145.2 450.8 L150.5 452 L145.2 453.2 L144 458.5 L142.8 453.2 L137.5 452 L142.8 450.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="68" cy="488" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="68" cy="488" r="3.6" fill="#ffd24c" />
+                    <circle cx="68" cy="488" r="1.9" fill="#fffbeb" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="94" cy="494" r="13.5" fill="url(#treeHaloWhite)" class="tree-bulb-halo" />
+                    <circle cx="94" cy="494" r="3.6" fill="#eaf4ff" />
+                    <circle cx="94" cy="494" r="1.9" fill="#ffffff" />
+                    <path d="M94 487.5 L95.2 492.8 L100.5 494 L95.2 495.2 L94 500.5 L92.8 495.2 L87.5 494 L92.8 492.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-3">
+                    <circle cx="120" cy="486" r="13.5" fill="url(#treeHaloBerry)" class="tree-bulb-halo" />
+                    <circle cx="120" cy="486" r="3.6" fill="#9b1b4b" />
+                    <circle cx="120" cy="486" r="1.9" fill="#ffe4ea" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="148" cy="494" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="148" cy="494" r="3.6" fill="#ffd24c" />
+                    <circle cx="148" cy="494" r="1.9" fill="#fffbeb" />
+                    <path d="M148 487.5 L149.2 492.8 L154.5 494 L149.2 495.2 L148 500.5 L146.8 495.2 L141.5 494 L146.8 492.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="176" cy="486" r="13.5" fill="url(#treeHaloBlue)" class="tree-bulb-halo" />
+                    <circle cx="176" cy="486" r="3.6" fill="#60a5fa" />
+                    <circle cx="176" cy="486" r="1.9" fill="#f0f9ff" />
+                  </g>
+                  <g class="tree-light-node tl-3">
+                    <circle cx="200" cy="494" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="200" cy="494" r="3.6" fill="#ffd24c" />
+                    <circle cx="200" cy="494" r="1.9" fill="#fffbeb" />
+                    <path d="M200 487.5 L201.2 492.8 L206.5 494 L201.2 495.2 L200 500.5 L198.8 495.2 L193.5 494 L198.8 492.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="222" cy="488" r="13.5" fill="url(#treeHaloRed)" class="tree-bulb-halo" />
+                    <circle cx="222" cy="488" r="3.6" fill="#ff4d6d" />
+                    <circle cx="222" cy="488" r="1.9" fill="#ffe4ea" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="108" cy="504" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="108" cy="504" r="3.6" fill="#ffd24c" />
+                    <circle cx="108" cy="504" r="1.9" fill="#fffbeb" />
+                    <path d="M108 497.5 L109.2 502.8 L114.5 504 L109.2 505.2 L108 510.5 L106.8 505.2 L101.5 504 L106.8 502.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-3">
+                    <circle cx="168" cy="504" r="13.5" fill="url(#treeHaloWhite)" class="tree-bulb-halo" />
+                    <circle cx="168" cy="504" r="3.6" fill="#eaf4ff" />
+                    <circle cx="168" cy="504" r="1.9" fill="#ffffff" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="58" cy="536" r="13.5" fill="url(#treeHaloWhite)" class="tree-bulb-halo" />
+                    <circle cx="58" cy="536" r="3.6" fill="#eaf4ff" />
+                    <circle cx="58" cy="536" r="1.9" fill="#ffffff" />
+                    <path d="M58 529.5 L59.2 534.8 L64.5 536 L59.2 537.2 L58 542.5 L56.8 537.2 L51.5 536 L56.8 534.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="84" cy="544" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="84" cy="544" r="3.6" fill="#ffd24c" />
+                    <circle cx="84" cy="544" r="1.9" fill="#fffbeb" />
+                  </g>
+                  <g class="tree-light-node tl-3">
+                    <circle cx="110" cy="534" r="13.5" fill="url(#treeHaloRed)" class="tree-bulb-halo" />
+                    <circle cx="110" cy="534" r="3.6" fill="#ff4d6d" />
+                    <circle cx="110" cy="534" r="1.9" fill="#ffe4ea" />
+                    <path d="M110 527.5 L111.2 532.8 L116.5 534 L111.2 535.2 L110 540.5 L108.8 535.2 L103.5 534 L108.8 532.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="138" cy="544" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="138" cy="544" r="3.6" fill="#ffd24c" />
+                    <circle cx="138" cy="544" r="1.9" fill="#fffbeb" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="166" cy="534" r="13.5" fill="url(#treeHaloBlue)" class="tree-bulb-halo" />
+                    <circle cx="166" cy="534" r="3.6" fill="#60a5fa" />
+                    <circle cx="166" cy="534" r="1.9" fill="#f0f9ff" />
+                    <path d="M166 527.5 L167.2 532.8 L172.5 534 L167.2 535.2 L166 540.5 L164.8 535.2 L159.5 534 L164.8 532.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-3">
+                    <circle cx="192" cy="544" r="13.5" fill="url(#treeHaloGold)" class="tree-bulb-halo" />
+                    <circle cx="192" cy="544" r="3.6" fill="#ffd24c" />
+                    <circle cx="192" cy="544" r="1.9" fill="#fffbeb" />
+                  </g>
+                  <g class="tree-light-node tl-1">
+                    <circle cx="218" cy="536" r="13.5" fill="url(#treeHaloBerry)" class="tree-bulb-halo" />
+                    <circle cx="218" cy="536" r="3.6" fill="#9b1b4b" />
+                    <circle cx="218" cy="536" r="1.9" fill="#ffe4ea" />
+                    <path d="M218 529.5 L219.2 534.8 L224.5 536 L219.2 537.2 L218 542.5 L216.8 537.2 L211.5 536 L216.8 534.8 Z" fill="#ffffff" class="tree-bulb-sparkle" />
+                  </g>
+                  <g class="tree-light-node tl-2">
+                    <circle cx="232" cy="542" r="13.5" fill="url(#treeHaloWhite)" class="tree-bulb-halo" />
+                    <circle cx="232" cy="542" r="3.6" fill="#eaf4ff" />
+                    <circle cx="232" cy="542" r="1.9" fill="#ffffff" />
+                  </g>
+              </g>
+
+              <!-- 3D Glossy Baubles -->
+              <g class="tree-baubles">
+                <circle cx="144" cy="316" r="3.8" fill="url(#baubleRed)" class="tree-light tl-1" />
+                <circle cx="132" cy="340" r="3.5" fill="url(#baubleGold)" class="tree-light tl-2" />
+                <circle cx="158" cy="342" r="3.6" fill="url(#baubleBlue)" class="tree-light tl-3" />
+
+                <circle cx="114" cy="378" r="4" fill="url(#baubleRed)" class="tree-light tl-2" />
+                <circle cx="146" cy="386" r="3.9" fill="url(#baubleGold)" class="tree-light tl-1" />
+                <circle cx="172" cy="378" r="3.8" fill="url(#baubleBlue)" class="tree-light tl-3" />
+
+                <circle cx="98" cy="426" r="4.2" fill="url(#baubleGold)" class="tree-light tl-3" />
+                <circle cx="130" cy="434" r="4.4" fill="url(#baubleRed)" class="tree-light tl-1" />
+                <circle cx="158" cy="428" r="4.2" fill="url(#baubleBlue)" class="tree-light tl-2" />
+                <circle cx="188" cy="434" r="4" fill="url(#baubleGold)" class="tree-light tl-1" />
+
+                <circle cx="84" cy="478" r="4.5" fill="url(#baubleRed)" class="tree-light tl-1" />
+                <circle cx="116" cy="488" r="4.2" fill="url(#baubleGold)" class="tree-light tl-3" />
+                <circle cx="148" cy="476" r="4.5" fill="url(#baubleRed)" class="tree-light tl-2" />
+                <circle cx="178" cy="488" r="4.2" fill="url(#baubleBlue)" class="tree-light tl-1" />
+                <circle cx="206" cy="480" r="4.3" fill="url(#baubleGold)" class="tree-light tl-3" />
+
+                <circle cx="72" cy="532" r="4.8" fill="url(#baubleGold)" class="tree-light tl-2" />
+                <circle cx="106" cy="542" r="4.7" fill="url(#baubleRed)" class="tree-light tl-3" />
+                <circle cx="142" cy="530" r="4.8" fill="url(#baubleBlue)" class="tree-light tl-1" />
+                <circle cx="176" cy="542" r="4.7" fill="url(#baubleRed)" class="tree-light tl-2" />
+                <circle cx="212" cy="534" r="4.6" fill="url(#baubleGold)" class="tree-light tl-1" />
+              </g>
+            </g>
+
+            <!-- Hanging Tech Domain Logo Ornaments on Tree Branches -->
+            <g class="tree-domain-ornaments">
+              <!-- Tier 4 Left: HTML5 -->
+              <g class="tree-domain-ornament td-1">
+                <line x1="122" y1="354" x2="122" y2="362" stroke="#e0a526" stroke-width="1.2" />
+                <rect x="119" y="361" width="6" height="2.6" rx="1" fill="#e0a526" />
+                <circle cx="122" cy="373" r="10.5" fill="#131c2e" stroke="rgba(255,255,255,0.22)" stroke-width="0.9" />
+                <path d="M116.5 366.8 H127.5 L126.5 377.4 L122 379 L117.5 377.4 Z" fill="#E34F26" />
+                <path d="M122 367.8 H126.4 L125.6 376.6 L122 377.8 Z" fill="#EF652A" />
+                <path d="M118.8 369.5 H125.2 L125 371.4 H120.7 L120.8 372.8 H124.8 L124.4 376.2 L122 377 L119.6 376.2 L119.4 374.4 H121.1 L121.2 375.2 L122 375.5 L122.8 375.2 L123 374.1 H119.2 Z" fill="#ffffff" />
+              </g>
+
+              <!-- Tier 4 Right: CSS3 -->
+              <g class="tree-domain-ornament td-2">
+                <line x1="166" y1="354" x2="166" y2="362" stroke="#e0a526" stroke-width="1.2" />
+                <rect x="163" y="361" width="6" height="2.6" rx="1" fill="#e0a526" />
+                <circle cx="166" cy="373" r="10.5" fill="#131c2e" stroke="rgba(255,255,255,0.22)" stroke-width="0.9" />
+                <path d="M160.5 366.8 H171.5 L170.5 377.4 L166 379 L161.5 377.4 Z" fill="#1572B6" />
+                <path d="M166 367.8 H170.4 L169.6 376.6 L166 377.8 Z" fill="#33A9DC" />
+                <path d="M162.6 369.5 H169.4 L169.1 371.3 H166.2 L169 372.5 L168.6 376.2 L166 377 L163.4 376.2 L163.2 374.4 H164.9 L165 375.2 L166 375.5 L167 375.2 L167.2 373.8 H163.2 L163.4 372.2 H166.6 L166.8 371.3 H162.8 Z" fill="#ffffff" />
+              </g>
+
+              <!-- Tier 3 Left: Python -->
+              <g class="tree-domain-ornament td-3">
+                <line x1="104" y1="401" x2="104" y2="410" stroke="#e0a526" stroke-width="1.2" />
+                <rect x="101" y="409" width="6" height="2.6" rx="1" fill="#e0a526" />
+                <circle cx="104" cy="422" r="11" fill="#11192a" stroke="rgba(255,255,255,0.22)" stroke-width="0.9" />
+                <!-- Blue top snake -->
+                <path d="M103.8 415 C100.8 415, 100.8 417.5, 100.8 417.5 V419.5 H104.2 V420.2 H99.2 C97.5 420.2, 97.2 421.8, 97.2 423 C97.2 424.3, 97.6 425.8, 99.4 425.8 H100.8 V424.2 C100.8 422.7, 101.8 421.6, 103.4 421.6 H106.2 C107.4 421.6, 108 420.8, 108 419.6 V417.2 C108 415.7, 106.6 415, 103.8 415 Z" fill="#3776AB" />
+                <circle cx="102.2" cy="416.8" r="0.8" fill="#ffffff" />
+                <!-- Yellow bottom snake -->
+                <path d="M104.2 429 C107.2 429, 107.2 426.5, 107.2 426.5 V424.5 H103.8 V423.8 H108.8 C110.5 423.8, 110.8 422.2, 110.8 421 C110.8 419.7, 110.4 418.2, 108.6 418.2 H107.2 V419.8 C107.2 421.3, 106.2 422.4, 104.6 422.4 H101.8 C100.6 422.4, 100 423.2, 100 424.4 V426.8 C100 428.3, 101.4 429, 104.2 429 Z" fill="#FFD43B" />
+                <circle cx="105.8" cy="427.2" r="0.8" fill="#11192a" />
+              </g>
+
+              <!-- Tier 3 Center: JavaScript -->
+              <g class="tree-domain-ornament td-1">
+                <line x1="144" y1="403" x2="144" y2="412" stroke="#e0a526" stroke-width="1.2" />
+                <rect x="141" y="411" width="6" height="2.6" rx="1" fill="#e0a526" />
+                <circle cx="144" cy="424" r="11" fill="#f5de19" stroke="rgba(255,255,255,0.35)" stroke-width="0.9" />
+                <text x="144" y="428" text-anchor="middle" fill="#111827" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="800" letter-spacing="-0.4">JS</text>
+              </g>
+
+              <!-- Tier 3 Right: React -->
+              <g class="tree-domain-ornament td-2">
+                <line x1="184" y1="401" x2="184" y2="410" stroke="#e0a526" stroke-width="1.2" />
+                <rect x="181" y="409" width="6" height="2.6" rx="1" fill="#e0a526" />
+                <circle cx="184" cy="422" r="11" fill="#0f172a" stroke="rgba(97,218,251,0.35)" stroke-width="0.9" />
+                <circle cx="184" cy="422" r="1.5" fill="#61DAFB" />
+                <ellipse cx="184" cy="422" rx="7.2" ry="2.8" fill="none" stroke="#61DAFB" stroke-width="1" />
+                <ellipse cx="184" cy="422" rx="7.2" ry="2.8" fill="none" stroke="#61DAFB" stroke-width="1" transform="rotate(60 184 422)" />
+                <ellipse cx="184" cy="422" rx="7.2" ry="2.8" fill="none" stroke="#61DAFB" stroke-width="1" transform="rotate(120 184 422)" />
+              </g>
+
+              <!-- Tier 2 Left: Flutter -->
+              <g class="tree-domain-ornament td-2">
+                <line x1="94" y1="450" x2="94" y2="459" stroke="#e0a526" stroke-width="1.2" />
+                <rect x="91" y="458" width="6" height="2.6" rx="1" fill="#e0a526" />
+                <circle cx="94" cy="471" r="11" fill="#0f172a" stroke="rgba(71,197,251,0.32)" stroke-width="0.9" />
+                <path d="M95 464.5 L88.2 471.3 L90.3 473.4 L99.2 464.5 Z" fill="#47C5FB" />
+                <path d="M95 471 L91.4 474.6 L93.5 476.7 L99.2 471 Z" fill="#47C5FB" />
+                <path d="M93.5 476.7 L95.1 478.3 H99.2 L95.6 474.7 Z" fill="#00569E" />
+              </g>
+
+              <!-- Tier 2 Center: Node.js -->
+              <g class="tree-domain-ornament td-3">
+                <line x1="144" y1="452" x2="144" y2="461" stroke="#e0a526" stroke-width="1.2" />
+                <rect x="141" y="460" width="6" height="2.6" rx="1" fill="#e0a526" />
+                <circle cx="144" cy="473" r="11" fill="#102418" stroke="rgba(95,160,78,0.42)" stroke-width="0.9" />
+                <polygon points="144,465.2 150.8,469.1 150.8,476.9 144,480.8 137.2,476.9 137.2,469.1" fill="#5FA04E" />
+                <text x="144" y="475.8" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="6.4" font-weight="800">JS</text>
+              </g>
+
+              <!-- Tier 2 Right: Docker / Cloud -->
+              <g class="tree-domain-ornament td-1">
+                <line x1="194" y1="450" x2="194" y2="459" stroke="#e0a526" stroke-width="1.2" />
+                <rect x="191" y="458" width="6" height="2.6" rx="1" fill="#e0a526" />
+                <circle cx="194" cy="471" r="11" fill="#0c1c2e" stroke="rgba(36,150,237,0.4)" stroke-width="0.9" />
+                <!-- Docker container blocks & whale -->
+                <g fill="#2496ED">
+                  <rect x="189.2" y="468.5" width="2.2" height="2" rx="0.3" />
+                  <rect x="192" y="468.5" width="2.2" height="2" rx="0.3" />
+                  <rect x="194.8" y="468.5" width="2.2" height="2" rx="0.3" />
+                  <rect x="192" y="466" width="2.2" height="2" rx="0.3" />
+                  <path d="M187.5 471.3 H198.2 C199.4 470.2 200.6 469.8 201 470.8 C201.3 471.5 200.5 472.2 199.5 472.6 C198.4 475 195.8 476.3 192.6 476.3 C189.4 476.3 187.4 474.2 187.5 471.3 Z" />
+                </g>
+              </g>
+
+              <!-- Tier 1 Left: Git -->
+              <g class="tree-domain-ornament td-1">
+                <line x1="116" y1="502" x2="116" y2="511" stroke="#e0a526" stroke-width="1.2" />
+                <rect x="113" y="510" width="6" height="2.6" rx="1" fill="#e0a526" />
+                <circle cx="116" cy="523" r="11" fill="#1b1214" stroke="rgba(240,80,50,0.42)" stroke-width="0.9" />
+                <rect x="110.8" y="517.8" width="10.4" height="10.4" rx="2" fill="#F05032" transform="rotate(45 116 523)" />
+                <path d="M114 519.2 L117.6 522.8 M116 521.2 V526.2" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" />
+                <circle cx="116" cy="521.2" r="1.2" fill="#ffffff" />
+                <circle cx="116" cy="526.2" r="1.2" fill="#ffffff" />
+                <circle cx="118.4" cy="523.4" r="1.2" fill="#ffffff" />
+              </g>
+
+              <!-- Tier 1 Right: AI / Data Science -->
+              <g class="tree-domain-ornament td-3">
+                <line x1="172" y1="502" x2="172" y2="511" stroke="#e0a526" stroke-width="1.2" />
+                <rect x="169" y="510" width="6" height="2.6" rx="1" fill="#e0a526" />
+                <circle cx="172" cy="523" r="11" fill="#1b122b" stroke="rgba(192,132,252,0.45)" stroke-width="0.9" />
+                <path d="M172 516.2 L173.6 521.2 L178.6 522.8 L173.6 524.4 L172 529.4 L170.4 524.4 L165.4 522.8 L170.4 521.2 Z" fill="#c084fc" />
+                <circle cx="176.8" cy="518.2" r="1.1" fill="#f472b6" />
+              </g>
+            </g>
+
+            <!-- Bright Shining Star Topper -->
+            <g class="tree-topper-group">
+              <circle cx="144" cy="274" r="42" fill="url(#starGlow)" class="tree-star-glow" />
+              <path
+                d="M144 246 L146.5 271.5 L172 274 L146.5 276.5 L144 302 L141.5 276.5 L116 274 L141.5 271.5 Z"
+                fill="#fffbe0"
+                opacity="0.72"
+                class="tree-star-rays"
+              />
+              <path
+                d="M144 256 L148.8 268.2 L162 269.4 L152 278.2 L154.8 291 L144 284.2 L133.2 291 L136 278.2 L126 269.4 L139.2 268.2 Z"
+                fill="#fff8cc"
+                stroke="#e0a526"
+                stroke-width="1.3"
+                class="tree-star"
+              />
+              <circle cx="144" cy="274" r="4.2" fill="#ffffff" />
+            </g>
+
+            <!-- Shaded Gift Boxes Nestled in #EAF4FF Snow -->
+            <g>
+              <rect x="92" y="556" width="24" height="20" rx="2" fill="#6f1134" />
+              <rect x="92" y="556" width="16" height="20" rx="2" fill="#9b1b4b" />
+              <rect x="102" y="556" width="4" height="20" fill="#e0a526" />
+              <rect x="92" y="564" width="24" height="4" fill="#e0a526" />
+
+              <rect x="168" y="560" width="22" height="18" rx="2" fill="#1d4ed8" />
+              <rect x="168" y="560" width="14" height="18" rx="2" fill="#2563eb" />
+              <rect x="177" y="560" width="4" height="18" fill="#eaf4ff" />
+              <rect x="168" y="567" width="22" height="4" fill="#eaf4ff" />
+
+              <rect x="122" y="564" width="18" height="14" rx="2" fill="#b47a0e" />
+              <rect x="122" y="564" width="12" height="14" rx="2" fill="#e0a526" />
+              <rect x="129" y="564" width="4" height="14" fill="#dc2626" />
+            </g>
+          </g>
+
+          <!-- 11. Cheerful Shaded Snowman (Right Snowy Sidewalk) -->
+          <g class="street-snowman" transform="translate(502, 586)">
+            <!-- Contact shadow & warm streetlamp bounce on #EAF4FF snow -->
+            <ellipse cx="0" cy="4" rx="34" ry="8.5" fill="rgba(7, 19, 41, 0.42)" filter="url(#contactShadow)" />
+            <ellipse cx="6" cy="2" rx="28" ry="6.5" fill="rgba(224, 165, 38, 0.24)" />
+
+            <g class="snowman-body">
+              <!-- Left Twig Arm -->
+              <g stroke="#4a2e1b" stroke-linecap="round" fill="none">
+                <path d="M-21 -37 L-42 -50 L-49 -47" stroke-width="2.6" />
+                <path d="M-38 -47 L-42 -56" stroke-width="1.8" />
+                <path d="M-43 -49 L-50 -52" stroke-width="1.5" />
+              </g>
+
+              <!-- Right Waving Twig Arm -->
+              <g class="snowman-wave-arm" stroke="#4a2e1b" stroke-linecap="round" fill="none">
+                <path d="M21 -37 L42 -54 L48 -61" stroke-width="2.6" />
+                <path d="M40 -52 L49 -53" stroke-width="1.8" />
+                <path d="M44 -56 L45 -65" stroke-width="1.6" />
+              </g>
+
+              <!-- Bottom Snowball -->
+              <ellipse cx="0" cy="-14" rx="27" ry="23" fill="url(#snowmanSphere)" />
+              <!-- Subtle warm golden rim from right lamp -->
+              <path d="M21 -26 A25 22 0 0 1 18 4" stroke="rgba(255, 226, 150, 0.42)" stroke-width="1.8" stroke-linecap="round" fill="none" />
+
+              <!-- Middle Belly Snowball -->
+              <ellipse cx="0" cy="-42" rx="21" ry="18.5" fill="url(#snowmanSphere)" />
+              <path d="M16 -52 A19 17 0 0 1 14 -28" stroke="rgba(255, 226, 150, 0.45)" stroke-width="1.6" stroke-linecap="round" fill="none" />
+
+              <!-- Glossy Coal Buttons -->
+              <circle cx="-1" cy="-47" r="2.3" fill="#0f172a" />
+              <circle cx="-1.5" cy="-47.5" r="0.7" fill="rgba(255,255,255,0.45)" />
+              <circle cx="-1" cy="-38" r="2.4" fill="#0f172a" />
+              <circle cx="-1.5" cy="-38.5" r="0.7" fill="rgba(255,255,255,0.45)" />
+              <circle cx="-1" cy="-29" r="2.3" fill="#0f172a" />
+              <circle cx="-1.5" cy="-29.5" r="0.7" fill="rgba(255,255,255,0.45)" />
+
+              <!-- Fluttering Crimson & Gold Scarf Tail -->
+              <g class="snowman-scarf-tail">
+                <path d="M8 -55 L16 -32 L6 -30 L1 -52 Z" fill="#7d143c" />
+                <path d="M7 -44 L13.5 -43 L14.5 -40 L8 -41 Z" fill="#e0a526" />
+                <path d="M6 -36 L14 -35 L15 -32.5 L6.5 -33.5 Z" fill="#e0a526" />
+              </g>
+
+              <!-- Head Snowball -->
+              <circle cx="0" cy="-68" r="15.5" fill="url(#snowmanSphere)" />
+              <path d="M11 -78 A14 14 0 0 1 12 -58" stroke="rgba(255, 226, 150, 0.48)" stroke-width="1.5" stroke-linecap="round" fill="none" />
+
+              <!-- Cozy Wrapped Neck Scarf -->
+              <path d="M-14 -56 Q0 -50 14 -56 L13 -50 Q0 -44 -13 -50 Z" fill="#9b1b4b" />
+              <path d="M-7 -53.5 L-4 -52.8 L-4.5 -48.2 L-7.5 -49 Z" fill="#e0a526" />
+              <path d="M3 -52.5 L6 -53.2 L5.5 -48.5 L2.5 -48 Z" fill="#e0a526" />
+
+              <!-- Rosy Cheeks -->
+              <ellipse cx="-8.5" cy="-65" rx="3" ry="1.8" fill="rgba(248, 113, 113, 0.42)" />
+              <ellipse cx="6.5" cy="-65" rx="3" ry="1.8" fill="rgba(248, 113, 113, 0.42)" />
+
+              <!-- Coal Eyes & Specular Catchlights -->
+              <circle cx="-5.5" cy="-71" r="2" fill="#090f1a" />
+              <circle cx="-4.8" cy="-71.7" r="0.65" fill="#ffffff" />
+              <circle cx="3.8" cy="-71" r="2" fill="#090f1a" />
+              <circle cx="4.5" cy="-71.7" r="0.65" fill="#ffffff" />
+
+              <!-- Cheerful Coal Smile -->
+              <circle cx="-6" cy="-62.5" r="1.15" fill="#0f172a" />
+              <circle cx="-3" cy="-60.8" r="1.15" fill="#0f172a" />
+              <circle cx="0" cy="-60.6" r="1.15" fill="#0f172a" />
+              <circle cx="3" cy="-61.4" r="1.15" fill="#0f172a" />
+              <circle cx="5.4" cy="-63.2" r="1.15" fill="#0f172a" />
+
+              <!-- 3D Carrot Nose -->
+              <path d="M-1.5 -68.5 L-13 -65.5 L-1.2 -64.2 Z" fill="url(#snowmanCarrot)" />
+              <path d="M-3 -67.8 L-10 -66" stroke="rgba(255, 240, 220, 0.55)" stroke-width="0.7" stroke-linecap="round" />
+
+              <!-- Classic Top Hat with Crimson Band & Snow Trim -->
+              <g transform="translate(1, -81) rotate(5)">
+                <ellipse cx="0" cy="0" rx="18" ry="3.8" fill="url(#snowmanHat)" />
+                <path d="M-11 0 L-9.5 -18 Q0 -20 9.5 -18 L11 0 Z" fill="url(#snowmanHat)" />
+                <path d="M-10.3 -4.2 L10.3 -4.2 L10 -1 L-10 -1 Z" fill="#9b1b4b" />
+                <rect x="-2.5" y="-4.5" width="5" height="3.8" rx="0.8" fill="none" stroke="#e0a526" stroke-width="1.1" />
+                <!-- Dusting of #EAF4FF Snow on Hat -->
+                <path d="M-9 -17.5 Q0 -20 9 -17.5 Q4 -15.5 -9 -17.5 Z" fill="#eaf4ff" opacity="0.92" />
+                <path d="M-15 -0.8 Q-8 -2.6 -4 -0.6" stroke="#eaf4ff" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.85" />
+              </g>
+            </g>
+          </g>
+        </svg>
+      </div>
+    </aside>
+
+    <!-- Right Column: Brand, Festive Scene & Login Form -->
+    <section class="left-panel" aria-label="Student Portal Login">
+      <!-- Brand Logo -->
+      <a href="#" class="brand-logo" aria-label="Brototype Home">
+        <div class="brand-wordmark">
+          <span class="brand-bro">BRO</span><span class="brand-totype">TOTYPE</span>
+        </div>
+        <div class="brand-tagline">BROTHER YOU NEVER HAD</div>
+      </a>
+
+      <!-- Hanging Tech Badges (anchored to top edge) -->
+      <div class="ornaments" aria-hidden="true">
+        <div class="ornament ornament-react">
+          <span class="ornament-string"></span>
+          <div class="ornament-badge badge-dark tilt-left">
+            <svg viewBox="0 0 40 40" width="24" height="24" fill="none">
+              <circle cx="20" cy="20" r="3.2" fill="#61DAFB" />
+              <ellipse cx="20" cy="20" rx="15" ry="5.8" stroke="#61DAFB" stroke-width="1.7" />
+              <ellipse cx="20" cy="20" rx="15" ry="5.8" stroke="#61DAFB" stroke-width="1.7" transform="rotate(60 20 20)" />
+              <ellipse cx="20" cy="20" rx="15" ry="5.8" stroke="#61DAFB" stroke-width="1.7" transform="rotate(120 20 20)" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="ornament ornament-flutter">
+          <span class="ornament-string"></span>
+          <div class="ornament-badge badge-dark badge-sm tilt-right">
+            <svg viewBox="0 0 32 32" width="18" height="18" fill="none">
+              <path d="M18.2 4L7 15.2l3.5 3.5L25.2 4h-7z" fill="#47C5FB" />
+              <path d="M18.2 14.8l-6.1 6.1 3.5 3.5 9.6-9.6h-7z" fill="#47C5FB" />
+              <path d="M15.6 24.4l2.7 2.7h7l-6.2-6.2-3.5 3.5z" fill="#00569E" />
+              <path d="M12.1 20.9l3.5-3.5 3.5 3.5-3.5 3.5-3.5-3.5z" fill="#00B5F8" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="ornament ornament-js">
+          <span class="ornament-string"></span>
+          <div class="ornament-badge badge-js tilt-left-sm">
+            <span>JS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pure CSS Climbing Santa on Rope (Back-Side View + Fluid Motion) -->
+      <div class="santa-rope-wrap" aria-hidden="true">
+        <div class="rope-rig">
+          <!-- Braided Manila Rope SVG -->
+          <svg class="rope-svg" viewBox="0 0 180 720" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="ropeCyl" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#6e4e2a" />
+                <stop offset="32%" stop-color="#d8b482" />
+                <stop offset="68%" stop-color="#a87d4b" />
+                <stop offset="100%" stop-color="#583d1f" />
+              </linearGradient>
+              <pattern id="ropeTwist" width="12" height="10" patternUnits="userSpaceOnUse">
+                <path d="M0 2 L12 8" stroke="rgba(42,26,10,0.6)" stroke-width="1.5" />
+                <path d="M1 4 L10 9" stroke="rgba(255,234,198,0.38)" stroke-width="1" />
+              </pattern>
+            </defs>
+            <!-- Drop shadow -->
+            <path class="rope-shadow" d="M92 0 C82 170, 102 340, 88 510 C80 585, 98 640, 92 688" fill="none" stroke="rgba(0,0,0,0.34)" stroke-width="10" stroke-linecap="round" />
+            <!-- Rope body -->
+            <path class="rope-body" d="M90 0 C80 170, 100 340, 86 510 C78 585, 96 640, 90 688" fill="none" stroke="url(#ropeCyl)" stroke-width="7.2" stroke-linecap="round" />
+            <!-- Braided grooves -->
+            <path class="rope-braid" d="M90 0 C80 170, 100 340, 86 510 C78 585, 96 640, 90 688" fill="none" stroke="url(#ropeTwist)" stroke-width="7.2" stroke-linecap="round" />
+            <!-- Top anchor knot -->
+            <ellipse class="rope-knot" cx="90" cy="10" rx="8.5" ry="6" fill="#9c7242" stroke="#4e3518" stroke-width="1.2" transform="rotate(8 90 10)" />
+            <!-- Coiled base on snow -->
+            <path class="rope-tail" d="M90 684 C100 693, 114 695, 110 689 C106 684, 78 687, 76 693" fill="none" stroke="url(#ropeCyl)" stroke-width="6.5" stroke-linecap="round" />
+          </svg>
+
+          <!-- Climbing Santa Back-Side SVG -->
+          <div class="santa-climber">
+            <svg class="santa-svg" viewBox="-48 -162 96 172" fill="none">
+              <defs>
+                <linearGradient id="santaCoat" x1="-32" y1="-112" x2="32" y2="-46" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#8f1111" />
+                  <stop offset="30%" stop-color="#dc2626" />
+                  <stop offset="55%" stop-color="#ef4444" />
+                  <stop offset="82%" stop-color="#b91c1c" />
+                  <stop offset="100%" stop-color="#7a0d0d" />
+                </linearGradient>
+                <linearGradient id="santaPant" x1="-22" y1="-55" x2="22" y2="-15" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#a61414" />
+                  <stop offset="50%" stop-color="#dc2626" />
+                  <stop offset="100%" stop-color="#8c0f0f" />
+                </linearGradient>
+                <linearGradient id="santaHat" x1="-16" y1="-31" x2="16" y2="1" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#991b1b" />
+                  <stop offset="50%" stop-color="#ef4444" />
+                  <stop offset="100%" stop-color="#7f1d1d" />
+                </linearGradient>
+                <linearGradient id="santaBoot" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#2e343d" />
+                  <stop offset="50%" stop-color="#121519" />
+                  <stop offset="100%" stop-color="#050608" />
+                </linearGradient>
+                <radialGradient id="furBall" cx="35%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="#ffffff" />
+                  <stop offset="70%" stop-color="#eef3f9" />
+                  <stop offset="100%" stop-color="#cad6e5" />
+                </radialGradient>
+              </defs>
+
+              <g class="santa-body-group">
+                <!-- Left Leg & Boot -->
+                <g class="santa-leg-left">
+                  <rect x="-20" y="-56" width="17" height="44" rx="8" fill="url(#santaPant)" />
+                  <rect x="-20" y="-20" width="17" height="17" rx="5" fill="url(#santaBoot)" />
+                  <ellipse cx="-14.5" cy="-13" rx="2.2" ry="4.5" fill="rgba(255,255,255,0.16)" />
+                  <rect x="-20.5" y="-5" width="18" height="3.5" rx="1" fill="#090b0e" />
+                  <circle cx="-18" cy="-20" r="4.2" fill="url(#furBall)" />
+                  <circle cx="-12" cy="-20" r="4.6" fill="url(#furBall)" />
+                  <circle cx="-6" cy="-20" r="4.2" fill="url(#furBall)" />
+                </g>
+
+                <!-- Right Leg & Boot -->
+                <g class="santa-leg-right">
+                  <rect x="3" y="-56" width="17" height="44" rx="8" fill="url(#santaPant)" />
+                  <rect x="3" y="-20" width="17" height="17" rx="5" fill="url(#santaBoot)" />
+                  <ellipse cx="8.5" cy="-13" rx="2.2" ry="4.5" fill="rgba(255,255,255,0.16)" />
+                  <rect x="2.5" y="-5" width="18" height="3.5" rx="1" fill="#090b0e" />
+                  <circle cx="6" cy="-20" r="4.2" fill="url(#furBall)" />
+                  <circle cx="12" cy="-20" r="4.6" fill="url(#furBall)" />
+                  <circle cx="18" cy="-20" r="4.2" fill="url(#furBall)" />
+                </g>
+
+                <!-- Left Arm Reaching Up to Rope -->
+                <g class="santa-arm-left">
+                  <path d="M-24 -100 Q-34 -118 -4 -132" stroke="#b91c1c" stroke-width="14.5" stroke-linecap="round" fill="none" />
+                  <circle cx="-8" cy="-126" r="4.4" fill="url(#furBall)" />
+                  <circle cx="-4" cy="-127" r="4.2" fill="url(#furBall)" />
+                  <circle cx="-3.5" cy="-133" r="6.8" fill="url(#furBall)" />
+                </g>
+
+                <!-- Right Arm Reaching Up to Rope -->
+                <g class="santa-arm-right">
+                  <path d="M24 -100 Q34 -118 4 -132" stroke="#dc2626" stroke-width="14.5" stroke-linecap="round" fill="none" />
+                  <circle cx="8" cy="-126" r="4.4" fill="url(#furBall)" />
+                  <circle cx="4" cy="-127" r="4.2" fill="url(#furBall)" />
+                  <circle cx="3.5" cy="-133" r="6.8" fill="url(#furBall)" />
+                </g>
+
+                <!-- Red Velvet Santa Coat (Back View) -->
+                <g class="santa-coat-group">
+                  <path d="M-24 -108 Q0 -115 24 -108 C32 -90 35 -64 30 -48 Q0 -43 -30 -48 C-35 -64 -32 -90 -24 -108 Z" fill="url(#santaCoat)" />
+                  <!-- Velvet Folds & Shoulder Rim -->
+                  <path d="M0 -108 Q1 -80 0 -51 M-12 -74 Q-14 -62 -15 -51 M12 -74 Q14 -62 15 -51" stroke="rgba(70,5,5,0.42)" stroke-width="1.6" fill="none" />
+                  <path d="M-24 -107 Q0 -114 24 -107" stroke="rgba(255,225,225,0.32)" stroke-width="1.5" fill="none" />
+
+                  <!-- Wide Black Leather Belt -->
+                  <rect x="-31" y="-73" width="62" height="10" rx="3" fill="#151920" />
+                  <rect x="-16" y="-74" width="5" height="12" fill="#252b34" />
+                  <rect x="11" y="-74" width="5" height="12" fill="#252b34" />
+
+                  <!-- Fluffy White Fur Coat Hem -->
+                  <circle cx="-26" cy="-49" r="6" fill="url(#furBall)" />
+                  <circle cx="-17" cy="-48" r="6.2" fill="url(#furBall)" />
+                  <circle cx="-8" cy="-48" r="6.3" fill="url(#furBall)" />
+                  <circle cx="1" cy="-48" r="6.4" fill="url(#furBall)" />
+                  <circle cx="10" cy="-48" r="6.2" fill="url(#furBall)" />
+                  <circle cx="19" cy="-48" r="6.1" fill="url(#furBall)" />
+                  <circle cx="27" cy="-49" r="5.9" fill="url(#furBall)" />
+
+                  <!-- Fluffy Collar -->
+                  <circle cx="-15" cy="-110" r="5" fill="url(#furBall)" />
+                  <circle cx="-8" cy="-111" r="5.2" fill="url(#furBall)" />
+                  <circle cx="0" cy="-111" r="5.3" fill="url(#furBall)" />
+                  <circle cx="8" cy="-111" r="5.2" fill="url(#furBall)" />
+                  <circle cx="15" cy="-110" r="5" fill="url(#furBall)" />
+                </g>
+
+                <!-- Back of Head, Hat & Bouncing Pom-Pom -->
+                <g class="santa-head-group" transform="translate(0, -121)">
+                  <circle cx="0" cy="0" r="15.5" fill="#e8eef5" />
+                  <path d="M-16.5 -3 Q-4 -35 10 -27 Q19 -21 16.5 -3 Z" fill="url(#santaHat)" />
+                  <g class="santa-pom-group">
+                    <path d="M4 -25 Q17 -20 12 -5 L6 -8 Z" fill="#b91c1c" />
+                    <circle cx="12" cy="-5" r="6.8" fill="url(#furBall)" />
+                  </g>
+                  <circle cx="-13" cy="-2" r="4.4" fill="url(#furBall)" />
+                  <circle cx="-6" cy="-2" r="4.6" fill="url(#furBall)" />
+                  <circle cx="1" cy="-2" r="4.7" fill="url(#furBall)" />
+                  <circle cx="8" cy="-2" r="4.6" fill="url(#furBall)" />
+                  <circle cx="14" cy="-2" r="4.4" fill="url(#furBall)" />
+                </g>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Touchdown Snow Puffs -->
+          <div class="santa-puffs">
+            <span class="puff p1"></span>
+            <span class="puff p2"></span>
+            <span class="puff p3"></span>
+            <span class="puff p4"></span>
+            <span class="puff p5"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Login Form Container -->
+      <div class="login-container">
+        <h1 class="login-title">Welcome to Brocamp Campus</h1>
+        <p class="login-subtitle">Access your student portal with your account details.</p>
+
+        <form id="loginForm" class="login-form" action="#loginToast" method="get">
+          <!-- Phone Number -->
+          <div class="form-group form-group--phone">
+            <label for="phoneInput" class="form-label">Phone Number</label>
+            <div class="input-pill" id="phonePill">
+              <details class="country-dropdown" id="countryDropdown">
+                <summary class="country-trigger" aria-label="Select country code">
+                  <span class="country-flag" aria-hidden="true">
+                    <!-- India Flag SVG -->
+                    <svg viewBox="0 0 24 16" width="20" height="14">
+                      <rect width="24" height="5.33" fill="#FF9933" rx="1" />
+                      <rect y="5.33" width="24" height="5.33" fill="#FFFFFF" />
+                      <rect y="10.66" width="24" height="5.34" fill="#138808" rx="1" />
+                      <circle cx="12" cy="8" r="1.9" fill="none" stroke="#000080" stroke-width="0.6" />
+                      <circle cx="12" cy="8" r="0.5" fill="#000080" />
+                    </svg>
+                  </span>
+                  <span class="country-code">+91</span>
+                  <svg class="chevron-icon" viewBox="0 0 12 12" width="10" height="10" fill="none">
+                    <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </summary>
+                <ul class="country-menu" role="listbox" aria-label="Country codes">
+                  <li><div class="country-option is-selected"><span class="country-option-left">India</span><span class="country-option-code">+91</span></div></li>
+                  <li><div class="country-option"><span class="country-option-left">United States</span><span class="country-option-code">+1</span></div></li>
+                  <li><div class="country-option"><span class="country-option-left">United Kingdom</span><span class="country-option-code">+44</span></div></li>
+                  <li><div class="country-option"><span class="country-option-left">United Arab Emirates</span><span class="country-option-code">+971</span></div></li>
+                  <li><div class="country-option"><span class="country-option-left">Singapore</span><span class="country-option-code">+65</span></div></li>
+                </ul>
+              </details>
+
+              <input
+                type="tel"
+                id="phoneInput"
+                name="phone"
+                class="pill-input"
+                placeholder="Enter phone number"
+                autocomplete="tel-national"
+                inputmode="numeric"
+                pattern="[0-9]{10}"
+                minlength="10"
+                maxlength="10"
+                required
+              />
+            </div>
+            <p class="field-error" id="phoneError" role="alert">Santa can’t find that number</p>
+          </div>
+
+          <!-- Password -->
+          <div class="form-group form-group--password">
+            <label for="passwordInput" class="form-label">Password</label>
+            <div class="input-pill" id="passwordPill">
+              <input
+                type="password"
+                id="passwordInput"
+                name="password"
+                class="pill-input"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                pattern=".{8,}"
+                minlength="8"
+                title="Password must be at least 8 characters."
+                required
+              />
+              <span class="password-lock-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="11" width="16" height="10" rx="2.5" />
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                </svg>
+              </span>
+            </div>
+            <p class="field-error" id="passwordError" role="alert">Password must be at least 8 characters.</p>
+          </div>
+
+          <!-- Forgot Password -->
+          <div class="forgot-row">
+            <a href="#forgotModal" class="forgot-link" id="forgotPasswordBtn">
+              <span>Forgot password</span>
+              <span class="info-badge" aria-hidden="true">i</span>
+            </a>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="login-btn" id="loginBtn">
+            <span class="btn-text">Log in</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Pure HTML & CSS Realistic Snow Ground Layer at Bottom -->
+      <div class="realistic-snow-ground" id="realisticSnowGround" aria-hidden="true">
+        <span class="snow-mist-layer"></span>
+        <span class="snow-mound snow-mound-back-l"></span>
+        <span class="snow-mound snow-mound-back-r"></span>
+        <span class="snow-mound snow-mound-mid-l"></span>
+        <span class="snow-mound snow-mound-mid-c"></span>
+        <span class="snow-mound snow-mound-mid-r"></span>
+        <span class="snow-mound snow-mound-front-l"></span>
+        <span class="snow-mound snow-mound-front-r"></span>
+        <span class="snow-texture-grain"></span>
+        <span class="snow-glint sg-1"></span>
+        <span class="snow-glint sg-2"></span>
+        <span class="snow-glint sg-3"></span>
+        <span class="snow-glint sg-4"></span>
+        <span class="snow-glint sg-5"></span>
+        <span class="snow-glint sg-6"></span>
+        <span class="snow-glint sg-7"></span>
+        <span class="snow-glint sg-8"></span>
+        <span class="snow-glint sg-9"></span>
+        <span class="snow-glint sg-10"></span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Forgot Password Modal (Pure CSS :target) -->
+  <div class="modal-backdrop" id="forgotModal" role="dialog" aria-modal="true" aria-labelledby="forgotModalTitle">
+    <a href="#" class="modal-backdrop-dismiss" aria-label="Close dialog"></a>
+    <div class="modal-dialog">
+      <a href="#" class="modal-close" aria-label="Close dialog">&times;</a>
+      <h3 class="modal-title" id="forgotModalTitle">Reset your password</h3>
+      <p class="modal-text">Enter your registered phone number and we will send a verification OTP to reset your portal password.</p>
+      <form class="modal-form" action="#forgotSent" method="get">
+        <div class="input-pill">
+          <input
+            type="tel"
+            name="resetPhone"
+            class="pill-input"
+            placeholder="Registered phone number"
+            inputmode="numeric"
+            pattern="[0-9]{10}"
+            minlength="10"
+            maxlength="10"
+            required
+          />
+        </div>
+        <button type="submit" class="login-btn">Send Reset OTP</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Forgot Password Confirmation Modal (Pure CSS :target) -->
+  <div class="modal-backdrop" id="forgotSent" role="dialog" aria-modal="true" aria-labelledby="forgotSentTitle">
+    <a href="#" class="modal-backdrop-dismiss" aria-label="Close dialog"></a>
+    <div class="modal-dialog">
+      <a href="#" class="modal-close" aria-label="Close dialog">&times;</a>
+      <h3 class="modal-title" id="forgotSentTitle">Verification OTP Sent</h3>
+      <p class="modal-text">A verification OTP has been dispatched to your registered phone number.</p>
+      <a href="#" class="login-btn modal-link-btn">Back to Login</a>
+    </div>
+  </div>
+
+  <!-- Toast Notification (Pure CSS :target) -->
+  <div class="toast" id="loginToast" role="status" aria-live="polite">
+    <span>Welcome to Brocamp Campus! Signed in successfully.</span>
+    <a href="#" class="toast-close" aria-label="Dismiss">&times;</a>
+  </div>
+</body>
+</html>
