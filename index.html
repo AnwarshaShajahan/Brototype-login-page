@@ -2177,14 +2177,16 @@
         <h1 class="login-title">Welcome to Brocamp Campus</h1>
         <p class="login-subtitle">Access your student portal with your account details.</p>
 
-        <form id="loginForm" class="login-form" action="#loginToast" method="get">
+        <form id="loginForm" class="login-form" method="post" novalidate>
+          <input type="hidden" name="countryCode" id="countryCodeInput" value="+91" />
+
           <!-- Phone Number -->
-          <div class="form-group form-group--phone">
+          <div class="form-group form-group--phone" id="phoneGroup">
             <label for="phoneInput" class="form-label">Phone Number</label>
             <div class="input-pill" id="phonePill">
               <details class="country-dropdown" id="countryDropdown">
-                <summary class="country-trigger" aria-label="Select country code">
-                  <span class="country-flag" aria-hidden="true">
+                <summary class="country-trigger" id="countryTrigger" aria-label="Select country code" aria-haspopup="listbox">
+                  <span class="country-flag" id="selectedCountryFlag" aria-hidden="true">
                     <!-- India Flag SVG -->
                     <svg viewBox="0 0 24 16" width="20" height="14">
                       <rect width="24" height="5.33" fill="#FF9933" rx="1" />
@@ -2194,17 +2196,107 @@
                       <circle cx="12" cy="8" r="0.5" fill="#000080" />
                     </svg>
                   </span>
-                  <span class="country-code">+91</span>
+                  <span class="country-code" id="selectedCountryCode">+91</span>
                   <svg class="chevron-icon" viewBox="0 0 12 12" width="10" height="10" fill="none">
                     <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                   </svg>
                 </summary>
                 <ul class="country-menu" role="listbox" aria-label="Country codes">
-                  <li><div class="country-option is-selected"><span class="country-option-left">India</span><span class="country-option-code">+91</span></div></li>
-                  <li><div class="country-option"><span class="country-option-left">United States</span><span class="country-option-code">+1</span></div></li>
-                  <li><div class="country-option"><span class="country-option-left">United Kingdom</span><span class="country-option-code">+44</span></div></li>
-                  <li><div class="country-option"><span class="country-option-left">United Arab Emirates</span><span class="country-option-code">+971</span></div></li>
-                  <li><div class="country-option"><span class="country-option-left">Singapore</span><span class="country-option-code">+65</span></div></li>
+                  <li role="none">
+                    <button type="button" class="country-option is-selected" role="option" aria-selected="true" data-code="+91" data-digits="10" data-country="India">
+                      <span class="country-option-left">
+                        <span class="country-flag" aria-hidden="true">
+                          <svg viewBox="0 0 24 16" width="20" height="14">
+                            <rect width="24" height="5.33" fill="#FF9933" rx="1" />
+                            <rect y="5.33" width="24" height="5.33" fill="#FFFFFF" />
+                            <rect y="10.66" width="24" height="5.34" fill="#138808" rx="1" />
+                            <circle cx="12" cy="8" r="1.9" fill="none" stroke="#000080" stroke-width="0.6" />
+                            <circle cx="12" cy="8" r="0.5" fill="#000080" />
+                          </svg>
+                        </span>
+                        <span>India</span>
+                      </span>
+                      <span class="country-option-code">+91</span>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="country-option" role="option" aria-selected="false" data-code="+1" data-digits="10" data-country="United States">
+                      <span class="country-option-left">
+                        <span class="country-flag" aria-hidden="true">
+                          <svg viewBox="0 0 24 16" width="20" height="14">
+                            <rect width="24" height="16" fill="#FFFFFF" rx="1" />
+                            <rect y="0" width="24" height="2.3" fill="#B22234" />
+                            <rect y="4.6" width="24" height="2.3" fill="#B22234" />
+                            <rect y="9.2" width="24" height="2.3" fill="#B22234" />
+                            <rect y="13.7" width="24" height="2.3" fill="#B22234" />
+                            <rect width="10.5" height="9.2" fill="#3C3B6E" rx="1" />
+                            <circle cx="3" cy="2.6" r="0.7" fill="#FFFFFF" />
+                            <circle cx="5.5" cy="2.6" r="0.7" fill="#FFFFFF" />
+                            <circle cx="8" cy="2.6" r="0.7" fill="#FFFFFF" />
+                            <circle cx="4.2" cy="4.6" r="0.7" fill="#FFFFFF" />
+                            <circle cx="6.8" cy="4.6" r="0.7" fill="#FFFFFF" />
+                            <circle cx="3" cy="6.6" r="0.7" fill="#FFFFFF" />
+                            <circle cx="5.5" cy="6.6" r="0.7" fill="#FFFFFF" />
+                            <circle cx="8" cy="6.6" r="0.7" fill="#FFFFFF" />
+                          </svg>
+                        </span>
+                        <span>United States</span>
+                      </span>
+                      <span class="country-option-code">+1</span>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="country-option" role="option" aria-selected="false" data-code="+44" data-digits="10" data-country="United Kingdom">
+                      <span class="country-option-left">
+                        <span class="country-flag" aria-hidden="true">
+                          <svg viewBox="0 0 24 16" width="20" height="14">
+                            <rect width="24" height="16" fill="#012169" rx="1" />
+                            <path d="M0 0 L24 16 M24 0 L0 16" stroke="#FFFFFF" stroke-width="2.6" />
+                            <path d="M0 0 L24 16 M24 0 L0 16" stroke="#C8102E" stroke-width="1.3" />
+                            <path d="M12 0 V16 M0 8 H24" stroke="#FFFFFF" stroke-width="4.4" />
+                            <path d="M12 0 V16 M0 8 H24" stroke="#C8102E" stroke-width="2.4" />
+                          </svg>
+                        </span>
+                        <span>United Kingdom</span>
+                      </span>
+                      <span class="country-option-code">+44</span>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="country-option" role="option" aria-selected="false" data-code="+971" data-digits="9" data-country="United Arab Emirates">
+                      <span class="country-option-left">
+                        <span class="country-flag" aria-hidden="true">
+                          <svg viewBox="0 0 24 16" width="20" height="14">
+                            <rect x="6" y="0" width="18" height="5.33" fill="#00732F" />
+                            <rect x="6" y="5.33" width="18" height="5.33" fill="#FFFFFF" />
+                            <rect x="6" y="10.66" width="18" height="5.34" fill="#000000" />
+                            <rect x="0" y="0" width="6.5" height="16" fill="#FF0000" rx="1" />
+                          </svg>
+                        </span>
+                        <span>United Arab Emirates</span>
+                      </span>
+                      <span class="country-option-code">+971</span>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="country-option" role="option" aria-selected="false" data-code="+65" data-digits="8" data-country="Singapore">
+                      <span class="country-option-left">
+                        <span class="country-flag" aria-hidden="true">
+                          <svg viewBox="0 0 24 16" width="20" height="14">
+                            <rect width="24" height="8" fill="#EF3340" rx="1" />
+                            <rect y="8" width="24" height="8" fill="#FFFFFF" rx="1" />
+                            <circle cx="5.4" cy="4" r="2.3" fill="#FFFFFF" />
+                            <circle cx="6.4" cy="4" r="2" fill="#EF3340" />
+                            <circle cx="8" cy="3" r="0.45" fill="#FFFFFF" />
+                            <circle cx="9.2" cy="4" r="0.45" fill="#FFFFFF" />
+                            <circle cx="8" cy="5.2" r="0.45" fill="#FFFFFF" />
+                          </svg>
+                        </span>
+                        <span>Singapore</span>
+                      </span>
+                      <span class="country-option-code">+65</span>
+                    </button>
+                  </li>
                 </ul>
               </details>
 
@@ -2213,7 +2305,7 @@
                 id="phoneInput"
                 name="phone"
                 class="pill-input"
-                placeholder="Enter phone number"
+                placeholder="Enter 10-digit phone number"
                 autocomplete="tel-national"
                 inputmode="numeric"
                 pattern="[0-9]{10}"
@@ -2222,11 +2314,11 @@
                 required
               />
             </div>
-            <p class="field-error" id="phoneError" role="alert">Santa can’t find that number</p>
+            <p class="field-error" id="phoneError" role="alert">Santa can’t find that number — enter 10 digits.</p>
           </div>
 
           <!-- Password -->
-          <div class="form-group form-group--password">
+          <div class="form-group form-group--password" id="passwordGroup">
             <label for="passwordInput" class="form-label">Password</label>
             <div class="input-pill" id="passwordPill">
               <input
@@ -2253,10 +2345,10 @@
 
           <!-- Forgot Password -->
           <div class="forgot-row">
-            <a href="#forgotModal" class="forgot-link" id="forgotPasswordBtn">
+            <button type="button" class="forgot-link" id="forgotPasswordBtn">
               <span>Forgot password</span>
               <span class="info-badge" aria-hidden="true">i</span>
-            </a>
+            </button>
           </div>
 
           <!-- Submit Button -->
@@ -2291,47 +2383,292 @@
     </section>
   </main>
 
-  <!-- Forgot Password Modal (Pure CSS :target) -->
+  <!-- Forgot Password Modal -->
   <div class="modal-backdrop" id="forgotModal" role="dialog" aria-modal="true" aria-labelledby="forgotModalTitle">
-    <a href="#" class="modal-backdrop-dismiss" aria-label="Close dialog"></a>
+    <div class="modal-backdrop-dismiss" data-close-modal="forgotModal"></div>
     <div class="modal-dialog">
-      <a href="#" class="modal-close" aria-label="Close dialog">&times;</a>
+      <button type="button" class="modal-close" data-close-modal="forgotModal" aria-label="Close dialog">&times;</button>
       <h3 class="modal-title" id="forgotModalTitle">Reset your password</h3>
-      <p class="modal-text">Enter your registered phone number and we will send a verification OTP to reset your portal password.</p>
-      <form class="modal-form" action="#forgotSent" method="get">
-        <div class="input-pill">
-          <input
-            type="tel"
-            name="resetPhone"
-            class="pill-input"
-            placeholder="Registered phone number"
-            inputmode="numeric"
-            pattern="[0-9]{10}"
-            minlength="10"
-            maxlength="10"
-            required
-          />
+      <p class="modal-text">Enter your registered phone number to check reset availability for your portal account.</p>
+      <form id="forgotForm" class="modal-form" method="post" novalidate>
+        <input type="hidden" name="resetCountryCode" id="resetCountryCodeInput" value="+91" />
+        <div class="form-group" id="resetPhoneGroup">
+          <div class="input-pill">
+            <span class="modal-dial-badge" id="modalDialBadge">+91</span>
+            <input
+              type="tel"
+              id="resetPhoneInput"
+              name="resetPhone"
+              class="pill-input"
+              placeholder="Registered 10-digit phone number"
+              inputmode="numeric"
+              pattern="[0-9]{10}"
+              minlength="10"
+              maxlength="10"
+              required
+            />
+          </div>
+          <p class="field-error" id="resetPhoneError" role="alert">Please enter a valid 10-digit phone number.</p>
         </div>
         <button type="submit" class="login-btn">Send Reset OTP</button>
       </form>
     </div>
   </div>
 
-  <!-- Forgot Password Confirmation Modal (Pure CSS :target) -->
-  <div class="modal-backdrop" id="forgotSent" role="dialog" aria-modal="true" aria-labelledby="forgotSentTitle">
-    <a href="#" class="modal-backdrop-dismiss" aria-label="Close dialog"></a>
+  <!-- Forgot Password Demo Notice Modal -->
+  <div class="modal-backdrop" id="forgotNoticeModal" role="dialog" aria-modal="true" aria-labelledby="forgotNoticeTitle">
+    <div class="modal-backdrop-dismiss" data-close-modal="forgotNoticeModal"></div>
     <div class="modal-dialog">
-      <a href="#" class="modal-close" aria-label="Close dialog">&times;</a>
-      <h3 class="modal-title" id="forgotSentTitle">Verification OTP Sent</h3>
-      <p class="modal-text">A verification OTP has been dispatched to your registered phone number.</p>
-      <a href="#" class="login-btn modal-link-btn">Back to Login</a>
+      <button type="button" class="modal-close" data-close-modal="forgotNoticeModal" aria-label="Close dialog">&times;</button>
+      <h3 class="modal-title" id="forgotNoticeTitle">OTP Service Not Connected</h3>
+      <p class="modal-text" id="forgotNoticeText">This is a static frontend preview—no backend or SMS gateway is connected, so no verification OTP was sent.</p>
+      <button type="button" class="login-btn modal-link-btn" data-close-modal="forgotNoticeModal">Back to Login</button>
     </div>
   </div>
 
-  <!-- Toast Notification (Pure CSS :target) -->
+  <!-- Status Toast Notification -->
   <div class="toast" id="loginToast" role="status" aria-live="polite">
-    <span>Welcome to Brocamp Campus! Signed in successfully.</span>
-    <a href="#" class="toast-close" aria-label="Dismiss">&times;</a>
+    <span id="loginToastText">Demo mode only — inputs are valid, but no authentication server is connected.</span>
+    <button type="button" class="toast-close" id="toastCloseBtn" aria-label="Dismiss">&times;</button>
   </div>
+
+  <script>
+    (function () {
+      const loginForm = document.getElementById('loginForm');
+      const phoneGroup = document.getElementById('phoneGroup');
+      const phoneInput = document.getElementById('phoneInput');
+      const phoneError = document.getElementById('phoneError');
+      const passwordGroup = document.getElementById('passwordGroup');
+      const passwordInput = document.getElementById('passwordInput');
+
+      const countryDropdown = document.getElementById('countryDropdown');
+      const countryTrigger = document.getElementById('countryTrigger');
+      const selectedCountryFlag = document.getElementById('selectedCountryFlag');
+      const selectedCountryCode = document.getElementById('selectedCountryCode');
+      const countryCodeInput = document.getElementById('countryCodeInput');
+      const countryOptions = Array.from(document.querySelectorAll('.country-option'));
+
+      const forgotPasswordBtn = document.getElementById('forgotPasswordBtn');
+      const forgotModal = document.getElementById('forgotModal');
+      const forgotNoticeModal = document.getElementById('forgotNoticeModal');
+      const forgotForm = document.getElementById('forgotForm');
+      const modalDialBadge = document.getElementById('modalDialBadge');
+      const resetCountryCodeInput = document.getElementById('resetCountryCodeInput');
+      const resetPhoneGroup = document.getElementById('resetPhoneGroup');
+      const resetPhoneInput = document.getElementById('resetPhoneInput');
+      const resetPhoneError = document.getElementById('resetPhoneError');
+      const forgotNoticeText = document.getElementById('forgotNoticeText');
+
+      const loginToast = document.getElementById('loginToast');
+      const loginToastText = document.getElementById('loginToastText');
+      const toastCloseBtn = document.getElementById('toastCloseBtn');
+
+      let activeCode = '+91';
+      let activeDigits = 10;
+      let toastTimer = null;
+
+      function applyCountryRule(code, digits) {
+        activeCode = code;
+        activeDigits = Number(digits) || 10;
+        const pattern = '[0-9]{' + activeDigits + '}';
+
+        countryCodeInput.value = activeCode;
+        selectedCountryCode.textContent = activeCode;
+        resetCountryCodeInput.value = activeCode;
+        modalDialBadge.textContent = activeCode;
+
+        phoneInput.pattern = pattern;
+        phoneInput.minLength = activeDigits;
+        phoneInput.maxLength = activeDigits;
+        phoneInput.placeholder = 'Enter ' + activeDigits + '-digit phone number';
+        phoneError.textContent = 'Santa can\u2019t find that number \u2014 enter ' + activeDigits + ' digits.';
+
+        resetPhoneInput.pattern = pattern;
+        resetPhoneInput.minLength = activeDigits;
+        resetPhoneInput.maxLength = activeDigits;
+        resetPhoneInput.placeholder = 'Registered ' + activeDigits + '-digit phone number';
+        resetPhoneError.textContent = 'Please enter a valid ' + activeDigits + '-digit phone number.';
+      }
+
+      function syncFieldError(group, input) {
+        if (!input.value) {
+          group.classList.remove('has-error');
+          return;
+        }
+        group.classList.toggle('has-error', !input.checkValidity());
+      }
+
+      countryOptions.forEach(function (option) {
+        option.addEventListener('click', function () {
+          const code = option.dataset.code || '+91';
+          const digits = option.dataset.digits || '10';
+          const flagSvg = option.querySelector('.country-flag svg');
+
+          countryOptions.forEach(function (btn) {
+            const isMatch = btn === option;
+            btn.classList.toggle('is-selected', isMatch);
+            btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+          });
+
+          if (flagSvg) {
+            selectedCountryFlag.replaceChildren(flagSvg.cloneNode(true));
+          }
+
+          applyCountryRule(code, digits);
+          syncFieldError(phoneGroup, phoneInput);
+          countryDropdown.open = false;
+          phoneInput.focus();
+        });
+
+        option.addEventListener('keydown', function (event) {
+          const idx = countryOptions.indexOf(option);
+          if (event.key === 'ArrowDown') {
+            event.preventDefault();
+            countryOptions[(idx + 1) % countryOptions.length].focus();
+          } else if (event.key === 'ArrowUp') {
+            event.preventDefault();
+            countryOptions[(idx - 1 + countryOptions.length) % countryOptions.length].focus();
+          } else if (event.key === 'Escape') {
+            countryDropdown.open = false;
+            countryTrigger.focus();
+          }
+        });
+      });
+
+      document.addEventListener('click', function (event) {
+        if (countryDropdown.open && !countryDropdown.contains(event.target)) {
+          countryDropdown.open = false;
+        }
+      });
+
+      countryDropdown.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && countryDropdown.open) {
+          countryDropdown.open = false;
+          countryTrigger.focus();
+        }
+      });
+
+      phoneInput.addEventListener('input', function () {
+        syncFieldError(phoneGroup, phoneInput);
+      });
+
+      passwordInput.addEventListener('input', function () {
+        syncFieldError(passwordGroup, passwordInput);
+      });
+
+      resetPhoneInput.addEventListener('input', function () {
+        syncFieldError(resetPhoneGroup, resetPhoneInput);
+      });
+
+      function showToast(message) {
+        loginToastText.textContent = message;
+        loginToast.classList.add('is-visible');
+        if (toastTimer) {
+          window.clearTimeout(toastTimer);
+        }
+        toastTimer = window.setTimeout(function () {
+          loginToast.classList.remove('is-visible');
+        }, 6000);
+      }
+
+      toastCloseBtn.addEventListener('click', function () {
+        loginToast.classList.remove('is-visible');
+        if (toastTimer) {
+          window.clearTimeout(toastTimer);
+          toastTimer = null;
+        }
+      });
+
+      function openModal(modal, focusTarget) {
+        modal.classList.add('is-open');
+        if (focusTarget) {
+          focusTarget.focus();
+        }
+      }
+
+      function closeModal(modal) {
+        modal.classList.remove('is-open');
+      }
+
+      forgotPasswordBtn.addEventListener('click', function () {
+        resetPhoneGroup.classList.remove('has-error');
+        resetPhoneInput.value = phoneInput.value;
+        openModal(forgotModal, resetPhoneInput);
+      });
+
+      document.querySelectorAll('[data-close-modal]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          const targetId = el.getAttribute('data-close-modal');
+          const modal = document.getElementById(targetId);
+          if (modal) {
+            closeModal(modal);
+          }
+          if (targetId === 'forgotModal' || targetId === 'forgotNoticeModal') {
+            forgotPasswordBtn.focus();
+          }
+        });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key !== 'Escape') {
+          return;
+        }
+        if (forgotNoticeModal.classList.contains('is-open')) {
+          closeModal(forgotNoticeModal);
+          forgotPasswordBtn.focus();
+        } else if (forgotModal.classList.contains('is-open')) {
+          closeModal(forgotModal);
+          forgotPasswordBtn.focus();
+        }
+      });
+
+      loginForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        const phoneValid = phoneInput.checkValidity();
+        const passwordValid = passwordInput.checkValidity();
+
+        phoneGroup.classList.toggle('has-error', !phoneValid);
+        passwordGroup.classList.toggle('has-error', !passwordValid);
+
+        if (!phoneValid) {
+          phoneInput.focus();
+          return;
+        }
+        if (!passwordValid) {
+          passwordInput.focus();
+          return;
+        }
+
+        showToast(
+          'Inputs validated (' +
+            activeCode +
+            ' ' +
+            phoneInput.value.trim() +
+            ') \u2014 demo mode only; no authentication server is connected.'
+        );
+      });
+
+      forgotForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        const resetValid = resetPhoneInput.checkValidity();
+        resetPhoneGroup.classList.toggle('has-error', !resetValid);
+
+        if (!resetValid) {
+          resetPhoneInput.focus();
+          return;
+        }
+
+        const enteredPhone = resetPhoneInput.value.trim();
+        closeModal(forgotModal);
+        forgotNoticeText.textContent =
+          'This static login preview is not connected to an authentication or SMS backend, so no verification OTP was sent to ' +
+          activeCode +
+          ' ' +
+          enteredPhone +
+          '.';
+        openModal(forgotNoticeModal, forgotNoticeModal.querySelector('[data-close-modal="forgotNoticeModal"].modal-link-btn'));
+      });
+    })();
+  </script>
 </body>
 </html>

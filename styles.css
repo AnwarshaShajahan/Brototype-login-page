@@ -4,9 +4,9 @@
   --surface-input: rgba(255, 255, 255, 0.065);
   --surface-input-hover: rgba(255, 255, 255, 0.1);
   --border-subtle: rgba(191, 219, 254, 0.18);
-  --accent-primary: #dc2626;
-  --accent-bright: #ef4444;
-  --accent-glow: rgba(239, 68, 68, 0.28);
+  --accent-primary: #9b1b4b;
+  --accent-bright: #e84d80;
+  --accent-glow: rgba(201, 42, 91, 0.30);
   --text-primary: #f1f5f9;
   --text-secondary: #9fb4cf;
   --text-muted: #768ead;
@@ -1011,7 +1011,7 @@ body:has(#passwordInput:valid) .lights-string--password .bulb-halo {
 .input-pill:focus-within {
   border-color: var(--accent-bright);
   background-color: rgba(255, 255, 255, 0.075);
-  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.16);
+  box-shadow: 0 0 0 3px rgba(201, 42, 91, 0.22);
 }
 
 .input-pill.has-error {
@@ -1121,8 +1121,10 @@ body:has(#passwordInput:valid) .lights-string--password .bulb-halo {
 }
 
 .country-option:hover,
+.country-option:focus-visible,
 .country-option.is-selected {
-  background: rgba(239, 68, 68, 0.18);
+  background: rgba(201, 42, 91, 0.22);
+  outline: none;
 }
 
 .country-option-left {
@@ -1158,11 +1160,13 @@ body:has(#passwordInput:valid) .lights-string--password .bulb-halo {
   transition: opacity 0.18s ease;
 }
 
+.form-group.has-error .input-pill,
 .form-group:has(.pill-input:invalid:not(:placeholder-shown)) .input-pill {
   border-color: var(--danger);
   box-shadow: 0 0 0 3px rgba(242, 95, 92, 0.14);
 }
 
+.form-group.has-error .field-error,
 .form-group:has(.pill-input:invalid:not(:placeholder-shown)) .field-error {
   opacity: 1;
   visibility: visible;
@@ -1215,7 +1219,7 @@ body:has(#passwordInput:valid) .lights-string--password .bulb-halo {
   height: clamp(42px, 5.6vh, 46px);
   border: 1px solid transparent;
   border-radius: 9999px;
-  background: linear-gradient(180deg, #c92a5b 0%, #9b1b4b 100%);
+  background: linear-gradient(180deg, #c92a5b 0%, var(--accent-primary) 100%);
   color: #ffffff;
   font-family: var(--font-sans);
   font-size: 14.5px;
@@ -1587,7 +1591,7 @@ body:has(#passwordInput:valid) .lights-string--password .bulb-halo {
 }
 
 /* ===========================
-   MODAL & TOAST (Pure CSS :target)
+   MODAL & TOAST
    =========================== */
 .modal-backdrop {
   position: fixed;
@@ -1600,7 +1604,8 @@ body:has(#passwordInput:valid) .lights-string--password .bulb-halo {
   padding: 20px;
 }
 
-.modal-backdrop:target {
+.modal-backdrop:target,
+.modal-backdrop.is-open {
   display: grid;
 }
 
@@ -1659,6 +1664,22 @@ body:has(#passwordInput:valid) .lights-string--password .bulb-halo {
   gap: 14px;
 }
 
+.modal-form .form-group {
+  margin-bottom: 0;
+}
+
+.modal-dial-badge {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 10px;
+  padding-right: 10px;
+  border-right: 1px solid var(--border-subtle);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  user-select: none;
+}
+
 .modal-link-btn {
   text-decoration: none;
 }
@@ -1670,7 +1691,7 @@ body:has(#passwordInput:valid) .lights-string--password .bulb-halo {
   transform: translateX(-50%) translateY(-16px);
   z-index: 70;
   background: #0d2142;
-  border: 1px solid rgba(239, 68, 68, 0.52);
+  border: 1px solid rgba(232, 77, 128, 0.52);
   color: #f8fafc;
   max-width: calc(100vw - 32px);
   padding: 12px 18px;
@@ -1686,17 +1707,22 @@ body:has(#passwordInput:valid) .lights-string--password .bulb-halo {
   transition: opacity 0.25s ease, transform 0.25s ease;
 }
 
-.toast:target {
+.toast:target,
+.toast.is-visible {
   opacity: 1;
   pointer-events: auto;
   transform: translateX(-50%) translateY(0);
 }
 
 .toast-close {
-  color: #f87171;
+  background: transparent;
+  border: none;
+  color: var(--accent-bright);
   text-decoration: none;
   font-size: 18px;
   line-height: 1;
+  cursor: pointer;
+  padding: 0 2px;
 }
 
 /* ===========================
